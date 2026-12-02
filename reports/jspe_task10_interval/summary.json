@@ -1,0 +1,960 @@
+{
+  "subjects": [
+    [
+      "PCB seed 0",
+      [
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "sd_original",
+          "right_condition": "sd_original",
+          "name": "sd_original",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -5.0,
+              "low": -10.0,
+              "high": -1.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -12.0,
+              "low": -19.0,
+              "high": -6.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.0013427734375,
+              "low": -0.0050048828125,
+              "high": 0.0030548095703124833,
+              "includes_zero": true
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_m5",
+          "right_condition": "series_m5",
+          "name": "series_m5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -77.0,
+              "low": -87.0,
+              "high": -66.97500000000014,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -25.0,
+              "low": -33.0,
+              "high": -17.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.38818359375,
+              "low": -0.39404296875,
+              "high": -0.38293151855468754,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_p5",
+          "right_condition": "series_p5",
+          "name": "series_p5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -77.0,
+              "low": -87.0,
+              "high": -67.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -11.0,
+              "low": -17.0,
+              "high": -5.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.3790283203125,
+              "low": -0.38427734375,
+              "high": -0.37353210449218754,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_m10",
+          "right_condition": "series_m10",
+          "name": "series_m10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -111.0,
+              "low": -116.0,
+              "high": -105.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -10.0,
+              "low": -16.025,
+              "high": -5.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.218505859375,
+              "low": -0.2270538330078125,
+              "high": -0.2117919921875,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_p10",
+          "right_condition": "series_p10",
+          "name": "series_p10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -111.0,
+              "low": -116.0,
+              "high": -105.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -6.0,
+              "low": -11.0,
+              "high": -2.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.2166748046875,
+              "low": -0.2242431640625,
+              "high": -0.2047119140625,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_m5",
+          "right_condition": "restore_m5",
+          "name": "series_m5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -71.0,
+              "low": -81.0,
+              "high": -60.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.18212890625,
+              "low": -0.197509765625,
+              "high": -0.16650390625,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_p5",
+          "right_condition": "restore_p5",
+          "name": "series_p5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -72.0,
+              "low": -82.025,
+              "high": -62.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.18115234375,
+              "low": -0.193603515625,
+              "high": -0.16430358886718752,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_m10",
+          "right_condition": "restore_m10",
+          "name": "series_m10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -108.0,
+              "low": -114.0,
+              "high": -102.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -1.0,
+              "low": -3.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.305419921875,
+              "low": -0.3156768798828125,
+              "high": -0.29259948730468754,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_p10",
+          "right_condition": "restore_p10",
+          "name": "series_p10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -109.0,
+              "low": -115.0,
+              "high": -103.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -1.0,
+              "low": -3.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.3189697265625,
+              "low": -0.3251953125,
+              "high": -0.3045654296875,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_m5",
+          "right_condition": "feature_m5",
+          "name": "series_m5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 40.0,
+              "low": 29.0,
+              "high": 52.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.15771484375,
+              "low": 0.14208984375,
+              "high": 0.17273254394531248,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_p5",
+          "right_condition": "feature_p5",
+          "name": "series_p5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 41.0,
+              "low": 31.0,
+              "high": 52.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.1546630859375,
+              "low": 0.1391571044921875,
+              "high": 0.16821594238281248,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_m10",
+          "right_condition": "feature_m10",
+          "name": "series_m10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 108.0,
+              "low": 102.0,
+              "high": 114.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 1.0,
+              "low": 0.0,
+              "high": 3.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.2711181640625,
+              "low": 0.2607421875,
+              "high": 0.28222961425781246,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_p10",
+          "right_condition": "feature_p10",
+          "name": "series_p10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 109.0,
+              "low": 103.0,
+              "high": 115.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 1.0,
+              "low": 0.0,
+              "high": 3.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.28369140625,
+              "low": 0.2675750732421875,
+              "high": 0.28943176269531246,
+              "includes_zero": false
+            }
+          }
+        }
+      ]
+    ],
+    [
+      "PCB seed 1",
+      [
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "sd_original",
+          "right_condition": "sd_original",
+          "name": "sd_original",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 3.0,
+              "low": 0.0,
+              "high": 7.0,
+              "includes_zero": true
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 4.0,
+              "low": 1.0,
+              "high": 8.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.001953125,
+              "low": -0.004638671875,
+              "high": 0.0028106689453124833,
+              "includes_zero": true
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_m5",
+          "right_condition": "series_m5",
+          "name": "series_m5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -41.0,
+              "low": -52.0,
+              "high": -30.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -8.0,
+              "low": -14.0,
+              "high": -3.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.388427734375,
+              "low": -0.3951416015625,
+              "high": -0.3822021484375,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_p5",
+          "right_condition": "series_p5",
+          "name": "series_p5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -49.0,
+              "low": -60.0,
+              "high": -38.975000000000136,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -4.0,
+              "low": -8.0,
+              "high": -1.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.37841796875,
+              "low": -0.3836669921875,
+              "high": -0.370849609375,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_m10",
+          "right_condition": "series_m10",
+          "name": "series_m10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -109.0,
+              "low": -115.0,
+              "high": -102.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -1.0,
+              "low": -3.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.2158203125,
+              "low": -0.225341796875,
+              "high": -0.210205078125,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "0°と±5°入り − 0°だけ",
+          "left": "control",
+          "right": "augment",
+          "left_condition": "series_p10",
+          "right_condition": "series_p10",
+          "name": "series_p10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -105.0,
+              "low": -111.0,
+              "high": -98.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -1.0,
+              "low": -3.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.2086181640625,
+              "low": -0.2183868408203125,
+              "high": -0.2012939453125,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_m5",
+          "right_condition": "restore_m5",
+          "name": "series_m5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -40.0,
+              "low": -50.0,
+              "high": -30.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.1851806640625,
+              "low": -0.2042236328125,
+              "high": -0.17516784667968752,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_p5",
+          "right_condition": "restore_p5",
+          "name": "series_p5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -51.0,
+              "low": -61.0,
+              "high": -41.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -1.0,
+              "low": -3.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.1859130859375,
+              "low": -0.1973876953125,
+              "high": -0.16808776855468752,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_m10",
+          "right_condition": "restore_m10",
+          "name": "series_m10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -112.0,
+              "low": -117.0,
+              "high": -107.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -6.0,
+              "low": -11.0,
+              "high": -2.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.3101806640625,
+              "low": -0.32080078125,
+              "high": -0.29833984375,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "restore − 戻さない",
+          "left": "control",
+          "right": "control",
+          "left_condition": "series_p10",
+          "right_condition": "restore_p10",
+          "name": "series_p10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": -110.0,
+              "low": -115.0,
+              "high": -104.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": -4.0,
+              "low": -8.0,
+              "high": -1.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": -0.3199462890625,
+              "low": -0.32861328125,
+              "high": -0.306396484375,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_m5",
+          "right_condition": "feature_m5",
+          "name": "series_m5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 25.0,
+              "low": 16.0,
+              "high": 34.024999999999864,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 0.0,
+              "low": 0.0,
+              "high": 0.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.158935546875,
+              "low": 0.148431396484375,
+              "high": 0.17761535644531248,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_p5",
+          "right_condition": "feature_p5",
+          "name": "series_p5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 26.0,
+              "low": 18.0,
+              "high": 35.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 1.0,
+              "low": 0.0,
+              "high": 3.0,
+              "includes_zero": true
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.16015625,
+              "low": 0.1428192138671875,
+              "high": 0.17236938476562497,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_m10",
+          "right_condition": "feature_m10",
+          "name": "series_m10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 112.0,
+              "low": 107.0,
+              "high": 117.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 6.0,
+              "low": 2.0,
+              "high": 11.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.276123046875,
+              "low": 0.263916015625,
+              "high": 0.28638000488281246,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "feature − restore",
+          "left": "control",
+          "right": "control",
+          "left_condition": "restore_p10",
+          "right_condition": "feature_p10",
+          "name": "series_p10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 110.0,
+              "low": 104.0,
+              "high": 115.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 4.0,
+              "low": 1.0,
+              "high": 8.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.284423828125,
+              "low": 0.2701416015625,
+              "high": 0.29296875,
+              "includes_zero": false
+            }
+          }
+        }
+      ]
+    ],
+    [
+      "PCB seed 0 容量",
+      [
+        {
+          "family": "176947 − 58982の3向き",
+          "name": "sd_original",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 5.0,
+              "low": 1.0,
+              "high": 10.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 15.0,
+              "low": 8.975000000000001,
+              "high": 22.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.001708984375,
+              "low": -0.002685546875,
+              "high": 0.00537109375,
+              "includes_zero": true
+            }
+          }
+        },
+        {
+          "family": "176947 − 58982の3向き",
+          "name": "series_m5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 5.0,
+              "low": 1.0,
+              "high": 10.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 20.0,
+              "low": 13.0,
+              "high": 28.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.0010986328125,
+              "low": -0.00244140625,
+              "high": 0.003662109375,
+              "includes_zero": true
+            }
+          }
+        },
+        {
+          "family": "176947 − 58982の3向き",
+          "name": "series_p5",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 8.0,
+              "low": 3.0,
+              "high": 14.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 8.0,
+              "low": 3.0,
+              "high": 14.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.0010986328125,
+              "low": -0.0028076171875,
+              "high": 0.00439453125,
+              "includes_zero": true
+            }
+          }
+        },
+        {
+          "family": "176947 − 58982の3向き",
+          "name": "series_m10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 3.0,
+              "low": -1.0,
+              "high": 7.024999999999864,
+              "includes_zero": true
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 9.0,
+              "low": 4.0,
+              "high": 15.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.0078125,
+              "low": 0.0045166015625,
+              "high": 0.0111083984375,
+              "includes_zero": false
+            }
+          }
+        },
+        {
+          "family": "176947 − 58982の3向き",
+          "name": "series_p10",
+          "metrics": {
+            "normal_count": {
+              "n": 120,
+              "point": 5.0,
+              "low": 1.0,
+              "high": 9.0,
+              "includes_zero": false
+            },
+            "anomaly_count": {
+              "n": 75,
+              "point": 6.0,
+              "low": 2.0,
+              "high": 11.0,
+              "includes_zero": false
+            },
+            "normal_fpr_median": {
+              "n": 120,
+              "point": 0.01123046875,
+              "low": 0.0040283203125,
+              "high": 0.0137939453125,
+              "includes_zero": false
+            }
+          }
+        }
+      ]
+    ]
+  ]
+}
