@@ -1,0 +1,420 @@
+{
+  "failures": [],
+  "arms": [
+    {
+      "pool": "augment",
+      "condition": "pad_synthetic_m5",
+      "n": 75,
+      "image_detected": 62,
+      "detected_argmax_outside": 46,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 16,
+        "欠陥外が合否を押す": 46,
+        "局所応答だけ残る": 13
+      },
+      "families": {
+        "Missing Component": {
+          "局所応答だけ残る": 11,
+          "欠陥外が合否を押す": 12,
+          "欠陥上で合否": 2
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 19,
+          "欠陥上で合否": 6
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 8,
+          "欠陥外が合否を押す": 15,
+          "局所応答だけ残る": 2
+        }
+      }
+    },
+    {
+      "pool": "augment",
+      "condition": "pad_synthetic_p5",
+      "n": 75,
+      "image_detected": 66,
+      "detected_argmax_outside": 51,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 15,
+        "欠陥外が合否を押す": 51,
+        "局所応答だけ残る": 9
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 16,
+          "局所応答だけ残る": 7,
+          "欠陥上で合否": 2
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 21,
+          "欠陥上で合否": 4
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 9,
+          "欠陥外が合否を押す": 14,
+          "局所応答だけ残る": 2
+        }
+      }
+    },
+    {
+      "pool": "augment",
+      "condition": "sd_original",
+      "n": 75,
+      "image_detected": 64,
+      "detected_argmax_outside": 45,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 19,
+        "欠陥外が合否を押す": 45,
+        "局所応答だけ残る": 11
+      },
+      "families": {
+        "Missing Component": {
+          "局所応答だけ残る": 8,
+          "欠陥外が合否を押す": 16,
+          "欠陥上で合否": 1
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 18,
+          "欠陥上で合否": 6,
+          "局所応答だけ残る": 1
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 12,
+          "欠陥外が合否を押す": 11,
+          "局所応答だけ残る": 2
+        }
+      }
+    },
+    {
+      "pool": "boundary",
+      "condition": "pad_restore_m5",
+      "n": 75,
+      "image_detected": 75,
+      "detected_argmax_outside": 58,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 17,
+        "欠陥外が合否を押す": 58
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 25
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 20,
+          "欠陥上で合否": 5
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 12,
+          "欠陥外が合否を押す": 13
+        }
+      }
+    },
+    {
+      "pool": "boundary",
+      "condition": "pad_restore_p5",
+      "n": 75,
+      "image_detected": 74,
+      "detected_argmax_outside": 59,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 15,
+        "欠陥外が合否を押す": 59,
+        "局所応答だけ残る": 1
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 23,
+          "局所応答だけ残る": 1,
+          "欠陥上で合否": 1
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 20,
+          "欠陥上で合否": 5
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 9,
+          "欠陥外が合否を押す": 16
+        }
+      }
+    },
+    {
+      "pool": "boundary",
+      "condition": "pad_synthetic_m5",
+      "n": 75,
+      "image_detected": 75,
+      "detected_argmax_outside": 58,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 17,
+        "欠陥外が合否を押す": 58
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 22,
+          "欠陥上で合否": 3
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 19,
+          "欠陥上で合否": 6
+        },
+        "Soldering Melt": {
+          "欠陥外が合否を押す": 17,
+          "欠陥上で合否": 8
+        }
+      }
+    },
+    {
+      "pool": "boundary",
+      "condition": "pad_synthetic_p5",
+      "n": 75,
+      "image_detected": 75,
+      "detected_argmax_outside": 62,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 13,
+        "欠陥外が合否を押す": 62
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 24,
+          "欠陥上で合否": 1
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 20,
+          "欠陥上で合否": 5
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 7,
+          "欠陥外が合否を押す": 18
+        }
+      }
+    },
+    {
+      "pool": "control",
+      "condition": "pad_synthetic_m5",
+      "n": 75,
+      "image_detected": 75,
+      "detected_argmax_outside": 58,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 17,
+        "欠陥外が合否を押す": 58
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 23,
+          "欠陥上で合否": 2
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 19,
+          "欠陥上で合否": 6
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 9,
+          "欠陥外が合否を押す": 16
+        }
+      }
+    },
+    {
+      "pool": "control",
+      "condition": "pad_synthetic_p5",
+      "n": 75,
+      "image_detected": 75,
+      "detected_argmax_outside": 63,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 12,
+        "欠陥外が合否を押す": 63
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 24,
+          "欠陥上で合否": 1
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 20,
+          "欠陥上で合否": 5
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 6,
+          "欠陥外が合否を押す": 19
+        }
+      }
+    },
+    {
+      "pool": "control",
+      "condition": "sd_original",
+      "n": 75,
+      "image_detected": 62,
+      "detected_argmax_outside": 43,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 19,
+        "欠陥外が合否を押す": 43,
+        "局所応答だけ残る": 13
+      },
+      "families": {
+        "Missing Component": {
+          "局所応答だけ残る": 10,
+          "欠陥外が合否を押す": 14,
+          "欠陥上で合否": 1
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 17,
+          "欠陥上で合否": 7,
+          "局所応答だけ残る": 1
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 11,
+          "欠陥外が合否を押す": 12,
+          "局所応答だけ残る": 2
+        }
+      }
+    },
+    {
+      "pool": "feature",
+      "condition": "feature_m5",
+      "n": 75,
+      "image_detected": 75,
+      "detected_argmax_outside": 55,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 20,
+        "欠陥外が合否を押す": 55
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 22,
+          "欠陥上で合否": 3
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 17,
+          "欠陥上で合否": 8
+        },
+        "Soldering Melt": {
+          "欠陥外が合否を押す": 16,
+          "欠陥上で合否": 9
+        }
+      }
+    },
+    {
+      "pool": "feature",
+      "condition": "feature_p5",
+      "n": 75,
+      "image_detected": 75,
+      "detected_argmax_outside": 60,
+      "majority_argmax_outside": true,
+      "labels": {
+        "欠陥上で合否": 15,
+        "欠陥外が合否を押す": 60
+      },
+      "families": {
+        "Missing Component": {
+          "欠陥外が合否を押す": 24,
+          "欠陥上で合否": 1
+        },
+        "Scratch": {
+          "欠陥外が合否を押す": 19,
+          "欠陥上で合否": 6
+        },
+        "Soldering Melt": {
+          "欠陥上で合否": 8,
+          "欠陥外が合否を押す": 17
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "対A −5°",
+      "n_anomaly": 75,
+      "dropped": 13,
+      "dropped_labels": {
+        "局所応答だけ残る": 13
+      },
+      "dropped_families": {
+        "Missing Component": 11,
+        "Soldering Melt": 2
+      },
+      "local_only": 13,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "risen": 0,
+      "risen_labels": {}
+    },
+    {
+      "pair": "対A +5°",
+      "n_anomaly": 75,
+      "dropped": 9,
+      "dropped_labels": {
+        "局所応答だけ残る": 9
+      },
+      "dropped_families": {
+        "Missing Component": 7,
+        "Soldering Melt": 2
+      },
+      "local_only": 9,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "risen": 0,
+      "risen_labels": {}
+    },
+    {
+      "pair": "対A 原画像",
+      "n_anomaly": 75,
+      "dropped": 1,
+      "dropped_labels": {
+        "局所応答だけ残る": 1
+      },
+      "dropped_families": {
+        "Missing Component": 1
+      },
+      "local_only": 1,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "risen": 3,
+      "risen_labels": {
+        "欠陥外が合否を押す": 3
+      }
+    },
+    {
+      "pair": "旧バンク −5°",
+      "n_anomaly": 75,
+      "dropped": 13,
+      "dropped_labels": {
+        "局所応答だけ残る": 13
+      },
+      "dropped_families": {
+        "Missing Component": 11,
+        "Soldering Melt": 2
+      },
+      "local_only": 13,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "risen": 0,
+      "risen_labels": {}
+    },
+    {
+      "pair": "旧バンク +5°",
+      "n_anomaly": 75,
+      "dropped": 9,
+      "dropped_labels": {
+        "局所応答だけ残る": 9
+      },
+      "dropped_families": {
+        "Missing Component": 7,
+        "Soldering Melt": 2
+      },
+      "local_only": 9,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "risen": 0,
+      "risen_labels": {}
+    }
+  ]
+}

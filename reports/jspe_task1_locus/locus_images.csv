@@ -1,0 +1,901 @@
+pool,condition,source_id,family,label,image_detected,argmax_on_defect,component_max,component_above,n_finite_components,n_components_above,reproduction_score,image_threshold,patch_threshold
+control,sd_original,Test_PCB_None_None_Missing Component_1,Missing Component,局所応答だけ残る,False,False,33.411861419677734,True,1,1,35.07337951660156,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_10,Missing Component,局所応答だけ残る,False,False,32.29366683959961,True,1,1,35.38808822631836,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_11,Missing Component,局所応答だけ残る,False,False,29.796789169311523,True,1,1,35.45253372192383,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,31.259218215942383,True,1,1,38.40798568725586,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,33.77204132080078,True,1,1,37.97609329223633,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,32.69365310668945,True,1,1,37.146419525146484,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,35.2570915222168,True,1,1,38.60340881347656,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,34.48401641845703,True,1,1,37.78590393066406,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_18,Missing Component,局所応答だけ残る,False,False,31.345727920532227,True,1,1,36.07288360595703,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_19,Missing Component,局所応答だけ残る,False,False,32.25855255126953,True,1,1,36.89712905883789,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,28.574737548828125,True,1,1,37.587181091308594,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,33.91197967529297,True,1,1,40.29390335083008,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥外が合否を押す,True,False,35.85840606689453,True,1,1,37.618743896484375,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,32.51103973388672,True,1,1,38.83467483520508,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_23,Missing Component,局所応答だけ残る,False,False,33.30361557006836,True,1,1,33.698177337646484,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,33.833534240722656,True,1,1,46.42827224731445,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,33.192222595214844,True,2,2,41.73756408691406,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,31.536081314086914,True,1,1,38.74871826171875,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,32.886985778808594,True,1,1,42.91086196899414,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,33.89345932006836,True,1,1,37.835899353027344,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_29,Missing Component,局所応答だけ残る,False,False,32.808021545410156,True,1,1,36.781333923339844,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_3,Missing Component,局所応答だけ残る,False,False,30.78045654296875,True,1,1,36.59540557861328,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_30,Missing Component,局所応答だけ残る,False,False,36.01436233520508,True,2,2,37.00826644897461,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_31,Missing Component,局所応答だけ残る,False,True,36.78908157348633,True,1,1,36.17216873168945,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥上で合否,True,True,39.65879821777344,True,1,1,39.59085464477539,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,30.998313903808594,True,1,1,42.98877716064453,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,36.047359466552734,True,1,1,39.00366973876953,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_11,Scratch,欠陥上で合否,True,True,41.79866027832031,True,1,1,41.781856536865234,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,36.26882553100586,True,1,1,39.423622131347656,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_13,Scratch,欠陥上で合否,True,True,37.93037033081055,True,3,3,37.90564727783203,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,41.54097366333008,True,4,4,41.51506423950195,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,44.56435012817383,True,1,1,44.442020416259766,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,33.790348052978516,True,1,1,38.7762451171875,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_17,Scratch,局所応答だけ残る,False,False,27.617584228515625,True,3,3,35.8908576965332,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,35.20811462402344,True,1,1,38.045955657958984,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,39.75932693481445,True,1,1,39.75135803222656,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,32.420230865478516,True,1,1,43.96480941772461,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,35.61747360229492,True,1,1,37.88658905029297,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,33.99756622314453,True,1,1,37.12127685546875,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,35.134944915771484,True,1,1,39.5863037109375,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,31.271509170532227,True,1,1,39.96326446533203,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,38.31564712524414,True,1,1,42.38631820678711,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,37.197879791259766,True,1,1,40.60499954223633,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,38.836246490478516,True,2,2,39.1191520690918,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,53.313873291015625,True,6,6,53.289939880371094,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,39.83108901977539,True,5,5,41.331844329833984,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,41.435943603515625,True,1,1,41.428165435791016,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,37.2119140625,True,1,1,41.992042541503906,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,37.893741607666016,True,1,1,39.21253967285156,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,41.77201843261719,True,1,1,41.87786102294922,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,49.640750885009766,True,1,1,49.614593505859375,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,31.514768600463867,True,1,1,38.62600326538086,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,30.765398025512695,True,1,1,39.10662078857422,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,30.665916442871094,True,1,1,37.07905960083008,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥上で合否,True,True,39.502891540527344,True,1,1,39.38490676879883,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥外が合否を押す,True,False,39.63039779663086,True,1,1,40.077308654785156,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,局所応答だけ残る,False,True,36.63722229003906,True,1,1,36.61724853515625,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,41.37672805786133,True,1,1,41.355281829833984,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,32.69607162475586,True,1,1,38.71149444580078,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,29.749942779541016,True,1,1,37.523109436035156,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,37.818634033203125,True,1,1,43.611419677734375,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,38.58198165893555,True,2,2,38.822635650634766,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,45.601051330566406,True,5,5,45.535884857177734,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,44.23397445678711,True,1,1,43.41709899902344,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,36.256202697753906,True,4,4,39.62657928466797,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,43.8137321472168,True,1,1,43.78942108154297,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥上で合否,True,True,39.94537353515625,True,1,1,39.78664016723633,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,34.56607437133789,True,1,1,38.31919860839844,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,局所応答だけ残る,False,False,31.182865142822266,True,1,1,36.486244201660156,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,48.43448257446289,True,5,5,48.40742492675781,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,42.90774154663086,True,2,2,42.68598556518555,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥上で合否,True,True,38.478485107421875,True,3,3,38.47309875488281,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,40.831851959228516,True,1,1,44.11384582519531,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,47.590511322021484,True,2,2,47.56915283203125,37.03678894042969,24.219616413116455
+control,sd_original,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,31.289100646972656,True,1,1,39.420658111572266,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,36.52851104736328,True,1,1,40.74943542480469,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,38.06120300292969,True,1,1,39.62605285644531,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,35.389671325683594,True,1,1,38.933349609375,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,38.16530227661133,True,1,1,38.930206298828125,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,40.41305923461914,True,1,1,42.5532112121582,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,40.08987808227539,True,1,1,41.83349609375,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥上で合否,True,True,45.630306243896484,True,1,1,45.52869415283203,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,43.160640716552734,True,1,1,44.409385681152344,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,34.74351501464844,True,1,1,42.756561279296875,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,36.85805892944336,True,1,1,41.083526611328125,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,36.38184356689453,True,1,1,42.780426025390625,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,38.23507308959961,True,1,1,44.17426300048828,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,46.32829284667969,True,1,1,46.311607360839844,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,39.93408966064453,True,1,1,45.5199089050293,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,37.265804290771484,True,1,1,42.83160400390625,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,38.70244216918945,True,1,1,43.470157623291016,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,38.86014938354492,True,2,2,42.845821380615234,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,38.46830749511719,True,1,1,41.49956130981445,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,38.71577453613281,True,1,1,41.93693161010742,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,39.73610305786133,True,1,1,46.5787239074707,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,38.19258117675781,True,1,1,44.31684875488281,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,38.93189239501953,True,1,1,39.48924255371094,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,39.07141876220703,True,2,2,49.08353042602539,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,38.730892181396484,True,1,1,40.500789642333984,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,40.60399627685547,True,1,1,43.60212326049805,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,34.12471389770508,True,1,1,43.069664001464844,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,35.00703048706055,True,1,1,42.572265625,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_11,Scratch,欠陥外が合否を押す,True,False,44.530086517333984,True,1,1,44.94884490966797,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,37.543556213378906,True,1,1,41.246116638183594,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,40.98219299316406,True,3,3,41.04582977294922,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,44.262535095214844,True,4,4,44.14389419555664,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,47.6674919128418,True,1,1,47.47272872924805,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,37.15669631958008,True,1,1,41.23704528808594,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,33.93784713745117,True,3,3,40.28874588012695,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,39.77758026123047,True,1,1,41.72249221801758,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,42.0213737487793,True,1,1,41.987945556640625,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,34.34506607055664,True,1,1,43.10139846801758,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,39.772483825683594,True,1,1,43.69081497192383,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_21,Scratch,欠陥上で合否,True,True,41.864986419677734,True,1,1,41.84999084472656,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,38.79298782348633,True,1,1,44.416961669921875,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,34.14295196533203,True,1,1,41.448753356933594,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,36.63701629638672,True,1,1,44.2480583190918,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,36.920230865478516,True,1,1,43.5206413269043,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,40.56977081298828,True,2,2,42.25072479248047,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,53.77503204345703,True,6,6,53.51702880859375,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,43.28874206542969,True,5,5,44.19658279418945,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_29,Scratch,欠陥外が合否を押す,True,False,42.4475212097168,True,1,1,45.209964752197266,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,37.16276168823242,True,1,1,43.389217376708984,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,40.09102249145508,True,1,1,41.66726303100586,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Scratch_31,Scratch,欠陥上で合否,True,True,42.21034240722656,True,1,1,42.204166412353516,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,50.48973846435547,True,1,1,50.47127151489258,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,35.726131439208984,True,1,1,41.49148178100586,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,38.8323974609375,True,1,1,42.475948333740234,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,36.621158599853516,True,1,1,42.70794677734375,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,43.02057647705078,True,1,1,46.60420608520508,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥外が合否を押す,True,False,41.60601043701172,True,1,1,42.419761657714844,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,38.36521530151367,True,1,1,42.08207321166992,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,43.51853942871094,True,1,1,43.50263977050781,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,39.09718322753906,True,1,1,41.15126037597656,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,36.26030349731445,True,1,1,42.3371696472168,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,41.017799377441406,True,1,1,44.45260238647461,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,40.66341781616211,True,2,2,49.19047546386719,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,48.011260986328125,True,5,5,47.996456146240234,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,42.75617980957031,True,1,1,42.69070053100586,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥上で合否,True,True,41.66598892211914,True,4,4,41.50627136230469,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,46.320064544677734,True,1,1,46.15376663208008,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥外が合否を押す,True,False,41.53155517578125,True,1,1,41.79203414916992,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,41.20171356201172,True,1,1,41.32102584838867,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,37.85529708862305,True,1,1,42.13911056518555,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,50.28189468383789,True,5,5,50.242584228515625,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,42.27693176269531,True,2,2,42.048587799072266,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,38.34926223754883,True,3,3,44.10785675048828,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,40.22079086303711,True,1,1,50.7570686340332,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,48.25030517578125,True,2,2,48.16447830200195,37.03678894042969,24.219616413116455
+control,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,37.33186340332031,True,1,1,40.57126998901367,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,34.654022216796875,True,1,1,43.29988098144531,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,39.100643157958984,True,1,1,39.527565002441406,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,37.05766296386719,True,1,1,38.48434829711914,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,37.22252655029297,True,1,1,38.514137268066406,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,37.29469299316406,True,1,1,42.228553771972656,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,37.143463134765625,True,1,1,38.84327697753906,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,39.21281051635742,True,1,1,39.27285385131836,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,39.108497619628906,True,1,1,41.215782165527344,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,36.737361907958984,True,1,1,39.83391571044922,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,34.177330017089844,True,1,1,44.15557098388672,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,35.42668151855469,True,1,1,40.862945556640625,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,37.998779296875,True,1,1,41.04995346069336,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,41.49383544921875,True,1,1,41.40995788574219,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,36.41321563720703,True,1,1,39.287994384765625,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,35.699153900146484,True,1,1,41.09334182739258,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,35.6228141784668,True,1,1,43.681915283203125,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,35.456703186035156,True,2,2,42.14698791503906,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,36.82487487792969,True,1,1,40.47806167602539,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,36.734798431396484,True,1,1,44.52674865722656,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,37.133995056152344,True,1,1,38.98312759399414,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,37.16038131713867,True,1,1,40.977439880371094,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,34.866668701171875,True,1,1,38.84685516357422,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,36.710716247558594,True,2,2,39.925750732421875,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,38.23563766479492,True,1,1,41.27975845336914,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,41.05432891845703,True,1,1,41.13823318481445,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,34.0417366027832,True,1,1,44.01362609863281,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,38.2418212890625,True,1,1,44.205406188964844,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_11,Scratch,欠陥外が合否を押す,True,False,42.26436233520508,True,1,1,44.27629089355469,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,38.33790969848633,True,1,1,40.8044319152832,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,39.55863571166992,True,3,3,40.03428649902344,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,42.03118133544922,True,4,4,42.024009704589844,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_15,Scratch,欠陥外が合否を押す,True,False,44.75220489501953,True,1,1,46.65271759033203,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,37.52979278564453,True,1,1,41.92694854736328,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,33.559410095214844,True,3,3,41.451622009277344,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,38.37508773803711,True,1,1,41.62785339355469,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,41.28141403198242,True,1,1,41.26197052001953,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,34.36384201049805,True,1,1,46.86469268798828,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_20,Scratch,欠陥上で合否,True,True,41.72121810913086,True,1,1,41.673492431640625,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,38.54154586791992,True,1,1,42.40671920776367,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,36.90681838989258,True,1,1,39.281455993652344,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,33.01321029663086,True,1,1,41.37713623046875,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,35.07341766357422,True,1,1,44.55477523803711,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,38.305057525634766,True,1,1,41.59259033203125,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,39.62225341796875,True,2,2,41.69001007080078,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,51.15522766113281,True,6,6,50.9162712097168,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,41.3173942565918,True,5,5,43.991180419921875,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,43.40947723388672,True,1,1,43.402862548828125,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,38.195655822753906,True,1,1,41.66880798339844,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,37.7471809387207,True,1,1,44.95608901977539,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,42.09603500366211,True,1,1,44.97736740112305,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,50.35226058959961,True,1,1,50.258018493652344,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,34.815711975097656,True,1,1,41.15454864501953,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,36.81577682495117,True,1,1,41.296627044677734,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,34.129276275634766,True,1,1,41.167945861816406,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,40.45024490356445,True,1,1,40.85612869262695,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥外が合否を押す,True,False,42.13884353637695,True,1,1,42.209835052490234,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,39.63401794433594,True,1,1,42.0257568359375,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥外が合否を押す,True,False,42.08011245727539,True,1,1,42.795684814453125,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,36.671913146972656,True,1,1,43.84449768066406,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,35.325897216796875,True,1,1,40.934356689453125,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,38.601234436035156,True,1,1,44.245601654052734,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,39.84629821777344,True,2,2,42.81002426147461,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,46.467079162597656,True,5,5,46.01767349243164,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,42.3192024230957,True,1,1,42.247798919677734,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,42.092857360839844,True,4,4,43.0599365234375,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,44.800201416015625,True,1,1,44.577911376953125,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥外が合否を押す,True,False,41.1031608581543,True,1,1,41.944908142089844,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,39.12657928466797,True,1,1,43.560184478759766,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,36.77165222167969,True,1,1,39.51027297973633,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,48.343387603759766,True,5,5,48.32212829589844,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥外が合否を押す,True,False,42.169185638427734,True,2,2,43.37549591064453,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,37.80844497680664,True,3,3,40.00799560546875,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,40.8902587890625,True,1,1,45.504756927490234,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,49.35560989379883,True,2,2,49.282657623291016,37.03678894042969,24.219616413116455
+control,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,35.11247253417969,True,1,1,44.675193786621094,37.03678894042969,24.219616413116455
+augment,sd_original,Test_PCB_None_None_Missing Component_1,Missing Component,局所応答だけ残る,False,False,33.411861419677734,True,1,1,35.28538131713867,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_10,Missing Component,局所応答だけ残る,False,False,33.82715606689453,True,1,1,36.296058654785156,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_11,Missing Component,局所応答だけ残る,False,False,31.701379776000977,True,1,1,37.22809600830078,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,33.42353820800781,True,1,1,39.05152130126953,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,34.99358367919922,True,1,1,38.02836227416992,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,34.08572769165039,True,1,1,37.709083557128906,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,36.77924728393555,True,1,1,39.61407470703125,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,35.864776611328125,True,1,1,39.03773498535156,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,32.248046875,True,1,1,37.69668197631836,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_19,Missing Component,局所応答だけ残る,False,False,33.95521926879883,True,1,1,37.03612518310547,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,30.223241806030273,True,1,1,38.22939682006836,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,35.36851119995117,True,1,1,40.30278015136719,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥外が合否を押す,True,False,36.47822952270508,True,1,1,38.361454010009766,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,34.61736297607422,True,1,1,38.54886245727539,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_23,Missing Component,局所応答だけ残る,False,False,34.958763122558594,True,1,1,35.54584503173828,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,33.833534240722656,True,1,1,46.85859298706055,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,34.373779296875,True,2,2,44.33195114135742,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,34.600650787353516,True,1,1,39.53609848022461,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,34.455631256103516,True,1,1,44.57964324951172,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_28,Missing Component,局所応答だけ残る,False,False,34.008487701416016,True,1,1,37.068851470947266,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_29,Missing Component,局所応答だけ残る,False,False,33.65279769897461,True,1,1,36.434391021728516,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,34.02518081665039,True,1,1,37.837257385253906,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,36.677528381347656,True,2,2,37.95786666870117,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_31,Missing Component,局所応答だけ残る,False,True,37.599632263183594,True,1,1,37.513545989990234,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥上で合否,True,True,39.65879821777344,True,1,1,39.649356842041016,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,31.86252784729004,True,1,1,43.054359436035156,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,36.43851852416992,True,1,1,41.93606185913086,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_11,Scratch,欠陥上で合否,True,True,41.57463455200195,True,1,1,41.55202865600586,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,36.33287811279297,True,1,1,39.04479217529297,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,36.88691711425781,True,3,3,39.15324401855469,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,40.81610870361328,True,4,4,40.7933464050293,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,44.69514083862305,True,1,1,44.65330123901367,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,34.068084716796875,True,1,1,40.527191162109375,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_17,Scratch,局所応答だけ残る,False,False,28.591888427734375,True,3,3,37.01615524291992,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,34.93821334838867,True,1,1,38.556392669677734,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,39.75932693481445,True,1,1,39.7283821105957,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,32.62681198120117,True,1,1,41.177066802978516,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,35.50154113769531,True,1,1,38.18428421020508,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,35.3701057434082,True,1,1,39.36384582519531,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,35.134944915771484,True,1,1,40.86946105957031,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,32.89409637451172,True,1,1,40.60283660888672,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,38.61838912963867,True,1,1,42.15437698364258,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,37.48127746582031,True,1,1,40.60886764526367,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,38.567626953125,True,2,2,40.98133087158203,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,52.58454895019531,True,6,6,52.57710647583008,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,41.114219665527344,True,5,5,42.84090805053711,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,45.275028228759766,True,1,1,45.166412353515625,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,37.2119140625,True,1,1,42.48227310180664,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,38.17897033691406,True,1,1,42.4658203125,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,41.180274963378906,True,1,1,42.78550338745117,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,47.39817428588867,True,1,1,47.39384841918945,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,33.03376388549805,True,1,1,39.120445251464844,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,32.04331970214844,True,1,1,38.18646240234375,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,32.75648498535156,True,1,1,37.71095275878906,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥上で合否,True,True,39.52296829223633,True,1,1,39.50994873046875,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥外が合否を押す,True,False,39.63039779663086,True,1,1,40.70083999633789,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,局所応答だけ残る,False,False,36.441307067871094,True,1,1,36.48353576660156,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,41.14228820800781,True,1,1,41.04834747314453,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,36.55289840698242,True,1,1,40.042510986328125,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,31.096654891967773,True,1,1,38.699214935302734,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,37.97673416137695,True,1,1,43.8531494140625,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥上で合否,True,True,38.676544189453125,True,2,2,38.54740524291992,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,44.764060974121094,True,5,5,44.7055549621582,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,44.23397445678711,True,1,1,44.227874755859375,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,37.18794631958008,True,4,4,39.57803726196289,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,43.8137321472168,True,1,1,43.80988693237305,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥上で合否,True,True,40.7567024230957,True,1,1,40.75630569458008,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,34.39630126953125,True,1,1,39.95255661010742,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,局所応答だけ残る,False,False,33.61561965942383,True,1,1,36.341312408447266,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,48.66081619262695,True,5,5,48.65005111694336,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,43.234642028808594,True,2,2,43.023658752441406,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥上で合否,True,True,39.76148223876953,True,3,3,39.74878692626953,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,41.38348388671875,True,1,1,44.17966842651367,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,47.99920654296875,True,2,2,47.98594284057617,37.689165115356445,25.81197500228882
+augment,sd_original,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,31.88982582092285,True,1,1,40.270484924316406,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_1,Missing Component,局所応答だけ残る,False,False,31.507904052734375,True,1,1,36.168235778808594,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_10,Missing Component,局所応答だけ残る,False,False,33.39572525024414,True,1,1,35.16667175292969,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_11,Missing Component,局所応答だけ残る,False,False,34.40071487426758,True,1,1,37.14752197265625,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_12,Missing Component,局所応答だけ残る,False,False,31.238887786865234,True,1,1,37.022220611572266,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,36.418216705322266,True,1,1,38.19734573364258,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_14,Missing Component,局所応答だけ残る,False,False,33.4354133605957,True,1,1,36.12964630126953,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥上で合否,True,True,41.4483757019043,True,1,1,41.43563461303711,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,38.82964324951172,True,1,1,39.2762565612793,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_18,Missing Component,局所応答だけ残る,False,False,30.915380477905273,True,1,1,37.66670608520508,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_19,Missing Component,局所応答だけ残る,False,False,33.677223205566406,True,1,1,36.24603271484375,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_2,Missing Component,局所応答だけ残る,False,False,31.51179313659668,True,1,1,36.94343566894531,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_20,Missing Component,局所応答だけ残る,False,False,31.827354431152344,True,1,1,35.5858154296875,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,42.24033737182617,True,1,1,42.15192794799805,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,34.20640563964844,True,1,1,40.417564392089844,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,33.25017547607422,True,1,1,37.94548416137695,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,33.56724166870117,True,1,1,43.45615005493164,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,35.19163513183594,True,2,2,41.31788635253906,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,33.792701721191406,True,1,1,38.670989990234375,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,33.35783386230469,True,1,1,42.93990707397461,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,32.092403411865234,True,1,1,38.13120651245117,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_29,Missing Component,局所応答だけ残る,False,False,34.55214309692383,True,1,1,36.24082565307617,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,31.19496726989746,True,1,1,37.80580139160156,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,36.043418884277344,True,2,2,39.91172790527344,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_31,Missing Component,局所応答だけ残る,False,False,35.09598922729492,True,1,1,37.3404655456543,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,36.31161117553711,True,1,1,38.74321365356445,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,31.536739349365234,True,1,1,41.78470993041992,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,32.4005241394043,True,1,1,40.98674011230469,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_11,Scratch,欠陥上で合否,True,True,41.1385383605957,True,1,1,41.13136672973633,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,35.76957321166992,True,1,1,40.26537322998047,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,37.17476272583008,True,3,3,41.900856018066406,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,40.46535873413086,True,4,4,40.461421966552734,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,44.52597427368164,True,1,1,44.43781661987305,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,35.118499755859375,True,1,1,41.90655517578125,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,30.625150680541992,True,3,3,37.74428176879883,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,36.49155807495117,True,1,1,38.71443557739258,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,40.95463180541992,True,1,1,40.954071044921875,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,32.85956573486328,True,1,1,41.196189880371094,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,33.74774169921875,True,1,1,37.7108268737793,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,34.48914337158203,True,1,1,38.42070007324219,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,36.6856689453125,True,1,1,41.8058967590332,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,31.032712936401367,True,1,1,39.76980209350586,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,34.81608963012695,True,1,1,40.22616958618164,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,36.60558319091797,True,1,1,39.37229537963867,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,36.82827377319336,True,2,2,38.946170806884766,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,52.48704147338867,True,6,6,52.44462585449219,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_28,Scratch,欠陥上で合否,True,True,40.955745697021484,True,5,5,40.954444885253906,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_29,Scratch,欠陥外が合否を押す,True,False,42.9797477722168,True,1,1,42.99937438964844,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,36.370906829833984,True,1,1,39.06499481201172,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,38.92074966430664,True,1,1,38.906620025634766,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,39.899017333984375,True,1,1,41.614898681640625,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,48.203041076660156,True,1,1,48.15631103515625,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,33.01150894165039,True,1,1,38.5904655456543,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,33.29836654663086,True,1,1,38.76171875,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,32.0762939453125,True,1,1,38.520973205566406,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥上で合否,True,True,39.51238250732422,True,1,1,39.47578430175781,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥外が合否を押す,True,False,37.71148681640625,True,1,1,38.1374397277832,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,局所応答だけ残る,False,False,35.01146697998047,True,1,1,36.59206771850586,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,42.438575744628906,True,1,1,42.43669891357422,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,36.047035217285156,True,1,1,39.10626983642578,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,32.6883430480957,True,1,1,38.29145812988281,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,37.52932357788086,True,1,1,42.27191925048828,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,37.80421447753906,True,2,2,45.46049880981445,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,44.54680252075195,True,5,5,44.5109748840332,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥外が合否を押す,True,False,37.202877044677734,True,1,1,39.01201629638672,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,37.6620979309082,True,4,4,37.90068054199219,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,44.10662841796875,True,1,1,44.09834289550781,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥外が合否を押す,True,False,38.987510681152344,True,1,1,40.04214859008789,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,36.095306396484375,True,1,1,38.400760650634766,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,局所応答だけ残る,False,False,29.803638458251953,True,1,1,37.0324592590332,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,48.6032600402832,True,5,5,48.513954162597656,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,41.324920654296875,True,2,2,41.26447296142578,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,38.34885787963867,True,3,3,43.226470947265625,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,39.23536682128906,True,1,1,45.34242248535156,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,44.702552795410156,True,2,2,44.65071105957031,37.689165115356445,25.81197500228882
+augment,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,33.864749908447266,True,1,1,38.2741584777832,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,32.12808609008789,True,1,1,38.50529479980469,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,35.877437591552734,True,1,1,38.06199645996094,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_11,Missing Component,局所応答だけ残る,False,False,32.47175598144531,True,1,1,37.64396667480469,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_12,Missing Component,局所応答だけ残る,False,False,33.76277160644531,True,1,1,37.525936126708984,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,35.3530387878418,True,1,1,38.5656852722168,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_14,Missing Component,局所応答だけ残る,False,False,32.72344970703125,True,1,1,36.166622161865234,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,37.39595031738281,True,1,1,39.74968338012695,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,34.60161209106445,True,1,1,39.464454650878906,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,32.82462692260742,True,1,1,38.500118255615234,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,34.49473571777344,True,1,1,39.19918441772461,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,31.414302825927734,True,1,1,40.68603515625,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_20,Missing Component,局所応答だけ残る,False,False,33.02634048461914,True,1,1,36.52690505981445,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,40.3492431640625,True,1,1,40.28630447387695,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_22,Missing Component,局所応答だけ残る,False,False,34.70809555053711,True,1,1,37.24775695800781,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_23,Missing Component,局所応答だけ残る,False,False,33.82491683959961,True,1,1,36.07478332519531,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,32.81609344482422,True,1,1,44.12260055541992,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,33.960784912109375,True,2,2,40.596778869628906,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,35.76093673706055,True,1,1,38.46461486816406,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,35.492984771728516,True,1,1,45.497344970703125,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_28,Missing Component,局所応答だけ残る,False,False,35.88159942626953,True,1,1,37.04623031616211,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,35.369747161865234,True,1,1,38.77527618408203,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,32.62022399902344,True,1,1,38.16133499145508,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,35.34223175048828,True,2,2,39.28770065307617,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,35.373687744140625,True,1,1,38.287498474121094,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥上で合否,True,True,38.44621276855469,True,1,1,38.444950103759766,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,31.184995651245117,True,1,1,43.19090270996094,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,35.97893142700195,True,1,1,40.94366455078125,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_11,Scratch,欠陥外が合否を押す,True,False,41.183082580566406,True,1,1,41.99808120727539,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,37.88169860839844,True,1,1,40.33656692504883,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,35.763458251953125,True,3,3,40.335025787353516,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_14,Scratch,欠陥外が合否を押す,True,False,39.603824615478516,True,4,4,41.73347854614258,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,43.538612365722656,True,1,1,43.527130126953125,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,33.91404724121094,True,1,1,41.950252532958984,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,31.295841217041016,True,3,3,38.63545608520508,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,31.452608108520508,True,1,1,41.74186706542969,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,41.28141403198242,True,1,1,41.21891403198242,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,32.861785888671875,True,1,1,44.92414474487305,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,32.66944885253906,True,1,1,39.585208892822266,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,33.57605743408203,True,1,1,41.19673538208008,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,35.90150451660156,True,1,1,38.61452102661133,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,29.297603607177734,True,1,1,38.56893539428711,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,36.47152328491211,True,1,1,43.21046829223633,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,38.6267204284668,True,1,1,41.791805267333984,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,36.177406311035156,True,2,2,40.76862716674805,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,50.867332458496094,True,6,5,50.86281967163086,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,39.50656509399414,True,5,5,43.837623596191406,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,43.25837707519531,True,1,1,43.24359130859375,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,38.71990966796875,True,1,1,42.50943374633789,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,37.525733947753906,True,1,1,41.26764678955078,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,41.05302810668945,True,1,1,45.437591552734375,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,47.45187759399414,True,1,1,47.43425369262695,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,31.47144889831543,True,1,1,40.47483444213867,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,33.193450927734375,True,1,1,40.34381866455078,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,局所応答だけ残る,False,False,32.15884780883789,True,1,1,36.91819381713867,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,37.6310920715332,True,1,1,38.142303466796875,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥上で合否,True,True,39.00236511230469,True,1,1,38.99531555175781,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,35.39292526245117,True,1,1,38.49367141723633,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,40.7568473815918,True,1,1,40.75091552734375,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,33.982059478759766,True,1,1,40.894256591796875,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,31.747716903686523,True,1,1,41.781944274902344,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,37.12053298950195,True,1,1,41.84910583496094,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,38.25165939331055,True,2,2,39.54562759399414,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,45.702186584472656,True,5,5,45.68570327758789,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,40.92346954345703,True,1,1,40.89557647705078,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,38.147727966308594,True,4,4,42.91554260253906,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,43.3813362121582,True,1,1,43.366493225097656,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥上で合否,True,True,40.85603713989258,True,1,1,40.76898956298828,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,34.16751480102539,True,1,1,38.62678146362305,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,局所応答だけ残る,False,False,31.572275161743164,True,1,1,37.56159210205078,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,48.343387603759766,True,5,5,48.32356643676758,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥外が合否を押す,True,False,40.55326461791992,True,2,2,42.08821487426758,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,35.24437713623047,True,3,3,40.30746841430664,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,39.486331939697266,True,1,1,44.228721618652344,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,46.93336868286133,True,2,2,46.8892822265625,37.689165115356445,25.81197500228882
+augment,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,32.68491744995117,True,1,1,44.80619812011719,37.689165115356445,25.81197500228882
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,36.5265998840332,True,1,1,40.76035690307617,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,38.79338455200195,True,1,1,38.941226959228516,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,35.1996955871582,True,1,1,39.02776336669922,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥上で合否,True,True,39.39316177368164,True,1,1,39.30605697631836,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,39.48855209350586,True,1,1,42.461585998535156,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,39.94075012207031,True,1,1,41.083648681640625,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥上で合否,True,True,45.0261116027832,True,1,1,44.978580474853516,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,41.8676643371582,True,1,1,44.0375862121582,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,34.64200210571289,True,1,1,42.723419189453125,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,37.369876861572266,True,1,1,40.86307144165039,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,34.61529541015625,True,1,1,43.022422790527344,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,37.38862228393555,True,1,1,43.80781936645508,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,45.60374069213867,True,1,1,45.46233367919922,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,39.7960319519043,True,1,1,45.00954818725586,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,37.370269775390625,True,1,1,42.630775451660156,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,37.865135192871094,True,1,1,43.777862548828125,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,38.607147216796875,True,2,2,42.25309753417969,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,38.37921142578125,True,1,1,41.50027084350586,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,38.5771598815918,True,1,1,41.919002532958984,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,40.08842849731445,True,1,1,46.28850555419922,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,37.8151741027832,True,1,1,43.66926956176758,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,38.64316177368164,True,1,1,39.37208557128906,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,39.134033203125,True,2,2,48.50205993652344,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,37.95694351196289,True,1,1,40.50675964355469,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,40.603599548339844,True,1,1,44.17734909057617,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,34.153961181640625,True,1,1,43.05487060546875,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,34.674652099609375,True,1,1,42.04792404174805,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_11,Scratch,欠陥外が合否を押す,True,False,44.5284538269043,True,1,1,45.12616729736328,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,37.54369354248047,True,1,1,41.24625015258789,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_13,Scratch,欠陥上で合否,True,True,40.881866455078125,True,3,3,40.76704025268555,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,44.261287689208984,True,4,4,44.12096405029297,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,47.66797637939453,True,1,1,47.45027160644531,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,37.43418884277344,True,1,1,40.8183708190918,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,33.93890380859375,True,3,3,39.84422302246094,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,40.00758743286133,True,1,1,41.73382568359375,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,42.02056121826172,True,1,1,42.00455856323242,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,34.89380645751953,True,1,1,43.02193832397461,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,39.38417434692383,True,1,1,42.636966705322266,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,41.577693939208984,True,1,1,41.875,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,38.080501556396484,True,1,1,43.55205154418945,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,33.89884567260742,True,1,1,41.16100311279297,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,36.6373176574707,True,1,1,44.17405319213867,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,36.91729736328125,True,1,1,43.52507400512695,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,40.22921371459961,True,2,2,41.98233413696289,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,53.40495300292969,True,6,6,53.03700637817383,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,43.291107177734375,True,5,5,44.87938690185547,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,43.356849670410156,True,1,1,43.14365005493164,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,37.16066360473633,True,1,1,43.39393615722656,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,40.234188079833984,True,1,1,41.564544677734375,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,41.60247802734375,True,1,1,41.54844665527344,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥外が合否を押す,True,False,50.490020751953125,True,1,1,50.92356491088867,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,36.39773178100586,True,1,1,41.41456985473633,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,38.083045959472656,True,1,1,41.42353439331055,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,37.49087142944336,True,1,1,42.58544921875,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,42.953758239746094,True,1,1,46.96383285522461,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥外が合否を押す,True,False,42.58545684814453,True,1,1,42.365882873535156,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,36.8357048034668,True,1,1,42.65800094604492,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,43.52024459838867,True,1,1,43.51310348510742,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,38.67649459838867,True,1,1,41.15076446533203,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,36.88036346435547,True,1,1,42.48561096191406,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,41.7326774597168,True,1,1,44.732994079589844,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,40.60057067871094,True,2,2,49.075233459472656,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,48.01126480102539,True,5,5,47.973655700683594,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥外が合否を押す,True,False,42.75661087036133,True,1,1,43.05807113647461,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥上で合否,True,True,41.41919708251953,True,4,4,41.40621566772461,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,46.425437927246094,True,1,1,46.36479568481445,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥外が合否を押す,True,False,40.755619049072266,True,1,1,42.24062728881836,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥上で合否,True,True,41.14497756958008,True,1,1,41.046844482421875,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,37.19607162475586,True,1,1,42.0158576965332,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,50.58222961425781,True,5,5,50.55784606933594,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,42.27568435668945,True,2,2,42.15557861328125,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,38.347938537597656,True,3,3,43.80559539794922,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,40.220703125,True,1,1,51.7219352722168,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,47.15016174316406,True,2,2,47.122894287109375,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_m5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,37.170494079589844,True,1,1,41.79647445678711,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,35.26181411743164,True,1,1,43.540340423583984,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,38.38859939575195,True,1,1,39.5802116394043,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,36.58052444458008,True,1,1,38.66891860961914,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,36.595985412597656,True,1,1,38.51829528808594,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,36.21210861206055,True,1,1,41.21522903442383,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,36.078636169433594,True,1,1,38.91800308227539,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,39.54209518432617,True,1,1,39.76720428466797,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,39.499752044677734,True,1,1,41.21017074584961,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,36.66885757446289,True,1,1,40.721309661865234,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,34.68920135498047,True,1,1,44.59183120727539,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,35.21590805053711,True,1,1,40.437744140625,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,37.71314239501953,True,1,1,41.02831268310547,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,41.4935417175293,True,1,1,41.42234420776367,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,36.9393424987793,True,1,1,39.980690002441406,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,34.39360427856445,True,1,1,41.35505676269531,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,36.223426818847656,True,1,1,43.767208099365234,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,35.43966293334961,True,2,2,41.71155548095703,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,37.044498443603516,True,1,1,40.3737907409668,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,36.73487854003906,True,1,1,44.4974479675293,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,37.1343879699707,True,1,1,38.98786163330078,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,37.18605041503906,True,1,1,39.798065185546875,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,35.13655090332031,True,1,1,39.40813446044922,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,35.92509841918945,True,2,2,39.94771194458008,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,38.236083984375,True,1,1,40.4974479675293,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,40.985897064208984,True,1,1,41.56825256347656,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,33.82851028442383,True,1,1,43.37576675415039,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,38.24249267578125,True,1,1,44.16818618774414,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_11,Scratch,欠陥外が合否を押す,True,False,42.262359619140625,True,1,1,43.86883544921875,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,38.33735656738281,True,1,1,40.52946090698242,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,39.55984115600586,True,3,3,39.48271560668945,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,42.0291748046875,True,4,4,42.022727966308594,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_15,Scratch,欠陥外が合否を押す,True,False,45.03514099121094,True,1,1,45.67097854614258,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,37.531288146972656,True,1,1,41.63235092163086,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,33.42618179321289,True,3,3,41.82878112792969,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,37.78643035888672,True,1,1,41.709564208984375,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,41.28091812133789,True,1,1,41.274864196777344,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,34.161109924316406,True,1,1,45.98664093017578,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_20,Scratch,欠陥上で合否,True,True,42.00175476074219,True,1,1,41.9478874206543,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,37.808258056640625,True,1,1,41.89457702636719,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,35.90205383300781,True,1,1,39.26410675048828,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,32.740726470947266,True,1,1,41.3633918762207,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,35.072872161865234,True,1,1,43.858238220214844,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,38.30490493774414,True,1,1,42.077205657958984,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,39.620304107666016,True,2,2,41.29941177368164,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,50.845123291015625,True,6,6,50.638275146484375,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,41.315608978271484,True,5,5,43.94487762451172,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,44.64109420776367,True,1,1,44.53289031982422,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,38.19504165649414,True,1,1,42.57614517211914,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,37.747314453125,True,1,1,43.905452728271484,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,42.095489501953125,True,1,1,45.02737045288086,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,49.70743179321289,True,1,1,49.69664001464844,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,34.0677604675293,True,1,1,41.58991622924805,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,36.34779357910156,True,1,1,41.618324279785156,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,35.95481872558594,True,1,1,41.15959930419922,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,40.940948486328125,True,1,1,40.99855041503906,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥上で合否,True,True,42.24607467651367,True,1,1,42.14799118041992,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,38.43375778198242,True,1,1,42.04368591308594,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥外が合否を押す,True,False,42.000885009765625,True,1,1,42.75543212890625,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,37.171817779541016,True,1,1,43.55561828613281,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,35.59919738769531,True,1,1,41.79332733154297,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,37.10551071166992,True,1,1,44.55240249633789,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,39.84706497192383,True,2,2,43.00776290893555,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,46.0886116027832,True,5,5,46.03168487548828,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,42.318870544433594,True,1,1,42.25727844238281,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,42.092315673828125,True,4,4,42.63408279418945,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,44.87168502807617,True,1,1,44.847984313964844,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥外が合否を押す,True,False,41.507198333740234,True,1,1,42.018043518066406,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,39.12843322753906,True,1,1,44.15484619140625,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,35.352840423583984,True,1,1,40.06062316894531,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,48.34479904174805,True,5,5,48.32721710205078,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥外が合否を押す,True,False,41.8964729309082,True,2,2,42.806549072265625,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,37.842227935791016,True,3,3,39.905399322509766,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,40.890933990478516,True,1,1,45.529151916503906,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,49.35506057739258,True,2,2,49.31486892700195,36.28824043273926,24.215826511383057
+boundary,pad_synthetic_p5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,34.66902542114258,True,1,1,43.02374267578125,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,34.85554885864258,True,1,1,38.44725036621094,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,33.8455696105957,True,1,1,38.29104995727539,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,33.35496520996094,True,1,1,40.0565185546875,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,31.886287689208984,True,1,1,40.82484436035156,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,34.50959396362305,True,1,1,40.71763610839844,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,36.66510772705078,True,1,1,40.169700622558594,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,38.66417694091797,True,1,1,43.42095184326172,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,35.655948638916016,True,1,1,41.90241622924805,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,33.34246063232422,True,1,1,38.26374816894531,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,34.536128997802734,True,1,1,38.80875778198242,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,31.74649429321289,True,1,1,42.18124008178711,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,34.228694915771484,True,1,1,40.405609130859375,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥外が合否を押す,True,False,38.50088882446289,True,1,1,38.761104583740234,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,34.20248794555664,True,1,1,38.618648529052734,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,35.469974517822266,True,1,1,37.894588470458984,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,35.0439453125,True,1,1,44.456146240234375,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,35.44153594970703,True,2,2,41.238525390625,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,33.67729568481445,True,1,1,40.46369171142578,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,34.76754379272461,True,1,1,43.949005126953125,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,34.50495147705078,True,1,1,38.50279998779297,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,33.85517501831055,True,1,1,39.572853088378906,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,35.79199981689453,True,1,1,40.85956954956055,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,36.32723617553711,True,2,2,39.53696823120117,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,38.827545166015625,True,1,1,38.81312561035156,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,38.245914459228516,True,1,1,38.589012145996094,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,33.413814544677734,True,1,1,42.67422103881836,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,36.36717224121094,True,1,1,41.90623092651367,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_11,Scratch,欠陥上で合否,True,True,41.204708099365234,True,1,1,41.16737365722656,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,37.243019104003906,True,1,1,42.5202751159668,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,39.22422790527344,True,3,3,40.50470733642578,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,40.40064239501953,True,4,4,40.36691665649414,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,45.629547119140625,True,1,1,45.213199615478516,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,35.6276741027832,True,1,1,42.961669921875,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,30.456247329711914,True,3,3,37.98545455932617,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,35.27404022216797,True,1,1,40.55324172973633,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,39.84006118774414,True,1,1,39.83733367919922,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,35.442596435546875,True,1,1,44.39921951293945,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,37.251468658447266,True,1,1,39.09282302856445,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,35.04902267456055,True,1,1,38.84949493408203,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,35.060298919677734,True,1,1,42.09668731689453,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,32.1119270324707,True,1,1,40.63935470581055,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,38.58618927001953,True,1,1,42.25888442993164,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,37.135955810546875,True,1,1,41.97598648071289,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,40.030391693115234,True,2,2,42.07801055908203,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,52.04279327392578,True,6,6,51.91560363769531,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,41.44571304321289,True,5,5,41.96034622192383,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_29,Scratch,欠陥外が合否を押す,True,False,42.02741622924805,True,1,1,42.38725280761719,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,37.06072235107422,True,1,1,43.08366775512695,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,39.27811813354492,True,1,1,42.84769821166992,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,41.608848571777344,True,1,1,42.56068420410156,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,50.31154251098633,True,1,1,50.30278015136719,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,34.060020446777344,True,1,1,40.53358840942383,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,35.28956604003906,True,1,1,41.54164123535156,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,35.01421356201172,True,1,1,38.70653533935547,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,40.8535270690918,True,1,1,40.92659378051758,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥上で合否,True,True,40.76614761352539,True,1,1,40.71577453613281,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥上で合否,True,True,39.317344665527344,True,1,1,39.281837463378906,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,42.18351364135742,True,1,1,42.166961669921875,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,36.92996597290039,True,1,1,39.706764221191406,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,36.44261169433594,True,1,1,40.965301513671875,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,37.553951263427734,True,1,1,43.061649322509766,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥上で合否,True,True,39.589847564697266,True,2,2,39.582550048828125,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,47.6329345703125,True,5,5,47.48792266845703,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,42.157588958740234,True,1,1,41.933658599853516,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,40.74551773071289,True,4,4,42.22649002075195,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,42.5294075012207,True,1,1,42.504947662353516,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥上で合否,True,True,42.34383010864258,True,1,1,42.334041595458984,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,35.666725158691406,True,1,1,38.33785629272461,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,35.81342697143555,True,1,1,38.25321960449219,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,47.88574981689453,True,5,5,47.865570068359375,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,43.80986785888672,True,2,2,43.749176025390625,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,39.44919967651367,True,3,3,40.42605209350586,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,40.56889724731445,True,1,1,46.350364685058594,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,46.15024948120117,True,2,2,45.92571258544922,36.28824043273926,24.215826511383057
+boundary,pad_restore_m5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,34.933349609375,True,1,1,43.60123062133789,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,35.018619537353516,True,1,1,39.74473190307617,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,33.40560531616211,True,1,1,37.551841735839844,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,33.2446403503418,True,1,1,37.305580139160156,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,33.80025100708008,True,1,1,39.96601104736328,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,35.47056198120117,True,1,1,39.53901672363281,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,33.85810089111328,True,1,1,40.06904983520508,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,39.54531478881836,True,1,1,40.61277389526367,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,35.36264419555664,True,1,1,40.700687408447266,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,34.67622375488281,True,1,1,37.917415618896484,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,31.681211471557617,True,1,1,39.94572448730469,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,30.661203384399414,True,1,1,41.33937454223633,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,36.055580139160156,True,1,1,40.780982971191406,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥外が合否を押す,True,False,38.599456787109375,True,1,1,39.09463882446289,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,36.654823303222656,True,1,1,38.71272277832031,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_23,Missing Component,局所応答だけ残る,False,False,35.94334030151367,True,1,1,35.96348571777344,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,33.40999984741211,True,1,1,44.23025894165039,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,37.03211975097656,True,2,2,41.97446823120117,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,33.57743835449219,True,1,1,39.7022590637207,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,34.77379608154297,True,1,1,41.54667663574219,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,35.402252197265625,True,1,1,38.449859619140625,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,34.161190032958984,True,1,1,40.142616271972656,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,35.046661376953125,True,1,1,38.495338439941406,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,35.604454040527344,True,2,2,40.025238037109375,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,37.527488708496094,True,1,1,38.474063873291016,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥上で合否,True,True,39.185333251953125,True,1,1,39.03836441040039,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,31.828704833984375,True,1,1,44.76778793334961,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,34.58600616455078,True,1,1,43.12815856933594,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_11,Scratch,欠陥上で合否,True,True,41.894813537597656,True,1,1,41.849056243896484,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,36.32408142089844,True,1,1,42.376346588134766,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,38.87175369262695,True,3,3,41.607521057128906,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_14,Scratch,欠陥外が合否を押す,True,False,40.33433151245117,True,4,4,41.15388488769531,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,44.981876373291016,True,1,1,44.491214752197266,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,33.9080924987793,True,1,1,41.826900482177734,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,28.670202255249023,True,3,3,38.51875686645508,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,35.42478561401367,True,1,1,40.33932876586914,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,40.45989990234375,True,1,1,40.45719909667969,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,32.97211837768555,True,1,1,43.7393684387207,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,37.9420166015625,True,1,1,39.462371826171875,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,34.735172271728516,True,1,1,40.626487731933594,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,35.71754837036133,True,1,1,43.56309509277344,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,32.68307876586914,True,1,1,41.38505554199219,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,38.217262268066406,True,1,1,44.36440658569336,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,36.88151931762695,True,1,1,41.13639831542969,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,39.92081832885742,True,2,2,42.262691497802734,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,52.39076232910156,True,6,6,52.23201370239258,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,39.7322998046875,True,5,5,42.75873947143555,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,43.20305252075195,True,1,1,43.14997100830078,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,37.261348724365234,True,1,1,41.068328857421875,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,38.17384719848633,True,1,1,40.775489807128906,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,43.12651824951172,True,1,1,43.12654113769531,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,51.3791389465332,True,1,1,51.36701965332031,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,33.42549514770508,True,1,1,40.565574645996094,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,34.83491897583008,True,1,1,41.818153381347656,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,34.25630187988281,True,1,1,39.32513427734375,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,40.20405578613281,True,1,1,41.6643180847168,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥上で合否,True,True,40.39284133911133,True,1,1,40.34471130371094,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,36.81532669067383,True,1,1,38.98295974731445,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥外が合否を押す,True,False,40.07035446166992,True,1,1,40.13093185424805,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,37.240928649902344,True,1,1,39.17959976196289,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,36.21192169189453,True,1,1,42.93287658691406,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,37.638702392578125,True,1,1,42.804893493652344,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,38.997108459472656,True,2,2,39.053916931152344,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,47.81364440917969,True,5,5,47.691078186035156,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,42.685577392578125,True,1,1,42.62323760986328,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,40.98836898803711,True,4,4,41.227840423583984,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,41.39034652709961,True,1,1,41.37468719482422,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥上で合否,True,True,43.117706298828125,True,1,1,43.09901809692383,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,37.95643997192383,True,1,1,38.41660690307617,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,35.94358825683594,True,1,1,37.943050384521484,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,47.510135650634766,True,5,5,47.49234390258789,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,44.892982482910156,True,2,2,44.83544921875,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,40.06638717651367,True,3,3,40.556907653808594,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,41.301910400390625,True,1,1,44.54768371582031,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,45.53427505493164,True,2,2,45.348819732666016,36.28824043273926,24.215826511383057
+boundary,pad_restore_p5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,35.603694915771484,True,1,1,41.93042755126953,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,36.50605773925781,True,1,1,38.88043975830078,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,37.70073699951172,True,1,1,38.62035369873047,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,34.8467903137207,True,1,1,38.20627975463867,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,38.16773223876953,True,1,1,38.35265350341797,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,39.180908203125,True,1,1,40.56508255004883,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,38.676795959472656,True,1,1,39.89793014526367,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥上で合否,True,True,41.7332649230957,True,1,1,41.732093811035156,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,39.65184020996094,True,1,1,40.86133575439453,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,34.21929168701172,True,1,1,41.19352340698242,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,36.46528244018555,True,1,1,39.5648193359375,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,32.75724411010742,True,1,1,39.99587631225586,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,36.66487503051758,True,1,1,42.40185546875,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,42.07200622558594,True,1,1,41.90304946899414,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,38.40837860107422,True,1,1,42.58457946777344,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,37.40993118286133,True,1,1,41.77296447753906,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,37.32300567626953,True,1,1,42.191123962402344,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,38.045997619628906,True,2,2,40.513553619384766,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,37.7705078125,True,1,1,39.06549072265625,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,38.178802490234375,True,1,1,40.73720932006836,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,39.127132415771484,True,1,1,45.19596481323242,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,38.29798889160156,True,1,1,42.48374557495117,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥上で合否,True,True,38.395503997802734,True,1,1,38.24959945678711,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,38.347877502441406,True,2,2,47.13444137573242,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,37.21086502075195,True,1,1,39.62456512451172,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,39.92259216308594,True,1,1,43.41431427001953,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,34.31074905395508,True,1,1,41.23255920410156,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,34.49940490722656,True,1,1,40.25886154174805,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_11,Scratch,欠陥外が合否を押す,True,False,43.9312858581543,True,1,1,44.110511779785156,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,35.98007583618164,True,1,1,40.73353958129883,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,39.393943786621094,True,3,3,40.09374237060547,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,43.426326751708984,True,4,4,43.324642181396484,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,45.15517044067383,True,1,1,44.991390228271484,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,37.47505187988281,True,1,1,40.21745681762695,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,33.0426025390625,True,3,3,38.91719436645508,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,39.09577178955078,True,1,1,39.67110061645508,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,41.56780242919922,True,1,1,41.55616760253906,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,33.82781219482422,True,1,1,41.769962310791016,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,38.43730926513672,True,1,1,41.027252197265625,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_21,Scratch,欠陥上で合否,True,True,41.341285705566406,True,1,1,41.251670837402344,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,37.9793701171875,True,1,1,42.823970794677734,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,32.92606735229492,True,1,1,40.49272918701172,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,35.61846160888672,True,1,1,42.00179672241211,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,36.78631591796875,True,1,1,42.56367111206055,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_26,Scratch,欠陥上で合否,True,True,39.60847091674805,True,2,2,39.59013748168945,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,52.02727127075195,True,6,6,51.57708740234375,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,42.28245162963867,True,5,5,44.364601135253906,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,43.97658920288086,True,1,1,43.76291275024414,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,36.82465362548828,True,1,1,42.611263275146484,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,39.74833679199219,True,1,1,39.9654426574707,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Scratch_31,Scratch,欠陥上で合否,True,True,41.183441162109375,True,1,1,41.17259216308594,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥外が合否を押す,True,False,48.83273696899414,True,1,1,48.9857177734375,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,35.824031829833984,True,1,1,40.597755432128906,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,39.058387756347656,True,1,1,41.07786178588867,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,37.947872161865234,True,1,1,41.62220764160156,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,41.49703598022461,True,1,1,45.96910858154297,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥外が合否を押す,True,False,40.89787673950195,True,1,1,41.65436935424805,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,37.55744171142578,True,1,1,41.42723083496094,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥上で合否,True,True,42.73713302612305,True,1,1,42.70770263671875,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,38.82451248168945,True,1,1,39.90506362915039,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,36.590328216552734,True,1,1,41.956626892089844,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,41.2383918762207,True,1,1,43.80264663696289,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,39.08095169067383,True,2,2,46.89040756225586,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,44.7281379699707,True,5,5,44.70705795288086,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,42.340675354003906,True,1,1,42.08176803588867,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥上で合否,True,True,39.74003219604492,True,4,4,39.67894744873047,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,45.37130355834961,True,1,1,45.29795455932617,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥上で合否,True,True,41.67338180541992,True,1,1,41.66666030883789,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,39.06192398071289,True,1,1,40.161109924316406,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,36.455963134765625,True,1,1,40.84511947631836,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,49.333065032958984,True,5,5,49.30809020996094,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,41.870872497558594,True,2,2,41.70629119873047,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,38.07735061645508,True,3,3,43.2736701965332,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,39.85739517211914,True,1,1,48.91744613647461,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,46.84349822998047,True,2,2,46.791168212890625,36.28824043273926,24.215826511383057
+feature,feature_m5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,35.68845748901367,True,1,1,40.66412353515625,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_1,Missing Component,欠陥外が合否を押す,True,False,34.67512512207031,True,1,1,42.0568962097168,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_10,Missing Component,欠陥外が合否を押す,True,False,37.26604080200195,True,1,1,39.561588287353516,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_11,Missing Component,欠陥外が合否を押す,True,False,34.47930145263672,True,1,1,37.75101089477539,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_12,Missing Component,欠陥外が合否を押す,True,False,36.17102813720703,True,1,1,37.68612289428711,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_13,Missing Component,欠陥外が合否を押す,True,False,36.00143814086914,True,1,1,39.9359245300293,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_14,Missing Component,欠陥外が合否を押す,True,False,35.1521110534668,True,1,1,38.13926696777344,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_15,Missing Component,欠陥外が合否を押す,True,False,38.25457000732422,True,1,1,39.123104095458984,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_16,Missing Component,欠陥外が合否を押す,True,False,38.42174530029297,True,1,1,39.78629684448242,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_18,Missing Component,欠陥外が合否を押す,True,False,34.90109634399414,True,1,1,39.54518508911133,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_19,Missing Component,欠陥外が合否を押す,True,False,35.0755615234375,True,1,1,43.482662200927734,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_2,Missing Component,欠陥外が合否を押す,True,False,34.3537712097168,True,1,1,39.77193069458008,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_20,Missing Component,欠陥外が合否を押す,True,False,37.11021423339844,True,1,1,38.91516876220703,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_21,Missing Component,欠陥上で合否,True,True,40.31496047973633,True,1,1,40.11268997192383,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_22,Missing Component,欠陥外が合否を押す,True,False,36.12232208251953,True,1,1,38.574493408203125,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_23,Missing Component,欠陥外が合否を押す,True,False,34.95303726196289,True,1,1,40.73676681518555,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_24,Missing Component,欠陥外が合否を押す,True,False,34.81752014160156,True,1,1,43.44590377807617,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_25,Missing Component,欠陥外が合否を押す,True,False,35.14673614501953,True,2,2,41.12152862548828,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_26,Missing Component,欠陥外が合否を押す,True,False,36.50763702392578,True,1,1,38.674766540527344,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_27,Missing Component,欠陥外が合否を押す,True,False,37.21574401855469,True,1,1,43.44544982910156,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_28,Missing Component,欠陥外が合否を押す,True,False,35.18987274169922,True,1,1,38.246456146240234,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_29,Missing Component,欠陥外が合否を押す,True,False,36.128170013427734,True,1,1,38.88801956176758,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_3,Missing Component,欠陥外が合否を押す,True,False,34.16924285888672,True,1,1,38.514373779296875,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_30,Missing Component,欠陥外が合否を押す,True,False,35.47404861450195,True,2,2,39.43771743774414,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_31,Missing Component,欠陥外が合否を押す,True,False,37.98934555053711,True,1,1,39.28181457519531,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Missing Component_32,Missing Component,欠陥外が合否を押す,True,False,39.885345458984375,True,1,1,40.28300094604492,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_1,Scratch,欠陥外が合否を押す,True,False,32.13510513305664,True,1,1,42.88679122924805,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_10,Scratch,欠陥外が合否を押す,True,False,37.86799240112305,True,1,1,42.951839447021484,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_11,Scratch,欠陥上で合否,True,True,42.979488372802734,True,1,1,42.89968490600586,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_12,Scratch,欠陥外が合否を押す,True,False,36.70146560668945,True,1,1,39.79096603393555,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_13,Scratch,欠陥外が合否を押す,True,False,38.58948516845703,True,3,3,39.086307525634766,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_14,Scratch,欠陥上で合否,True,True,40.509029388427734,True,4,4,40.483970642089844,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_15,Scratch,欠陥上で合否,True,True,44.79218673706055,True,1,1,44.315635681152344,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_16,Scratch,欠陥外が合否を押す,True,False,36.67538070678711,True,1,1,40.791934967041016,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_17,Scratch,欠陥外が合否を押す,True,False,31.93107795715332,True,3,3,40.29359817504883,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_18,Scratch,欠陥外が合否を押す,True,False,37.70349884033203,True,1,1,41.1663818359375,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_19,Scratch,欠陥上で合否,True,True,40.91952133178711,True,1,1,40.91215133666992,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_2,Scratch,欠陥外が合否を押す,True,False,32.18281173706055,True,1,1,43.9162483215332,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_20,Scratch,欠陥外が合否を押す,True,False,40.61298370361328,True,1,1,41.096336364746094,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_21,Scratch,欠陥外が合否を押す,True,False,38.450069427490234,True,1,1,41.00912094116211,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_22,Scratch,欠陥外が合否を押す,True,False,35.54391860961914,True,1,1,38.32352066040039,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_23,Scratch,欠陥外が合否を押す,True,False,32.81797409057617,True,1,1,39.96309280395508,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_24,Scratch,欠陥外が合否を押す,True,False,34.52586364746094,True,1,1,42.51671600341797,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_25,Scratch,欠陥外が合否を押す,True,False,36.91863250732422,True,1,1,40.83121871948242,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_26,Scratch,欠陥外が合否を押す,True,False,39.28903579711914,True,2,2,40.3499641418457,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_27,Scratch,欠陥上で合否,True,True,49.901084899902344,True,6,6,49.742523193359375,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_28,Scratch,欠陥外が合否を押す,True,False,40.2347297668457,True,5,5,43.40658187866211,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_29,Scratch,欠陥上で合否,True,True,43.932621002197266,True,1,1,43.82725143432617,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_3,Scratch,欠陥外が合否を押す,True,False,36.787322998046875,True,1,1,40.93944549560547,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_30,Scratch,欠陥外が合否を押す,True,False,37.46521759033203,True,1,1,42.22346115112305,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Scratch_31,Scratch,欠陥外が合否を押す,True,False,41.3466682434082,True,1,1,44.524044036865234,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_1,Soldering Melt,欠陥上で合否,True,True,48.891456604003906,True,1,1,48.88248825073242,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_10,Soldering Melt,欠陥外が合否を押す,True,False,33.570457458496094,True,1,1,40.141910552978516,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_11,Soldering Melt,欠陥外が合否を押す,True,False,35.805397033691406,True,1,1,40.44647216796875,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_12,Soldering Melt,欠陥外が合否を押す,True,False,35.037174224853516,True,1,1,39.6702766418457,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_13,Soldering Melt,欠陥外が合否を押す,True,False,39.76166915893555,True,1,1,40.29389572143555,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_14,Soldering Melt,欠陥上で合否,True,True,40.78583526611328,True,1,1,40.68752670288086,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_15,Soldering Melt,欠陥外が合否を押す,True,False,38.44993591308594,True,1,1,40.682342529296875,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_16,Soldering Melt,欠陥外が合否を押す,True,False,40.7507438659668,True,1,1,42.35769271850586,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_17,Soldering Melt,欠陥外が合否を押す,True,False,36.15920639038086,True,1,1,43.13835525512695,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_18,Soldering Melt,欠陥外が合否を押す,True,False,34.79253005981445,True,1,1,41.23522186279297,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_19,Soldering Melt,欠陥外が合否を押す,True,False,36.314449310302734,True,1,1,43.799766540527344,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_2,Soldering Melt,欠陥外が合否を押す,True,False,38.68021774291992,True,2,2,42.857574462890625,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_20,Soldering Melt,欠陥上で合否,True,True,45.91044998168945,True,5,5,45.691158294677734,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_21,Soldering Melt,欠陥上で合否,True,True,40.69717025756836,True,1,1,40.5948486328125,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_22,Soldering Melt,欠陥外が合否を押す,True,False,40.13872528076172,True,4,4,42.04946517944336,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_23,Soldering Melt,欠陥上で合否,True,True,42.62399673461914,True,1,1,42.6011962890625,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_24,Soldering Melt,欠陥外が合否を押す,True,False,41.26741027832031,True,1,1,41.22313690185547,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_25,Soldering Melt,欠陥外が合否を押す,True,False,37.62215805053711,True,1,1,43.594051361083984,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_26,Soldering Melt,欠陥外が合否を押す,True,False,35.75564193725586,True,1,1,38.88764572143555,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_27,Soldering Melt,欠陥上で合否,True,True,48.15535354614258,True,5,5,48.028404235839844,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_28,Soldering Melt,欠陥上で合否,True,True,42.67925262451172,True,2,2,42.47739028930664,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_29,Soldering Melt,欠陥外が合否を押す,True,False,38.517093658447266,True,3,3,39.672000885009766,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_3,Soldering Melt,欠陥外が合否を押す,True,False,40.50747299194336,True,1,1,44.4651985168457,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_30,Soldering Melt,欠陥上で合否,True,True,45.95729446411133,True,2,2,45.833580017089844,36.28824043273926,24.215826511383057
+feature,feature_p5,Test_PCB_None_None_Soldering Melt_31,Soldering Melt,欠陥外が合否を押す,True,False,34.39447021484375,True,1,1,42.271793365478516,36.28824043273926,24.215826511383057
