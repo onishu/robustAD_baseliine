@@ -1,0 +1,41 @@
+{
+  "proposition2_holds": true,
+  "transitions": [
+    {
+      "condition": "series_m5",
+      "dropped": 8,
+      "local_only": 8,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "families": {
+        "Missing Component": 7,
+        "Soldering Melt": 1
+      },
+      "labels": {
+        "局所応答だけ残る": 8
+      }
+    },
+    {
+      "condition": "series_p5",
+      "dropped": 4,
+      "local_only": 4,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "families": {
+        "Missing Component": 4
+      },
+      "labels": {
+        "局所応答だけ残る": 4
+      }
+    },
+    {
+      "condition": "sd_original",
+      "dropped": 0,
+      "local_only": 0,
+      "local_lost": 0,
+      "majority_local_only": null,
+      "families": {},
+      "labels": {}
+    }
+  ]
+}

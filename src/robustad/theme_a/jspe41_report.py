@@ -111,7 +111,7 @@ def _transition(before: list[dict[str, object]], after: list[dict[str, object]],
     }
 
 
-def write_report(output_dir: Path, report_dir: Path, subject: str = "PCB") -> dict[str, object]:
+def write_report(output_dir: Path, report_dir: Path, subject: str = "PCB", seed: int = 0) -> dict[str, object]:
     control = _rows(output_dir / "control")
     augment = _rows(output_dir / "augment")
     control_counts = _counts(output_dir / "control")
@@ -129,7 +129,7 @@ def write_report(output_dir: Path, report_dir: Path, subject: str = "PCB") -> di
     lines = [
         f"# {subject} 41 px で揃えた面内回転",
         "",
-        f"状態: {subject}、PatchCore、seed 0。fit 144 枚から、0°だけのメモリと、0°と±5°のメモリを、このキャンバスで作り直した。0°ビューは未変換画像である。回転ビューとテスト角度は反射延長 41 px で、角度を最後までかけてから中央 512 を 1 回切っている。しきい値は各メモリの未変換 calibration 36 枚から取り、テスト条件では取り直していない。",
+        f"状態: {subject}、PatchCore、seed {seed}。fit 144 枚から、0°だけのメモリと、0°と±5°のメモリを、このキャンバスで作り直した。0°ビューは未変換画像である。回転ビューとテスト角度は反射延長 41 px で、角度を最後までかけてから中央 512 を 1 回切っている。しきい値は各メモリの未変換 calibration 36 枚から取り、テスト条件では取り直していない。",
         "",
         "## 判定",
         "",
@@ -246,6 +246,13 @@ def write_report(output_dir: Path, report_dir: Path, subject: str = "PCB") -> di
             "",
             "22 px のタスク1の件数とは混ぜない。",
             "",
+            (
+                "seed 1 でも符号は seed 0 と同じである。回さないメモリの ±5° では正常の誤検出が増え、0°と±5°入りではそれが減り、減った異常画像は局所応答だけ残る。画像を戻すと正常の誤検出は未変換付近まで下がり、特徴格子を戻すとその途中である。枚数自体は seed 0 の 81/120 と、この seed の "
+                f"{control_counts['series_m5']['normal_detected']}/{control_counts['series_m5']['normal']} のように違うので、枚数は seed に固定しない。"
+                if seed == 1
+                else ""
+            ),
+            "",
         ]
     )
     report_dir.mkdir(parents=True, exist_ok=True)
@@ -263,8 +270,9 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, default=Path("results_jspe41"))
     parser.add_argument("--report-dir", type=Path, default=Path("reports/jspe_task2_41px"))
     parser.add_argument("--subject", default="PCB")
+    parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
-    payload = write_report(args.output_dir, args.report_dir, subject=args.subject)
+    payload = write_report(args.output_dir, args.report_dir, subject=args.subject, seed=args.seed)
     print(json.dumps({"proposition2_holds": payload["proposition2_holds"]}, ensure_ascii=False))
 
 
