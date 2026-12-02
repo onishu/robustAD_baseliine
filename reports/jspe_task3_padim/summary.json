@@ -1,0 +1,5 @@
+{
+  "rotation_raises_false_positives": true,
+  "inverse_lowers_false_positives": true,
+  "aligned_rotation_stays_high": true
+}
