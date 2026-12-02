@@ -101,15 +101,21 @@ def _warp_mask(mask: np.ndarray | None, angles: tuple[float, ...]) -> np.ndarray
     return extend_and_warp(tensor, angles, nearest=True, margin=MARGIN_PX, pad_mode="constant")[0].numpy() > 0
 
 
-def _fit(output_dir: Path, fit_paths: list[Path], views: tuple[dict[str, object], ...], seed: int) -> dict[str, object]:
+def _fit(
+    output_dir: Path,
+    fit_paths: list[Path],
+    views: tuple[dict[str, object], ...],
+    seed: int,
+    coreset_patches: int = BASELINE_CORESET,
+) -> dict[str, object]:
     bank_path = output_dir / "bank" / BANK_NAME
     if bank_path.is_file():
         LOGGER.info("bank exists, fit skipped: %s", bank_path)
         return {"fit_repeated": False, "fit_seconds": 0.0, "bank_path": str(bank_path)}
     n_views = len(views)
     n_candidates = len(fit_paths) * n_views * FUSED_GRID * FUSED_GRID
-    ratio = ratio_matching_coreset(n_candidates, BASELINE_CORESET)
-    assert_integer_coreset(n_candidates, ratio, BASELINE_CORESET)
+    ratio = ratio_matching_coreset(n_candidates, coreset_patches)
+    assert_integer_coreset(n_candidates, ratio, coreset_patches)
     components = projection_components(n_candidates)
     need = n_candidates * FUSED_CHANNELS * 4 + 4 * 1024**3
     free = physical_memory()["free_bytes"]
@@ -159,8 +165,8 @@ def _fit(output_dir: Path, fit_paths: list[Path], views: tuple[dict[str, object]
 
     sampler = KCenterGreedy(embedding=candidates, sampling_ratio=ratio)
     selected = [int(index) for index in sampler.select_coreset_idxs()]
-    if len(selected) != BASELINE_CORESET or len(set(selected)) != BASELINE_CORESET:
-        raise RuntimeError(f"保存パッチ数が {BASELINE_CORESET} ではありません: {len(selected)}")
+    if len(selected) != coreset_patches or len(set(selected)) != coreset_patches:
+        raise RuntimeError(f"保存パッチ数が {coreset_patches} ではありません: {len(selected)}")
     bank = candidates.index_select(0, torch.tensor(selected, dtype=torch.long)).contiguous()
     del candidates, sampler
     torch.cuda.empty_cache()
@@ -177,11 +183,14 @@ def _fit(output_dir: Path, fit_paths: list[Path], views: tuple[dict[str, object]
             "coreset_ratio": ratio,
             "projection_components": components,
             "spatial_constraint": False,
+            **({} if coreset_patches == BASELINE_CORESET else {"coreset_patches": coreset_patches}),
         },
         bank_path,
     )
     seconds = time.perf_counter() - started
     meta = {"fit_seconds": seconds, "n_candidates": n_candidates, "projection_components": components, "initial_index": selected[0]}
+    if coreset_patches != BASELINE_CORESET:
+        meta["coreset_patches"] = coreset_patches
     (output_dir / "fit.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
     LOGGER.info("fit finished in %.1f s", seconds)
     return meta
@@ -190,8 +199,10 @@ def _fit(output_dir: Path, fit_paths: list[Path], views: tuple[dict[str, object]
 def _load_model(bank_path: Path):
     lightning_model = build_model("patchcore", REFERENCE_SIZE, "timm")
     saved = torch.load(bank_path, map_location="cpu", weights_only=False)
-    if tuple(saved["memory_bank"].shape) != (BASELINE_CORESET, FUSED_CHANNELS):
-        raise RuntimeError(f"バンク形状が違います: {tuple(saved['memory_bank'].shape)}")
+    bank = saved["memory_bank"]
+    expected = int(saved["coreset_patches"]) if "coreset_patches" in saved else BASELINE_CORESET
+    if tuple(bank.shape) != (expected, FUSED_CHANNELS):
+        raise RuntimeError(f"バンク形状が違います: {tuple(bank.shape)} expected {(expected, FUSED_CHANNELS)}")
     lightning_model.model.memory_bank = saved["memory_bank"]
     lightning_model.model.num_neighbors = 9
     lightning_model.model.eval()

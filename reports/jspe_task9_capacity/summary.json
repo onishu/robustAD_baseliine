@@ -1,0 +1,214 @@
+{
+  "free_ram_bytes": 34543624192,
+  "total_ram_bytes": 49319571456,
+  "free_disk_bytes": 74466439168,
+  "candidate_bytes": 10871635968,
+  "previous_fit_seconds": 1462.8836265000027,
+  "estimated_fit_seconds": 4388.67568170452,
+  "coreset_patches": 176947,
+  "blocked": null,
+  "fit_seconds": 4147.147181599998,
+  "threshold_control": 36.3252592086792,
+  "threshold_fixed": 38.28927421569824,
+  "threshold_matched": 35.866440773010254,
+  "patch_threshold_control": 24.19809579849243,
+  "patch_threshold_fixed": 25.82395601272583,
+  "patch_threshold_matched": 24.089804649353027,
+  "at_control": {
+    "sd_original": {
+      "normal": "11/120",
+      "anomaly": "67/75"
+    },
+    "series_0": {
+      "normal": "11/120",
+      "anomaly": "67/75"
+    },
+    "series_m2_5": {
+      "normal": "9/120",
+      "anomaly": "73/75"
+    },
+    "series_p2_5": {
+      "normal": "10/120",
+      "anomaly": "71/75"
+    },
+    "series_m5": {
+      "normal": "5/120",
+      "anomaly": "64/75"
+    },
+    "series_p5": {
+      "normal": "10/120",
+      "anomaly": "71/75"
+    },
+    "series_m10": {
+      "normal": "10/120",
+      "anomaly": "72/75"
+    },
+    "series_p10": {
+      "normal": "12/120",
+      "anomaly": "74/75"
+    }
+  },
+  "at_fixed": {
+    "sd_original": {
+      "normal": "5/120",
+      "anomaly": "46/75"
+    },
+    "series_0": {
+      "normal": "5/120",
+      "anomaly": "46/75"
+    },
+    "series_m2_5": {
+      "normal": "3/120",
+      "anomaly": "48/75"
+    },
+    "series_p2_5": {
+      "normal": "5/120",
+      "anomaly": "57/75"
+    },
+    "series_m5": {
+      "normal": "4/120",
+      "anomaly": "43/75"
+    },
+    "series_p5": {
+      "normal": "2/120",
+      "anomaly": "53/75"
+    },
+    "series_m10": {
+      "normal": "5/120",
+      "anomaly": "46/75"
+    },
+    "series_p10": {
+      "normal": "6/120",
+      "anomaly": "56/75"
+    }
+  },
+  "sentence": "未変換での検出低下としきい値上昇は、主に保存パッチ数を固定したことによる",
+  "official": {
+    "control": {
+      "sd_original": {
+        "normal": "12/120",
+        "anomaly": "66/75",
+        "patch_fpr_median": 0.064208984375
+      },
+      "series_0": {
+        "normal": "12/120",
+        "anomaly": "66/75",
+        "patch_fpr_median": 0.064208984375
+      },
+      "series_m2_5": {
+        "normal": "27/120",
+        "anomaly": "75/75",
+        "patch_fpr_median": 0.3055419921875
+      },
+      "series_p2_5": {
+        "normal": "36/120",
+        "anomaly": "73/75",
+        "patch_fpr_median": 0.2728271484375
+      },
+      "series_m5": {
+        "normal": "81/120",
+        "anomaly": "75/75",
+        "patch_fpr_median": 0.4420166015625
+      },
+      "series_p5": {
+        "normal": "81/120",
+        "anomaly": "75/75",
+        "patch_fpr_median": 0.436767578125
+      },
+      "series_m10": {
+        "normal": "120/120",
+        "anomaly": "75/75",
+        "patch_fpr_median": 0.48291015625
+      },
+      "series_p10": {
+        "normal": "120/120",
+        "anomaly": "75/75",
+        "patch_fpr_median": 0.4923095703125
+      }
+    },
+    "augment": {
+      "sd_original": {
+        "normal": "7/120",
+        "anomaly": "54/75",
+        "patch_fpr_median": 0.0628662109375
+      },
+      "series_0": {
+        "normal": "7/120",
+        "anomaly": "54/75",
+        "patch_fpr_median": 0.06298828125
+      },
+      "series_m2_5": {
+        "normal": "4/120",
+        "anomaly": "61/75",
+        "patch_fpr_median": 0.1328125
+      },
+      "series_p2_5": {
+        "normal": "6/120",
+        "anomaly": "66/75",
+        "patch_fpr_median": 0.136474609375
+      },
+      "series_m5": {
+        "normal": "4/120",
+        "anomaly": "50/75",
+        "patch_fpr_median": 0.0538330078125
+      },
+      "series_p5": {
+        "normal": "4/120",
+        "anomaly": "64/75",
+        "patch_fpr_median": 0.0577392578125
+      },
+      "series_m10": {
+        "normal": "9/120",
+        "anomaly": "65/75",
+        "patch_fpr_median": 0.264404296875
+      },
+      "series_p10": {
+        "normal": "9/120",
+        "anomaly": "69/75",
+        "patch_fpr_median": 0.275634765625
+      }
+    },
+    "cap3": {
+      "sd_original": {
+        "normal": "12/120",
+        "anomaly": "69/75",
+        "patch_fpr_median": 0.0645751953125
+      },
+      "series_0": {
+        "normal": "12/120",
+        "anomaly": "69/75",
+        "patch_fpr_median": 0.0645751953125
+      },
+      "series_m2_5": {
+        "normal": "10/120",
+        "anomaly": "75/75",
+        "patch_fpr_median": 0.1456298828125
+      },
+      "series_p2_5": {
+        "normal": "12/120",
+        "anomaly": "72/75",
+        "patch_fpr_median": 0.1473388671875
+      },
+      "series_m5": {
+        "normal": "9/120",
+        "anomaly": "70/75",
+        "patch_fpr_median": 0.054931640625
+      },
+      "series_p5": {
+        "normal": "12/120",
+        "anomaly": "72/75",
+        "patch_fpr_median": 0.058837890625
+      },
+      "series_m10": {
+        "normal": "12/120",
+        "anomaly": "74/75",
+        "patch_fpr_median": 0.272216796875
+      },
+      "series_p10": {
+        "normal": "14/120",
+        "anomaly": "75/75",
+        "patch_fpr_median": 0.286865234375
+      }
+    }
+  }
+}
