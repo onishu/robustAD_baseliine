@@ -18,6 +18,8 @@ import torch
 from torchvision.transforms.v2 import Normalize, Resize
 
 from robustad.benchmark import IMAGE_NET_MEAN, IMAGE_NET_STD, accelerate_patchcore_coreset, build_model
+from robustad.catalog import SUBSETS
+from robustad.data import find_mask, list_images
 from robustad.prepare.calibration import fpr_report, image_threshold, patch_threshold, pool_patch_scores
 from robustad.prepare.capture import MapCapture, attach_patchcore_capture
 from robustad.prepare.spec import TARGET_IMAGE_FPR, TARGET_PATCH_FPR
@@ -26,11 +28,10 @@ from robustad.theme_a.action import (
     FUSED_CHANNELS,
     FUSED_GRID,
     assert_integer_coreset,
-    candidate_index,
     projection_components,
     ratio_matching_coreset,
 )
-from robustad.theme_a.boundary import _test_items, _write_csv, extend_and_warp, fill_is_outside
+from robustad.theme_a.boundary import _write_csv, extend_and_warp, fill_is_outside
 from robustad.theme_a.components import component_record
 from robustad.theme_a.feature_warp import score_fused_feature_inverse
 from robustad.theme_a.jspe41_spec import (
@@ -42,13 +43,41 @@ from robustad.theme_a.jspe41_spec import (
     SERIES,
     paper_angle_lists,
 )
-from robustad.theme_a.run_augment import _fit_paths, physical_memory, write_view_features
-from robustad.theme_a.run_synthetic import _components, _load_rgb, _score_batch
+from robustad.theme_a.run_augment import physical_memory, write_view_features
+from robustad.theme_a.run_synthetic import _components, _load_rgb, _score_batch, _stem_from_key
 from robustad.theme_a.warp import REFERENCE_SIZE
 
 LOGGER = logging.getLogger("robustad.theme_a.jspe41")
 BANK_NAME = "pcb__patchcore__seed0.pt"
 BATCH_SIZE = 2
+
+
+def _items(data_root: Path, dataset: str) -> list[tuple[Path, int, str]]:
+    subset = SUBSETS[dataset]
+    domain = next(item for item in subset.domains if item.name == "SD")
+    domain_dir = subset.domain_dir(data_root, domain)
+    items = [(path, 0, "") for path in list_images(domain_dir / "normal")]
+    items += [(path, 1, find_mask(path, domain_dir / "masks")) for path in list_images(domain_dir / "anomaly")]
+    if not items:
+        raise RuntimeError(f"{dataset} の SD に画像がありません。")
+    return items
+
+
+def _split_paths(data_root: Path, manifest_path: Path, dataset: str) -> tuple[list[Path], list[Path]]:
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    fit_stems = {_stem_from_key(key) for key in manifest["datasets"][dataset]["fit"]}
+    calibration_stems = {_stem_from_key(key) for key in manifest["datasets"][dataset]["calibration"]}
+    subset = SUBSETS[dataset]
+    by_stem = {path.stem: path for path in list_images(subset.train_dir(data_root) / "normal")}
+    if set(by_stem) != fit_stems | calibration_stems:
+        raise RuntimeError(f"{dataset} の manifest と train 正常画像が一致しません。")
+    if fit_stems & calibration_stems:
+        raise RuntimeError(f"{dataset} の fit と calibration が重なっています。")
+    # Metal Parts repeats filenames such as Live_Normal_None_None_1 in train and test.
+    # Those are different files. Fit paths are taken only from the train folder.
+    if len(fit_stems) != 144 or len(calibration_stems) != 36:
+        raise RuntimeError(f"fit 144 / calibration 36 ではありません: {len(fit_stems)} / {len(calibration_stems)}")
+    return [by_stem[stem] for stem in sorted(fit_stems)], [by_stem[stem] for stem in sorted(calibration_stems)]
 
 
 def _angles_ok() -> None:
@@ -246,7 +275,12 @@ def _record_image(
         component_rows.append(record)
 
 
-def _score(output_dir: Path, data_root: Path, calibration_paths: list[Path], include_corrections: bool) -> None:
+def _score(
+    output_dir: Path,
+    items: list[tuple[Path, int, str]],
+    calibration_paths: list[Path],
+    include_corrections: bool,
+) -> None:
     table = output_dir / "tables" / "images.csv"
     if table.is_file():
         LOGGER.info("scores exist, scoring skipped: %s", table)
@@ -287,7 +321,7 @@ def _score(output_dir: Path, data_root: Path, calibration_paths: list[Path], inc
     component_rows: list[dict[str, object]] = []
     fpr_rows: list[dict[str, object]] = []
     started = time.perf_counter()
-    for index, (path, label, mask_path) in enumerate(_test_items(data_root)):
+    for index, (path, label, mask_path) in enumerate(items):
         rgb = _load_rgb(path, resize)
         components, alone = _components(mask_path) if label == 1 else ([], {})
         joint = None
@@ -362,7 +396,7 @@ def _score(output_dir: Path, data_root: Path, calibration_paths: list[Path], inc
                 valid=ones,
             )
         if index % 25 == 0:
-            LOGGER.info("scored %d / 195", index + 1)
+            LOGGER.info("scored %d / %d", index + 1, len(items))
     table_dir = output_dir / "tables"
     _write_csv(table_dir / "images.csv", image_rows)
     _write_csv(table_dir / "components.csv", component_rows)
@@ -375,11 +409,12 @@ def _score(output_dir: Path, data_root: Path, calibration_paths: list[Path], inc
     torch.cuda.empty_cache()
 
 
-def run(data_root: Path, output_dir: Path, manifest_path: Path, seed: int = 0) -> None:
+def run(data_root: Path, output_dir: Path, manifest_path: Path, seed: int = 0, dataset: str = "pcb") -> None:
     _angles_ok()
     if not torch.cuda.is_available():
         raise RuntimeError("CUDA がありません。")
-    fit_paths, calibration_paths = _fit_paths(data_root, manifest_path)
+    fit_paths, calibration_paths = _split_paths(data_root, manifest_path, dataset)
+    items = _items(data_root, dataset)
     output_dir.mkdir(parents=True, exist_ok=True)
     (output_dir / "protocol.json").write_text(
         json.dumps(
@@ -394,8 +429,10 @@ def run(data_root: Path, output_dir: Path, manifest_path: Path, seed: int = 0) -
                     {"name": name, "image_angles": list(image), "feature_angles": list(feature)}
                     for name, image, feature in FEATURE
                 ],
+                "dataset": dataset,
                 "n_fit": len(fit_paths),
                 "n_calibration": len(calibration_paths),
+                "n_test": len(items),
             },
             indent=2,
             ensure_ascii=False,
@@ -405,9 +442,9 @@ def run(data_root: Path, output_dir: Path, manifest_path: Path, seed: int = 0) -
     control = output_dir / "control"
     augment = output_dir / "augment"
     _fit(control, fit_paths, FIT_VIEWS_CONTROL, seed)
-    _score(control, data_root, calibration_paths, include_corrections=True)
+    _score(control, items, calibration_paths, include_corrections=True)
     _fit(augment, fit_paths, FIT_VIEWS_AUGMENT, seed)
-    _score(augment, data_root, calibration_paths, include_corrections=False)
+    _score(augment, items, calibration_paths, include_corrections=False)
 
 
 def main() -> None:
@@ -418,9 +455,10 @@ def main() -> None:
     parser.add_argument("--output-dir", type=Path, default=Path("results_jspe41"))
     parser.add_argument("--manifest", type=Path, default=Path("results_p0/research_split_manifest.json"))
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument("--dataset", choices=("pcb", "metal_parts"), default="pcb")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
-    run(args.data_root, args.output_dir, args.manifest, seed=args.seed)
+    run(args.data_root, args.output_dir, args.manifest, seed=args.seed, dataset=args.dataset)
 
 
 if __name__ == "__main__":

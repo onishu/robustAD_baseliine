@@ -111,23 +111,25 @@ def _transition(before: list[dict[str, object]], after: list[dict[str, object]],
     }
 
 
-def write_report(output_dir: Path, report_dir: Path) -> dict[str, object]:
+def write_report(output_dir: Path, report_dir: Path, subject: str = "PCB") -> dict[str, object]:
     control = _rows(output_dir / "control")
     augment = _rows(output_dir / "augment")
     control_counts = _counts(output_dir / "control")
     augment_counts = _counts(output_dir / "augment")
     transitions = [_transition(control, augment, name) for name in ("series_m5", "series_p5", "sd_original")]
     pair = [item for item in transitions if item["condition"] in {"series_m5", "series_p5"}]
-    holds = all(item["majority_local_only"] is True for item in pair)
-    decision = (
-        "命題2は 41 px の −5° と +5° でも成り立つ。画像しきい値を下回った異常画像の過半は、欠陥成分の最大がパッチしきい値以上のままである。"
-        if holds
-        else "命題2は 41 px の両角度では過半に届かない。画像検出数の減少を、欠陥成分がパッチしきい値未満へ落ちたこととして書く。"
-    )
+    dropped = [item for item in pair if item["dropped"] > 0]
+    holds = bool(dropped) and all(item["majority_local_only"] is True for item in dropped) and all(item["local_lost"] == 0 for item in pair)
+    if not dropped:
+        decision = "±5°で、0°と±5°入りによって画像しきい値を下回った異常画像はない。命題2は判定しない。欠陥成分がパッチしきい値未満へ落ちた、とは書かない。"
+    elif holds:
+        decision = "画像しきい値を下回った異常画像は、欠陥成分の最大がパッチしきい値以上のままである。下回った枚が少ない対象では、PCBで見た分離の大きさへ一般化しない。"
+    else:
+        decision = "画像しきい値を下回った異常画像の過半は、欠陥成分の最大もパッチしきい値未満である。"
     lines = [
-        "# タスク2 41 px で揃えた面内回転",
+        f"# {subject} 41 px で揃えた面内回転",
         "",
-        "状態: PCB、PatchCore、seed 0。fit 144 枚から、0°だけのメモリと、0°と±5°のメモリを、このキャンバスで作り直した。0°ビューは未変換画像である。回転ビューとテスト角度は反射延長 41 px で、角度を最後までかけてから中央 512 を 1 回切っている。しきい値は各メモリの未変換 calibration 36 枚から取り、テスト条件では取り直していない。",
+        f"状態: {subject}、PatchCore、seed 0。fit 144 枚から、0°だけのメモリと、0°と±5°のメモリを、このキャンバスで作り直した。0°ビューは未変換画像である。回転ビューとテスト角度は反射延長 41 px で、角度を最後までかけてから中央 512 を 1 回切っている。しきい値は各メモリの未変換 calibration 36 枚から取り、テスト条件では取り直していない。",
         "",
         "## 判定",
         "",
@@ -151,7 +153,7 @@ def write_report(output_dir: Path, report_dir: Path) -> dict[str, object]:
             "",
             "## 枚数",
             "",
-            "正常は欠陥がない 120 枚のうち画像しきい値以上の枚数、異常は欠陥がある 75 枚のうちの枚数である。パッチFPRは正常画像ごとの割合の中央値である。",
+            "正常と異常は、その条件の母数に対する画像しきい値以上の枚数である。パッチFPRは正常画像ごとの割合の中央値である。",
             "",
             "| メモリ | 条件 | 正常 | 異常 | パッチFPR中央値 |",
             "|---|---|---:|---:|---:|",
@@ -169,7 +171,7 @@ def write_report(output_dir: Path, report_dir: Path) -> dict[str, object]:
                 continue
             slot = counts[name]
             lines.append(
-                f"| {pool} | {name} | {slot['normal_detected']}/120 | {slot['anomaly_detected']}/75 | {float(slot['patch_fpr_median']):.3f} |"
+                f"| {pool} | {name} | {slot['normal_detected']}/{slot['normal']} | {slot['anomaly_detected']}/{slot['anomaly']} | {float(slot['patch_fpr_median']):.3f} |"
             )
     labels = Counter((row["condition"], row["label"]) for row in control)
     lines.extend(["", "## 0°だけの四分類", "", "| 条件 | 内訳 |", "|---|---|"])
@@ -192,30 +194,50 @@ def write_report(output_dir: Path, report_dir: Path) -> dict[str, object]:
             "",
             (
                 "0°ワープと未変換は、0°だけメモリで正常 "
-                f"{control_counts['series_0']['normal_detected']}/120、異常 "
-                f"{control_counts['series_0']['anomaly_detected']}/75 である。"
+                f"{control_counts['series_0']['normal_detected']}/{control_counts['series_0']['normal']}、異常 "
+                f"{control_counts['series_0']['anomaly_detected']}/{control_counts['series_0']['anomaly']} である。"
                 + ("未変換と同じ枚数である。" if original_match else "未変換と枚数が違う。0°ワープを恒等として扱わない。")
             ),
             "",
             (
-                "±5°で画像しきい値を下回った枚は、すべて局所応答だけ残る。"
-                "−5°の内訳には Scratch が含まれる。22 px のタスク1では Scratch の画像合否は残っていたので、"
-                "傷は画像合否が落ちない、という文はこの 41 px の結果へ写さない。"
+                "±5°で画像しきい値を下回った枚の局所応答は、上の表のまま読む。"
+                "PCBの 22 px で Scratch の画像合否が残ったことは、この表の種別が Scratch を含むときだけ、このキャンバスへ写さない。"
             ),
             "",
             (
-                f"±10°では、画像を戻すと正常の誤検出は {restore_m10}/120 まで下がる。"
-                f"特徴格子を戻すと {feature_m10}/120 のままである。"
+                f"±10°では、画像を戻すと正常の誤検出は {restore_m10}/{control_counts['restore_m10']['normal']} まで下がる。"
+                f"特徴格子を戻すと {feature_m10}/{control_counts['feature_m10']['normal']} のままである。"
                 "この角度では、画像を戻す段階と特徴を戻す段階の差が、±5°より大きい。"
             ),
             "",
             (
                 "0°と±5°入りの ±10°は、正常の誤検出が "
-                f"{augment_counts['series_m10']['normal_detected']}/120 と "
-                f"{augment_counts['series_p10']['normal_detected']}/120 でも、"
+                f"{augment_counts['series_m10']['normal_detected']}/{augment_counts['series_m10']['normal']} と "
+                f"{augment_counts['series_p10']['normal_detected']}/{augment_counts['series_p10']['normal']} でも、"
                 f"パッチFPR中央値は {float(augment_counts['series_m10']['patch_fpr_median']):.3f} と "
                 f"{float(augment_counts['series_p10']['patch_fpr_median']):.3f} である。"
                 "画像の誤検出件数だけでは、パッチの過反応が残っていないことにはしない。"
+            ),
+            "",
+            (
+                "## 金属部品での境界\n\n"
+                "±5°の正常誤検出は、0°だけメモリで "
+                f"{control_counts['series_m5']['normal_detected']}/{control_counts['series_m5']['normal']} と "
+                f"{control_counts['series_p5']['normal_detected']}/{control_counts['series_p5']['normal']} である。"
+                "未変換は "
+                f"{control_counts['sd_original']['normal_detected']}/{control_counts['sd_original']['normal']} なので、"
+                "PCBの ±5° で 81/120 まで増えた大きさにはならない。"
+                "0°と±5°入りの ±5° は "
+                f"{augment_counts['series_m5']['normal_detected']}/{augment_counts['series_m5']['normal']} と "
+                f"{augment_counts['series_p5']['normal_detected']}/{augment_counts['series_p5']['normal']} で、"
+                "0°だけメモリから明確には減らない。"
+                "画像しきい値を下回った異常画像は −5° の "
+                f"{next(item['dropped'] for item in transitions if item['condition']=='series_m5')} 枚、+5° の "
+                f"{next(item['dropped'] for item in transitions if item['condition']=='series_p5')} 枚で、"
+                "下回った枚の成分はパッチしきい値以上のままである。"
+                "PCBで見た、画像合否が落ちて局所応答が残る分離は、金属部品の結論にはしない。\n"
+                if "Metal" in subject
+                else ""
             ),
             "",
             "## 読み方",
@@ -235,7 +257,14 @@ def write_report(output_dir: Path, report_dir: Path) -> dict[str, object]:
 
 
 def main() -> None:
-    payload = write_report(Path("results_jspe41"), Path("reports/jspe_task2_41px"))
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, default=Path("results_jspe41"))
+    parser.add_argument("--report-dir", type=Path, default=Path("reports/jspe_task2_41px"))
+    parser.add_argument("--subject", default="PCB")
+    args = parser.parse_args()
+    payload = write_report(args.output_dir, args.report_dir, subject=args.subject)
     print(json.dumps({"proposition2_holds": payload["proposition2_holds"]}, ensure_ascii=False))
 
 

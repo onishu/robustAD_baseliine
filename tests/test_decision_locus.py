@@ -53,6 +53,8 @@ class DecisionLocusTests(unittest.TestCase):
 
     def test_family_drops_the_trailing_index(self) -> None:
         self.assertEqual(defect_family("Test_PCB_None_None_Missing Component_1"), "Missing Component")
+        self.assertEqual(defect_family("Live_Chipping_&_Porosity_None_None_3"), "Chipping_&_Porosity")
+        self.assertEqual(defect_family("Live_Chipping_None_None_10"), "Chipping")
         self.assertEqual(defect_family("Test_PCB_None_None_Soldering Melt_25"), "Soldering Melt")
         self.assertEqual(component_maximum([float("nan"), 3.0, 2.0]), 3.0)
         self.assertNotEqual(component_maximum([float("nan")]), component_maximum([float("nan")]))

@@ -74,16 +74,20 @@ def classify_case(
 
 
 def defect_family(source_id: str) -> str:
-    """PCB anomaly family from ``Test_PCB_None_None_<family>_<index>``."""
+    """Anomaly family from the dataset stem, without the trailing index."""
 
     marker = "Test_PCB_None_None_"
-    if marker not in source_id:
-        return "その他"
-    tail = source_id.split(marker, 1)[1]
-    stem, _separator, index = tail.rpartition("_")
-    if not index.isdigit() or stem == "":
+    if marker in source_id:
+        tail = source_id.split(marker, 1)[1]
+        stem, _separator, index = tail.rpartition("_")
+        if index.isdigit() and stem:
+            return stem
         return tail
-    return stem
+    if "_None_None_" in source_id:
+        head, tail = source_id.split("_None_None_", 1)
+        if tail.isdigit() and head.startswith("Live_"):
+            return head.removeprefix("Live_")
+    return "その他"
 
 
 def component_maximum(values: list[float]) -> float:

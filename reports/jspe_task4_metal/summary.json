@@ -1,0 +1,37 @@
+{
+  "proposition2_holds": true,
+  "transitions": [
+    {
+      "condition": "series_m5",
+      "dropped": 2,
+      "local_only": 2,
+      "local_lost": 0,
+      "majority_local_only": true,
+      "families": {
+        "Chipping": 1,
+        "Multiple_Chipping": 1
+      },
+      "labels": {
+        "局所応答だけ残る": 2
+      }
+    },
+    {
+      "condition": "series_p5",
+      "dropped": 0,
+      "local_only": 0,
+      "local_lost": 0,
+      "majority_local_only": null,
+      "families": {},
+      "labels": {}
+    },
+    {
+      "condition": "sd_original",
+      "dropped": 0,
+      "local_only": 0,
+      "local_lost": 0,
+      "majority_local_only": null,
+      "families": {},
+      "labels": {}
+    }
+  ]
+}
