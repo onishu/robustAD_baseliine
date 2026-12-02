@@ -111,6 +111,21 @@ def _transition(before: list[dict[str, object]], after: list[dict[str, object]],
     }
 
 
+def decision_text(*, subject: str, holds: bool, any_dropped: bool) -> str:
+    """Subject-specific sentence. The metal caveat is not copied into a PCB report."""
+
+    if not any_dropped:
+        return "±5°で、0°と±5°入りによって画像しきい値を下回った異常画像はない。命題2は判定しない。欠陥成分がパッチしきい値未満へ落ちた、とは書かない。"
+    if not holds:
+        return "画像しきい値を下回った異常画像の過半は、欠陥成分の最大もパッチしきい値未満である。"
+    if "Metal" in subject:
+        return (
+            "金属部品では、画像しきい値を下回った異常画像は、欠陥成分の最大がパッチしきい値以上のままである。"
+            "下回った枚が少ない対象では、PCBで見た分離の大きさへ一般化しない。"
+        )
+    return "PCBでは、画像しきい値を下回った異常画像は、欠陥成分の最大がパッチしきい値以上のままである。"
+
+
 def write_report(output_dir: Path, report_dir: Path, subject: str = "PCB", seed: int = 0) -> dict[str, object]:
     control = _rows(output_dir / "control")
     augment = _rows(output_dir / "augment")
@@ -120,12 +135,7 @@ def write_report(output_dir: Path, report_dir: Path, subject: str = "PCB", seed:
     pair = [item for item in transitions if item["condition"] in {"series_m5", "series_p5"}]
     dropped = [item for item in pair if item["dropped"] > 0]
     holds = bool(dropped) and all(item["majority_local_only"] is True for item in dropped) and all(item["local_lost"] == 0 for item in pair)
-    if not dropped:
-        decision = "±5°で、0°と±5°入りによって画像しきい値を下回った異常画像はない。命題2は判定しない。欠陥成分がパッチしきい値未満へ落ちた、とは書かない。"
-    elif holds:
-        decision = "画像しきい値を下回った異常画像は、欠陥成分の最大がパッチしきい値以上のままである。下回った枚が少ない対象では、PCBで見た分離の大きさへ一般化しない。"
-    else:
-        decision = "画像しきい値を下回った異常画像の過半は、欠陥成分の最大もパッチしきい値未満である。"
+    decision = decision_text(subject=subject, holds=holds, any_dropped=bool(dropped))
     lines = [
         f"# {subject} 41 px で揃えた面内回転",
         "",

@@ -1,0 +1,49 @@
+{
+  "audit": {
+    "n_anomaly": 75,
+    "n_normal": 120,
+    "on_defect": 0,
+    "stored_mismatch": 0,
+    "swap_on_defect": 0,
+    "shift_on_defect": {
+      "-2": 0,
+      "-1": 0,
+      "1": 0,
+      "2": 0
+    },
+    "distance_median": 182.70194306574848,
+    "distance_p10": 75.6938060669969,
+    "distance_p90": 277.526957998102,
+    "distance_min": 22.80350850198276,
+    "within_32px": 2,
+    "anomaly_unique": 17,
+    "normal_unique": 109,
+    "normal_on_anomaly_cell": 1,
+    "top_anomaly_cell": {
+      "row": 32,
+      "col": 101,
+      "n": 19
+    },
+    "normal_on_top_cell": 0
+  },
+  "checked": {
+    "source_id": "Test_PCB_None_None_Missing Component_1",
+    "image_row": 85,
+    "image_col": 91,
+    "component_row": 33,
+    "component_col": 91,
+    "component_value": 120.25797271728516,
+    "image_score": 206.53489685058594,
+    "distance_px": 200.0,
+    "image_on_defect": false
+  },
+  "restore": {
+    "row": 57,
+    "col": 8,
+    "on_defect": false,
+    "grid_shape": [
+      64,
+      64
+    ]
+  }
+}
