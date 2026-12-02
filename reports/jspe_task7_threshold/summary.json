@@ -1,0 +1,1639 @@
+{
+  "known_pcb0_reproduced": true,
+  "calibration_reproduced": true,
+  "calibration_problem": null,
+  "subjects": [
+    {
+      "key": "pcb_seed0",
+      "title": "PCB seed 0",
+      "image_threshold_control": 36.3252592086792,
+      "image_threshold_augment": 38.28927421569824,
+      "image_threshold_difference": 1.964015007019043,
+      "patch_threshold_control": 24.19809579849243,
+      "patch_threshold_augment": 25.82395601272583,
+      "patch_threshold_difference": 1.6258602142333984,
+      "conditions": [
+        {
+          "condition": "sd_original",
+          "official_control_normal": [
+            12,
+            120
+          ],
+          "official_control_anomaly": [
+            66,
+            75
+          ],
+          "official_augment_normal": [
+            7,
+            120
+          ],
+          "official_augment_anomaly": [
+            54,
+            75
+          ],
+          "diagnostic_control_normal": [
+            6,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            46,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            15,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            73,
+            75
+          ],
+          "control_anomaly": [
+            66,
+            75
+          ],
+          "augment_anomaly": [
+            54,
+            75
+          ],
+          "dropped": 12,
+          "threshold_shift": 12,
+          "score_drop": 0,
+          "gained": 0,
+          "majority_threshold_shift": 1,
+          "threshold_shift_ids": [
+            "Test_PCB_None_None_Missing Component_13",
+            "Test_PCB_None_None_Missing Component_14",
+            "Test_PCB_None_None_Missing Component_18",
+            "Test_PCB_None_None_Missing Component_2",
+            "Test_PCB_None_None_Missing Component_28",
+            "Test_PCB_None_None_Missing Component_30",
+            "Test_PCB_None_None_Scratch_13",
+            "Test_PCB_None_None_Scratch_18",
+            "Test_PCB_None_None_Scratch_20",
+            "Test_PCB_None_None_Scratch_21",
+            "Test_PCB_None_None_Soldering Melt_12",
+            "Test_PCB_None_None_Soldering Melt_15"
+          ],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": 0.8083915710449219,
+            "p10": -0.3469539642333984,
+            "p90": 2.4920398712158205
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": 0.3606224060058594,
+            "p10": -0.5701210021972656,
+            "p90": 1.4283981323242188
+          }
+        },
+        {
+          "condition": "series_m2_5",
+          "official_control_normal": [
+            27,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            4,
+            120
+          ],
+          "official_augment_anomaly": [
+            61,
+            75
+          ],
+          "diagnostic_control_normal": [
+            14,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            72,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            12,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            75,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            61,
+            75
+          ],
+          "dropped": 14,
+          "threshold_shift": 14,
+          "score_drop": 0,
+          "gained": 0,
+          "majority_threshold_shift": 1,
+          "threshold_shift_ids": [
+            "Test_PCB_None_None_Missing Component_1",
+            "Test_PCB_None_None_Missing Component_12",
+            "Test_PCB_None_None_Missing Component_19",
+            "Test_PCB_None_None_Missing Component_22",
+            "Test_PCB_None_None_Missing Component_23",
+            "Test_PCB_None_None_Missing Component_3",
+            "Test_PCB_None_None_Scratch_17",
+            "Test_PCB_None_None_Scratch_20",
+            "Test_PCB_None_None_Soldering Melt_10",
+            "Test_PCB_None_None_Soldering Melt_12",
+            "Test_PCB_None_None_Soldering Melt_17",
+            "Test_PCB_None_None_Soldering Melt_22",
+            "Test_PCB_None_None_Soldering Melt_25",
+            "Test_PCB_None_None_Soldering Melt_26"
+          ],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": -1.4105682373046875,
+            "p10": -3.4465005874633787,
+            "p90": 0.5087024688720719
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -1.0832633972167969,
+            "p10": -3.101301574707031,
+            "p90": 0.31586380004883186
+          }
+        },
+        {
+          "condition": "series_p2_5",
+          "official_control_normal": [
+            36,
+            120
+          ],
+          "official_control_anomaly": [
+            73,
+            75
+          ],
+          "official_augment_normal": [
+            6,
+            120
+          ],
+          "official_augment_anomaly": [
+            66,
+            75
+          ],
+          "diagnostic_control_normal": [
+            19,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            67,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            15,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            73,
+            75
+          ],
+          "control_anomaly": [
+            73,
+            75
+          ],
+          "augment_anomaly": [
+            66,
+            75
+          ],
+          "dropped": 7,
+          "threshold_shift": 6,
+          "score_drop": 1,
+          "gained": 0,
+          "majority_threshold_shift": 1,
+          "threshold_shift_ids": [
+            "Test_PCB_None_None_Missing Component_10",
+            "Test_PCB_None_None_Missing Component_18",
+            "Test_PCB_None_None_Missing Component_2",
+            "Test_PCB_None_None_Missing Component_20",
+            "Test_PCB_None_None_Missing Component_28",
+            "Test_PCB_None_None_Missing Component_31"
+          ],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_1"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -1.4668102264404297,
+            "p10": -5.395952224731445,
+            "p90": 0.19034385681152416
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -0.5594596862792969,
+            "p10": -3.3570816040039064,
+            "p90": 0.7225044250488287
+          }
+        },
+        {
+          "condition": "series_m5",
+          "official_control_normal": [
+            81,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            4,
+            120
+          ],
+          "official_augment_anomaly": [
+            50,
+            75
+          ],
+          "diagnostic_control_normal": [
+            34,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            9,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            72,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            50,
+            75
+          ],
+          "dropped": 25,
+          "threshold_shift": 22,
+          "score_drop": 3,
+          "gained": 0,
+          "majority_threshold_shift": 1,
+          "threshold_shift_ids": [
+            "Test_PCB_None_None_Missing Component_11",
+            "Test_PCB_None_None_Missing Component_12",
+            "Test_PCB_None_None_Missing Component_13",
+            "Test_PCB_None_None_Missing Component_18",
+            "Test_PCB_None_None_Missing Component_19",
+            "Test_PCB_None_None_Missing Component_2",
+            "Test_PCB_None_None_Missing Component_20",
+            "Test_PCB_None_None_Missing Component_23",
+            "Test_PCB_None_None_Missing Component_28",
+            "Test_PCB_None_None_Missing Component_29",
+            "Test_PCB_None_None_Missing Component_3",
+            "Test_PCB_None_None_Missing Component_31",
+            "Test_PCB_None_None_Scratch_17",
+            "Test_PCB_None_None_Scratch_20",
+            "Test_PCB_None_None_Soldering Melt_14",
+            "Test_PCB_None_None_Soldering Melt_15",
+            "Test_PCB_None_None_Soldering Melt_17",
+            "Test_PCB_None_None_Soldering Melt_18",
+            "Test_PCB_None_None_Soldering Melt_22",
+            "Test_PCB_None_None_Soldering Melt_25",
+            "Test_PCB_None_None_Soldering Melt_26",
+            "Test_PCB_None_None_Soldering Melt_31"
+          ],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_1",
+            "Test_PCB_None_None_Missing Component_10",
+            "Test_PCB_None_None_Missing Component_14"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -5.33729362487793,
+            "p10": -8.18892879486084,
+            "p90": -2.141710281372069
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -3.451427459716797,
+            "p10": -5.986653137207031,
+            "p90": -1.0984420776367179
+          }
+        },
+        {
+          "condition": "series_p5",
+          "official_control_normal": [
+            81,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            4,
+            120
+          ],
+          "official_augment_anomaly": [
+            64,
+            75
+          ],
+          "diagnostic_control_normal": [
+            39,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            12,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            75,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            64,
+            75
+          ],
+          "dropped": 11,
+          "threshold_shift": 11,
+          "score_drop": 0,
+          "gained": 0,
+          "majority_threshold_shift": 1,
+          "threshold_shift_ids": [
+            "Test_PCB_None_None_Missing Component_11",
+            "Test_PCB_None_None_Missing Component_12",
+            "Test_PCB_None_None_Missing Component_14",
+            "Test_PCB_None_None_Missing Component_20",
+            "Test_PCB_None_None_Missing Component_22",
+            "Test_PCB_None_None_Missing Component_23",
+            "Test_PCB_None_None_Missing Component_3",
+            "Test_PCB_None_None_Missing Component_30",
+            "Test_PCB_None_None_Scratch_20",
+            "Test_PCB_None_None_Soldering Melt_12",
+            "Test_PCB_None_None_Soldering Melt_26"
+          ],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": -4.696250915527344,
+            "p10": -8.756687927246094,
+            "p90": -1.8273597717285153
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -1.2903404235839844,
+            "p10": -4.006061553955078,
+            "p90": 0.2683128356933595
+          }
+        },
+        {
+          "condition": "series_m10",
+          "official_control_normal": [
+            120,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            9,
+            120
+          ],
+          "official_augment_anomaly": [
+            65,
+            75
+          ],
+          "diagnostic_control_normal": [
+            120,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            14,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            74,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            65,
+            75
+          ],
+          "dropped": 10,
+          "threshold_shift": 9,
+          "score_drop": 1,
+          "gained": 0,
+          "majority_threshold_shift": 1,
+          "threshold_shift_ids": [
+            "Test_PCB_None_None_Missing Component_16",
+            "Test_PCB_None_None_Missing Component_19",
+            "Test_PCB_None_None_Missing Component_2",
+            "Test_PCB_None_None_Missing Component_23",
+            "Test_PCB_None_None_Missing Component_29",
+            "Test_PCB_None_None_Scratch_21",
+            "Test_PCB_None_None_Scratch_25",
+            "Test_PCB_None_None_Soldering Melt_17",
+            "Test_PCB_None_None_Soldering Melt_18"
+          ],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_1"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -9.054521560668945,
+            "p10": -11.012314605712891,
+            "p90": -6.0751827239990215
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -6.270530700683594,
+            "p10": -8.720185089111329,
+            "p90": -3.0790855407714828
+          }
+        },
+        {
+          "condition": "series_p10",
+          "official_control_normal": [
+            120,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            9,
+            120
+          ],
+          "official_augment_anomaly": [
+            69,
+            75
+          ],
+          "diagnostic_control_normal": [
+            120,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            24,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            75,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            69,
+            75
+          ],
+          "dropped": 6,
+          "threshold_shift": 6,
+          "score_drop": 0,
+          "gained": 0,
+          "majority_threshold_shift": 1,
+          "threshold_shift_ids": [
+            "Test_PCB_None_None_Missing Component_1",
+            "Test_PCB_None_None_Missing Component_2",
+            "Test_PCB_None_None_Missing Component_20",
+            "Test_PCB_None_None_Missing Component_29",
+            "Test_PCB_None_None_Soldering Melt_11",
+            "Test_PCB_None_None_Soldering Melt_18"
+          ],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": -7.580743789672852,
+            "p10": -9.676189422607422,
+            "p90": -4.79985237121582
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -5.165180206298828,
+            "p10": -7.165955352783203,
+            "p90": -2.2795242309570276
+          }
+        }
+      ],
+      "known_problems": [],
+      "calibration": {
+        "control": {
+          "n_images": 36,
+          "seed": 0,
+          "n_views": 1,
+          "n_memory": 58982,
+          "seconds": 11.158202300000994,
+          "image": {
+            "n": 36,
+            "median": 31.253816604614258,
+            "p10": 28.4377384185791,
+            "p50": 31.253816604614258,
+            "p90": 36.17245864868164,
+            "p95": 36.3252592086792
+          },
+          "patch": {
+            "n": 147456,
+            "median": 19.321106910705566,
+            "p10": 16.852357864379883,
+            "p50": 19.321106910705566,
+            "p90": 22.629024505615234,
+            "p95": 24.19809579849243
+          },
+          "recomputed_image_threshold": 36.3252592086792,
+          "recomputed_patch_threshold": 24.19809579849243,
+          "image_gap": 0.0,
+          "patch_gap": 0.0
+        },
+        "augment": {
+          "n_images": 36,
+          "seed": 0,
+          "n_views": 3,
+          "n_memory": 58982,
+          "seconds": 10.853730499999074,
+          "image": {
+            "n": 36,
+            "median": 31.9353084564209,
+            "p10": 29.294262886047363,
+            "p50": 31.9353084564209,
+            "p90": 37.41339683532715,
+            "p95": 38.28927421569824
+          },
+          "patch": {
+            "n": 147456,
+            "median": 22.003894805908203,
+            "p10": 19.23708438873291,
+            "p50": 22.003894805908203,
+            "p90": 24.692241668701172,
+            "p95": 25.82395601272583
+          },
+          "recomputed_image_threshold": 38.28927421569824,
+          "recomputed_patch_threshold": 25.82395601272583,
+          "image_gap": 0.0,
+          "patch_gap": 0.0
+        }
+      }
+    },
+    {
+      "key": "pcb_seed1",
+      "title": "PCB seed 1",
+      "image_threshold_control": 37.238280296325684,
+      "image_threshold_augment": 37.09309959411621,
+      "image_threshold_difference": -0.14518070220947266,
+      "patch_threshold_control": 24.19565439224243,
+      "patch_threshold_augment": 25.783574104309082,
+      "patch_threshold_difference": 1.5879197120666504,
+      "conditions": [
+        {
+          "condition": "sd_original",
+          "official_control_normal": [
+            9,
+            120
+          ],
+          "official_control_anomaly": [
+            62,
+            75
+          ],
+          "official_augment_normal": [
+            12,
+            120
+          ],
+          "official_augment_anomaly": [
+            66,
+            75
+          ],
+          "diagnostic_control_normal": [
+            12,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            63,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            10,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            65,
+            75
+          ],
+          "control_anomaly": [
+            62,
+            75
+          ],
+          "augment_anomaly": [
+            66,
+            75
+          ],
+          "dropped": 0,
+          "threshold_shift": 0,
+          "score_drop": 0,
+          "gained": 4,
+          "majority_threshold_shift": null,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": 0.7233982086181641,
+            "p10": -0.21938304901123046,
+            "p90": 2.2300378799438483
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": 0.6239585876464844,
+            "p10": -0.22073364257812497,
+            "p90": 1.37915267944336
+          }
+        },
+        {
+          "condition": "series_m2_5",
+          "official_control_normal": [
+            18,
+            120
+          ],
+          "official_control_anomaly": [
+            74,
+            75
+          ],
+          "official_augment_normal": [
+            12,
+            120
+          ],
+          "official_augment_anomaly": [
+            74,
+            75
+          ],
+          "diagnostic_control_normal": [
+            19,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            74,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            11,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            73,
+            75
+          ],
+          "control_anomaly": [
+            74,
+            75
+          ],
+          "augment_anomaly": [
+            74,
+            75
+          ],
+          "dropped": 1,
+          "threshold_shift": 0,
+          "score_drop": 1,
+          "gained": 1,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Soldering Melt_26"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -1.3327274322509766,
+            "p10": -3.852265739440918,
+            "p90": 0.30491981506347676
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -1.4632453918457031,
+            "p10": -3.9062408447265624,
+            "p90": 0.3087135314941407
+          }
+        },
+        {
+          "condition": "series_p2_5",
+          "official_control_normal": [
+            27,
+            120
+          ],
+          "official_control_anomaly": [
+            72,
+            75
+          ],
+          "official_augment_normal": [
+            10,
+            120
+          ],
+          "official_augment_anomaly": [
+            71,
+            75
+          ],
+          "diagnostic_control_normal": [
+            27,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            72,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            9,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            71,
+            75
+          ],
+          "control_anomaly": [
+            72,
+            75
+          ],
+          "augment_anomaly": [
+            71,
+            75
+          ],
+          "dropped": 1,
+          "threshold_shift": 0,
+          "score_drop": 1,
+          "gained": 0,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_28"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -1.4323139190673828,
+            "p10": -4.790983200073242,
+            "p90": 0.09874877929687549
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -0.626861572265625,
+            "p10": -3.600885009765625,
+            "p90": 0.41375579833984444
+          }
+        },
+        {
+          "condition": "series_m5",
+          "official_control_normal": [
+            48,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            7,
+            120
+          ],
+          "official_augment_anomaly": [
+            67,
+            75
+          ],
+          "diagnostic_control_normal": [
+            50,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            5,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            66,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            67,
+            75
+          ],
+          "dropped": 8,
+          "threshold_shift": 0,
+          "score_drop": 8,
+          "gained": 0,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_1",
+            "Test_PCB_None_None_Missing Component_10",
+            "Test_PCB_None_None_Missing Component_11",
+            "Test_PCB_None_None_Missing Component_12",
+            "Test_PCB_None_None_Missing Component_14",
+            "Test_PCB_None_None_Missing Component_19",
+            "Test_PCB_None_None_Missing Component_20",
+            "Test_PCB_None_None_Soldering Melt_26"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -4.877701759338379,
+            "p10": -8.204085540771484,
+            "p90": -2.6835128784179685
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -3.2421913146972656,
+            "p10": -5.5481010437011715,
+            "p90": -0.8074455261230454
+          }
+        },
+        {
+          "condition": "series_p5",
+          "official_control_normal": [
+            59,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            10,
+            120
+          ],
+          "official_augment_anomaly": [
+            71,
+            75
+          ],
+          "diagnostic_control_normal": [
+            64,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            10,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            69,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            71,
+            75
+          ],
+          "dropped": 4,
+          "threshold_shift": 0,
+          "score_drop": 4,
+          "gained": 0,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_11",
+            "Test_PCB_None_None_Missing Component_12",
+            "Test_PCB_None_None_Missing Component_14",
+            "Test_PCB_None_None_Missing Component_20"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -4.709753036499023,
+            "p10": -8.399187278747558,
+            "p90": -1.7926578521728513
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -1.6001167297363281,
+            "p10": -3.8439132690429685,
+            "p90": 0.3098266601562508
+          }
+        },
+        {
+          "condition": "series_m10",
+          "official_control_normal": [
+            120,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            11,
+            120
+          ],
+          "official_augment_anomaly": [
+            74,
+            75
+          ],
+          "diagnostic_control_normal": [
+            120,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            11,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            74,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            74,
+            75
+          ],
+          "dropped": 1,
+          "threshold_shift": 0,
+          "score_drop": 1,
+          "gained": 0,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_1"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -9.18218994140625,
+            "p10": -10.991031265258789,
+            "p90": -6.290916442871092
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -5.9936370849609375,
+            "p10": -8.729730987548828,
+            "p90": -2.300930786132812
+          }
+        },
+        {
+          "condition": "series_p10",
+          "official_control_normal": [
+            120,
+            120
+          ],
+          "official_control_anomaly": [
+            75,
+            75
+          ],
+          "official_augment_normal": [
+            15,
+            120
+          ],
+          "official_augment_anomaly": [
+            74,
+            75
+          ],
+          "diagnostic_control_normal": [
+            120,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            75,
+            75
+          ],
+          "diagnostic_augment_normal": [
+            14,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            73,
+            75
+          ],
+          "control_anomaly": [
+            75,
+            75
+          ],
+          "augment_anomaly": [
+            74,
+            75
+          ],
+          "dropped": 1,
+          "threshold_shift": 0,
+          "score_drop": 1,
+          "gained": 0,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Test_PCB_None_None_Missing Component_2"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -7.912233352661133,
+            "p10": -9.700577926635741,
+            "p90": -4.350168609619139
+          },
+          "delta_anomaly": {
+            "n": 75,
+            "median": -5.536247253417969,
+            "p10": -7.777127075195312,
+            "p90": -1.5773788452148434
+          }
+        }
+      ],
+      "calibration": {
+        "control": {
+          "n_images": 36,
+          "seed": 1,
+          "n_views": 1,
+          "n_memory": 58982,
+          "seconds": 10.91712600000028,
+          "image": {
+            "n": 36,
+            "median": 31.690385818481445,
+            "p10": 28.257339477539062,
+            "p50": 31.690385818481445,
+            "p90": 36.76369094848633,
+            "p95": 37.238280296325684
+          },
+          "patch": {
+            "n": 147456,
+            "median": 19.358322143554688,
+            "p10": 16.89688205718994,
+            "p50": 19.358322143554688,
+            "p90": 22.61298656463623,
+            "p95": 24.19565439224243
+          },
+          "recomputed_image_threshold": 37.238280296325684,
+          "recomputed_patch_threshold": 24.19565439224243,
+          "image_gap": 0.0,
+          "patch_gap": 0.0
+        },
+        "augment": {
+          "n_images": 36,
+          "seed": 1,
+          "n_views": 3,
+          "n_memory": 58982,
+          "seconds": 10.929929799996899,
+          "image": {
+            "n": 36,
+            "median": 32.41144371032715,
+            "p10": 30.024072647094727,
+            "p50": 32.41144371032715,
+            "p90": 36.45517539978027,
+            "p95": 37.09309959411621
+          },
+          "patch": {
+            "n": 147456,
+            "median": 21.94962501525879,
+            "p10": 19.272435188293457,
+            "p50": 21.94962501525879,
+            "p90": 24.631601333618164,
+            "p95": 25.783574104309082
+          },
+          "recomputed_image_threshold": 37.09309959411621,
+          "recomputed_patch_threshold": 25.783574104309082,
+          "image_gap": 0.0,
+          "patch_gap": 0.0
+        }
+      }
+    },
+    {
+      "key": "metal_seed0",
+      "title": "金属部品 seed 0",
+      "image_threshold_control": 44.321288108825684,
+      "image_threshold_augment": 43.64569091796875,
+      "image_threshold_difference": -0.6755971908569336,
+      "patch_threshold_control": 32.84388542175293,
+      "patch_threshold_augment": 33.516767501831055,
+      "patch_threshold_difference": 0.672882080078125,
+      "conditions": [
+        {
+          "condition": "sd_original",
+          "official_control_normal": [
+            26,
+            120
+          ],
+          "official_control_anomaly": [
+            40,
+            51
+          ],
+          "official_augment_normal": [
+            33,
+            120
+          ],
+          "official_augment_anomaly": [
+            41,
+            51
+          ],
+          "diagnostic_control_normal": [
+            32,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            41,
+            51
+          ],
+          "diagnostic_augment_normal": [
+            28,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            41,
+            51
+          ],
+          "control_anomaly": [
+            40,
+            51
+          ],
+          "augment_anomaly": [
+            41,
+            51
+          ],
+          "dropped": 0,
+          "threshold_shift": 0,
+          "score_drop": 0,
+          "gained": 1,
+          "majority_threshold_shift": null,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": 0.4373283386230469,
+            "p10": -0.4890674591064453,
+            "p90": 1.3765476226806643
+          },
+          "delta_anomaly": {
+            "n": 51,
+            "median": -0.6291923522949219,
+            "p10": -2.13909912109375,
+            "p90": 0.7693519592285156
+          }
+        },
+        {
+          "condition": "series_m2_5",
+          "official_control_normal": [
+            32,
+            120
+          ],
+          "official_control_anomaly": [
+            41,
+            51
+          ],
+          "official_augment_normal": [
+            36,
+            120
+          ],
+          "official_augment_anomaly": [
+            40,
+            51
+          ],
+          "diagnostic_control_normal": [
+            37,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            41,
+            51
+          ],
+          "diagnostic_augment_normal": [
+            30,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            39,
+            51
+          ],
+          "control_anomaly": [
+            41,
+            51
+          ],
+          "augment_anomaly": [
+            40,
+            51
+          ],
+          "dropped": 2,
+          "threshold_shift": 0,
+          "score_drop": 2,
+          "gained": 1,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Live_Chipping_None_None_7",
+            "Live_Multiple_Chipping_None_None_2"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -0.08965492248535156,
+            "p10": -1.2856616973876953,
+            "p90": 0.7653266906738282
+          },
+          "delta_anomaly": {
+            "n": 51,
+            "median": -1.0055656433105469,
+            "p10": -2.606201171875,
+            "p90": 0.6942977905273438
+          }
+        },
+        {
+          "condition": "series_p2_5",
+          "official_control_normal": [
+            32,
+            120
+          ],
+          "official_control_anomaly": [
+            38,
+            51
+          ],
+          "official_augment_normal": [
+            31,
+            120
+          ],
+          "official_augment_anomaly": [
+            42,
+            51
+          ],
+          "diagnostic_control_normal": [
+            38,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            39,
+            51
+          ],
+          "diagnostic_augment_normal": [
+            29,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            38,
+            51
+          ],
+          "control_anomaly": [
+            38,
+            51
+          ],
+          "augment_anomaly": [
+            42,
+            51
+          ],
+          "dropped": 0,
+          "threshold_shift": 0,
+          "score_drop": 0,
+          "gained": 4,
+          "majority_threshold_shift": null,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": -0.1711101531982422,
+            "p10": -1.5549381256103516,
+            "p90": 0.894260406494141
+          },
+          "delta_anomaly": {
+            "n": 51,
+            "median": -0.5838279724121094,
+            "p10": -2.072490692138672,
+            "p90": 0.2195281982421875
+          }
+        },
+        {
+          "condition": "series_m5",
+          "official_control_normal": [
+            37,
+            120
+          ],
+          "official_control_anomaly": [
+            42,
+            51
+          ],
+          "official_augment_normal": [
+            33,
+            120
+          ],
+          "official_augment_anomaly": [
+            41,
+            51
+          ],
+          "diagnostic_control_normal": [
+            45,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            44,
+            51
+          ],
+          "diagnostic_augment_normal": [
+            26,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            40,
+            51
+          ],
+          "control_anomaly": [
+            42,
+            51
+          ],
+          "augment_anomaly": [
+            41,
+            51
+          ],
+          "dropped": 2,
+          "threshold_shift": 0,
+          "score_drop": 2,
+          "gained": 1,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Live_Chipping_None_None_7",
+            "Live_Multiple_Chipping_None_None_2"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -0.5778465270996094,
+            "p10": -2.065088653564453,
+            "p90": 0.6251617431640631
+          },
+          "delta_anomaly": {
+            "n": 51,
+            "median": -0.9409904479980469,
+            "p10": -2.4364967346191406,
+            "p90": 0.39898681640625
+          }
+        },
+        {
+          "condition": "series_p5",
+          "official_control_normal": [
+            38,
+            120
+          ],
+          "official_control_anomaly": [
+            39,
+            51
+          ],
+          "official_augment_normal": [
+            39,
+            120
+          ],
+          "official_augment_anomaly": [
+            42,
+            51
+          ],
+          "diagnostic_control_normal": [
+            44,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            43,
+            51
+          ],
+          "diagnostic_augment_normal": [
+            36,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            41,
+            51
+          ],
+          "control_anomaly": [
+            39,
+            51
+          ],
+          "augment_anomaly": [
+            42,
+            51
+          ],
+          "dropped": 0,
+          "threshold_shift": 0,
+          "score_drop": 0,
+          "gained": 3,
+          "majority_threshold_shift": null,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": -0.4636707305908203,
+            "p10": -2.613056945800781,
+            "p90": 0.6971462249755865
+          },
+          "delta_anomaly": {
+            "n": 51,
+            "median": -1.36419677734375,
+            "p10": -2.4326744079589844,
+            "p90": 0.4698753356933594
+          }
+        },
+        {
+          "condition": "series_m10",
+          "official_control_normal": [
+            50,
+            120
+          ],
+          "official_control_anomaly": [
+            42,
+            51
+          ],
+          "official_augment_normal": [
+            49,
+            120
+          ],
+          "official_augment_anomaly": [
+            42,
+            51
+          ],
+          "diagnostic_control_normal": [
+            62,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            42,
+            51
+          ],
+          "diagnostic_augment_normal": [
+            37,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            41,
+            51
+          ],
+          "control_anomaly": [
+            42,
+            51
+          ],
+          "augment_anomaly": [
+            42,
+            51
+          ],
+          "dropped": 1,
+          "threshold_shift": 0,
+          "score_drop": 1,
+          "gained": 1,
+          "majority_threshold_shift": 0,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [
+            "Live_Chipping_None_None_9"
+          ],
+          "delta_normal": {
+            "n": 120,
+            "median": -1.1118125915527344,
+            "p10": -3.069900894165039,
+            "p90": 0.2794261932373047
+          },
+          "delta_anomaly": {
+            "n": 51,
+            "median": -1.0518913269042969,
+            "p10": -2.2273635864257812,
+            "p90": 0.36827850341796875
+          }
+        },
+        {
+          "condition": "series_p10",
+          "official_control_normal": [
+            46,
+            120
+          ],
+          "official_control_anomaly": [
+            45,
+            51
+          ],
+          "official_augment_normal": [
+            45,
+            120
+          ],
+          "official_augment_anomaly": [
+            45,
+            51
+          ],
+          "diagnostic_control_normal": [
+            53,
+            120
+          ],
+          "diagnostic_control_anomaly": [
+            46,
+            51
+          ],
+          "diagnostic_augment_normal": [
+            38,
+            120
+          ],
+          "diagnostic_augment_anomaly": [
+            44,
+            51
+          ],
+          "control_anomaly": [
+            45,
+            51
+          ],
+          "augment_anomaly": [
+            45,
+            51
+          ],
+          "dropped": 0,
+          "threshold_shift": 0,
+          "score_drop": 0,
+          "gained": 0,
+          "majority_threshold_shift": null,
+          "threshold_shift_ids": [],
+          "score_drop_ids": [],
+          "delta_normal": {
+            "n": 120,
+            "median": -0.6178321838378906,
+            "p10": -2.4887950897216795,
+            "p90": 0.7026645660400399
+          },
+          "delta_anomaly": {
+            "n": 51,
+            "median": -1.3448867797851562,
+            "p10": -2.6685943603515625,
+            "p90": 0.17821502685546875
+          }
+        }
+      ],
+      "calibration": {
+        "control": {
+          "n_images": 36,
+          "seed": 0,
+          "n_views": 1,
+          "n_memory": 58982,
+          "seconds": 9.297513200006506,
+          "image": {
+            "n": 36,
+            "median": 39.86294746398926,
+            "p10": 37.00352478027344,
+            "p50": 39.86294746398926,
+            "p90": 42.92318916320801,
+            "p95": 44.321288108825684
+          },
+          "patch": {
+            "n": 147456,
+            "median": 26.561420440673828,
+            "p10": 22.640743255615234,
+            "p50": 26.561420440673828,
+            "p90": 31.265007972717285,
+            "p95": 32.84388542175293
+          },
+          "recomputed_image_threshold": 44.321288108825684,
+          "recomputed_patch_threshold": 32.84388542175293,
+          "image_gap": 0.0,
+          "patch_gap": 0.0
+        },
+        "augment": {
+          "n_images": 36,
+          "seed": 0,
+          "n_views": 3,
+          "n_memory": 58982,
+          "seconds": 9.090475800003333,
+          "image": {
+            "n": 36,
+            "median": 40.6818962097168,
+            "p10": 37.97729682922363,
+            "p50": 40.6818962097168,
+            "p90": 43.27456474304199,
+            "p95": 43.64569091796875
+          },
+          "patch": {
+            "n": 147456,
+            "median": 28.02593231201172,
+            "p10": 24.55910587310791,
+            "p50": 28.02593231201172,
+            "p90": 32.071659088134766,
+            "p95": 33.516767501831055
+          },
+          "recomputed_image_threshold": 43.64569091796875,
+          "recomputed_patch_threshold": 33.516767501831055,
+          "image_gap": 0.0,
+          "patch_gap": 0.0
+        }
+      }
+    }
+  ]
+}
