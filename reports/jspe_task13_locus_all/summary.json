@@ -1,0 +1,52 @@
+{
+  "known_ok": true,
+  "known_failures": [],
+  "decision": {
+    "sentence": "PCB では、画像の検出件数の過半は欠陥外の応答で決まっている",
+    "above": [],
+    "n_conditions": 63
+  },
+  "decision_paragraph": "PCB では、画像の検出件数の過半は欠陥外の応答で決まっている",
+  "metal_paragraph": "金属部品では、画像しきい値以上がある 26 条件のすべてで、欠陥上で合否が半分以上である。",
+  "padim_paragraph": "PaDiMでは、画像しきい値以上の異常画像のうち欠陥上で合否は、どの条件でも半分未満である。",
+  "field": [
+    {
+      "normal_detected": 80,
+      "normal": 80,
+      "fpr_text": "0.942",
+      "fpr_median": 0.9415283203125,
+      "fpr_p10": 0.9372314453125,
+      "fpr_p90": 0.94462890625,
+      "arm": "control",
+      "memory": "実撮影 0°だけ",
+      "matches_known": true
+    },
+    {
+      "normal_detected": 56,
+      "normal": 80,
+      "fpr_text": "0.925",
+      "fpr_median": 0.9249267578125,
+      "fpr_p10": 0.9189208984375,
+      "fpr_p90": 0.930712890625,
+      "arm": "augment",
+      "memory": "実撮影 0°と±5°入り",
+      "matches_known": true
+    },
+    {
+      "normal_detected": 78,
+      "normal": 80,
+      "fpr_text": "0.932",
+      "fpr_median": 0.9320068359375,
+      "fpr_p10": 0.924755859375,
+      "fpr_p90": 0.9367919921875,
+      "arm": "cap3",
+      "memory": "実撮影 3向き 176947",
+      "matches_known": null
+    }
+  ],
+  "padim_original": {
+    "hits": 0,
+    "detected": 75
+  },
+  "n_rows": 104
+}
