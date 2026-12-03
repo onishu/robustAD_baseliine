@@ -57,6 +57,15 @@ class SelfnormRuleTests(unittest.TestCase):
         self.assertAlmostEqual(base[1], lifted[1], places=4)
 
 
+class SwapRuleTests(unittest.TestCase):
+    def test_agreement(self) -> None:
+        from robustad.theme_a.jspe_field_recalibrate import VERDICT_KEEP, VERDICT_TRADE
+        from robustad.theme_a.jspe_swap import DEPENDS, SAME, agreement
+
+        self.assertEqual(agreement(VERDICT_TRADE, VERDICT_TRADE), SAME)
+        self.assertEqual(agreement(VERDICT_TRADE, VERDICT_KEEP), DEPENDS)
+
+
 class ScaleRuleTests(unittest.TestCase):
     def test_rules(self) -> None:
         from robustad.theme_a.jspe_scale import leans_on_scale, reproduces

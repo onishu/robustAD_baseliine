@@ -134,14 +134,15 @@ def lost_by_source_class(source: dict[str, object], field: dict[str, object]) ->
     return {"on_defect": lost[ON_DEFECT], "off_defect": lost[OFF_DEFECT], "without_component": lost[IMAGE_WITHOUT_COMPONENT]}
 
 
-def recalibrate(directory: Path, condition: str, source_rate: float) -> dict[str, object]:
+def recalibrate(directory: Path, condition: str, source_rate: float, swap: bool = False) -> dict[str, object]:
     images, grids = _load(directory)
     group = [row for row in images if row["condition"] == condition]
     stems = {label: [row["source_id"] for row in group if row["label"] == label] for label in (0, 1)}
     for label, names in stems.items():
         if len(names) != len(set(names)):
             raise RuntimeError(f"{condition} のラベル {label} に同名があります。")
-    adapt_keys = {(label, name) for label in (0, 1) for name in split_by_filename(stems[label])[0]}
+    role = 1 if swap else 0
+    adapt_keys = {(label, name) for label in (0, 1) for name in split_by_filename(stems[label])[role]}
     adapt = [row for row in group if (row["label"], row["source_id"]) in adapt_keys]
     evaluate = [row for row in group if (row["label"], row["source_id"]) not in adapt_keys]
     adapt_normal = [row for row in adapt if row["label"] == 0]
