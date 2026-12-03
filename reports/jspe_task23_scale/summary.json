@@ -1,6 +1,7 @@
 {
   "crop": [
     {
+      "kind": "crop",
       "arm": "control",
       "sd_level": 19.84375,
       "crop_level": 25.23046875,
@@ -38,6 +39,45 @@
       "leans_on_scale": true
     },
     {
+      "kind": "crop_measured",
+      "arm": "control",
+      "sd_level": 19.84375,
+      "crop_level": 20.265625,
+      "lowest_field": 26.4296875,
+      "highest_field": 29.859375,
+      "raw": {
+        "normal": 120,
+        "normal_detected": 12,
+        "anomaly": 0,
+        "anomaly_detected": 0,
+        "on_defect": 0,
+        "off_defect": 0,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "auroc": NaN
+      },
+      "crop": {
+        "normal": 120,
+        "normal_detected": 14,
+        "anomaly": 0,
+        "anomaly_detected": 0,
+        "on_defect": 0,
+        "off_defect": 0,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "auroc": NaN
+      },
+      "reproduces": false,
+      "raw_auroc": 0.9593333333333334,
+      "paired_auroc": 0.9602222222222223,
+      "leans_on_scale": false
+    },
+    {
+      "kind": "crop",
       "arm": "augment",
       "sd_level": 22.296875,
       "crop_level": 26.6015625,
@@ -75,6 +115,45 @@
       "leans_on_scale": true
     },
     {
+      "kind": "crop_measured",
+      "arm": "augment",
+      "sd_level": 22.296875,
+      "crop_level": 22.59375,
+      "lowest_field": 28.0390625,
+      "highest_field": 30.6875,
+      "raw": {
+        "normal": 120,
+        "normal_detected": 7,
+        "anomaly": 0,
+        "anomaly_detected": 0,
+        "on_defect": 0,
+        "off_defect": 0,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "auroc": NaN
+      },
+      "crop": {
+        "normal": 120,
+        "normal_detected": 3,
+        "anomaly": 0,
+        "anomaly_detected": 0,
+        "on_defect": 0,
+        "off_defect": 0,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "auroc": NaN
+      },
+      "reproduces": false,
+      "raw_auroc": 0.9640000000000001,
+      "paired_auroc": 0.969111111111111,
+      "leans_on_scale": false
+    },
+    {
+      "kind": "crop",
       "arm": "cap3",
       "sd_level": 19.7421875,
       "crop_level": 25.0546875,
@@ -110,6 +189,44 @@
       "raw_auroc": 0.9610000000000001,
       "paired_auroc": 0.5913333333333333,
       "leans_on_scale": true
+    },
+    {
+      "kind": "crop_measured",
+      "arm": "cap3",
+      "sd_level": 19.7421875,
+      "crop_level": 20.1171875,
+      "lowest_field": 26.40625,
+      "highest_field": 29.34375,
+      "raw": {
+        "normal": 120,
+        "normal_detected": 12,
+        "anomaly": 0,
+        "anomaly_detected": 0,
+        "on_defect": 0,
+        "off_defect": 0,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "auroc": NaN
+      },
+      "crop": {
+        "normal": 120,
+        "normal_detected": 13,
+        "anomaly": 0,
+        "anomaly_detected": 0,
+        "on_defect": 0,
+        "off_defect": 0,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "auroc": NaN
+      },
+      "reproduces": false,
+      "raw_auroc": 0.9610000000000001,
+      "paired_auroc": 0.9662222222222223,
+      "leans_on_scale": false
     }
   ],
   "shrink": [
@@ -707,5 +824,11 @@
       "shrink_level": 29.7578125,
       "verdict": "誤報が戻らない"
     }
-  ]
+  ],
+  "measured": {
+    "source_width": 0.578125,
+    "field_width": 0.6015625,
+    "ratio": 1.0405405405405406,
+    "side": 2460
+  }
 }

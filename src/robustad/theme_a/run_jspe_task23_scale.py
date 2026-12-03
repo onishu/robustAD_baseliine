@@ -54,12 +54,33 @@ def _array(path: Path) -> np.ndarray:
         return np.asarray(image.convert("RGB"), dtype=np.float32) / 255.0
 
 
-def crop_source(array: np.ndarray) -> torch.Tensor:
+def crop_source(array: np.ndarray, side: int = FIELD_SIDE) -> torch.Tensor:
     if array.shape[:2] != (SOURCE_SIDE, SOURCE_SIDE):
         raise RuntimeError(f"2560 の画像ではありません: {array.shape}")
-    start = (SOURCE_SIDE - FIELD_SIDE) // 2
-    tensor = torch.from_numpy(np.ascontiguousarray(array[start : start + FIELD_SIDE, start : start + FIELD_SIDE])).permute(2, 0, 1)
+    start = (SOURCE_SIDE - side) // 2
+    tensor = torch.from_numpy(np.ascontiguousarray(array[start : start + side, start : start + side])).permute(2, 0, 1)
     return Resize((REFERENCE_SIZE, REFERENCE_SIZE), antialias=True)(tensor)
+
+
+def board_width(path: Path) -> float:
+    """Board width over image width, from blue saturation at 512. No label is used."""
+
+    with Image.open(path) as image:
+        hsv = np.asarray(image.convert("HSV").resize((REFERENCE_SIZE, REFERENCE_SIZE)), dtype=np.float32)
+    board = (hsv[..., 1] > 100) & (hsv[..., 2] > 60)
+    counts = board.sum(axis=0)
+    cols = np.where(counts > 0.15 * counts.max())[0]
+    return float(cols.max() - cols.min()) / REFERENCE_SIZE
+
+
+def measured_side(data_root: Path) -> dict[str, float]:
+    """Crop side that matches the train 2560 normals to the train 2048 anomalies."""
+
+    train = data_root / "PCB" / "pcb_data_dir_train"
+    source = float(np.median([board_width(path) for path in sorted((train / "normal").glob("*"))]))
+    field = float(np.median([board_width(path) for path in sorted((train / "anomaly").glob("*"))]))
+    side = int(round(SOURCE_SIDE * source / field))
+    return {"source_width": source, "field_width": field, "ratio": field / source, "side": side}
 
 
 def shrink_field(array: np.ndarray) -> torch.Tensor:
@@ -75,7 +96,13 @@ def shrink_mask(mask: np.ndarray) -> np.ndarray:
     return np.pad(small, PAD, mode="constant", constant_values=False)
 
 
-def score_items(bank_dir: Path, items: list[tuple[str, Path, int, str]], output_dir: Path, transform: str) -> None:
+def score_items(
+    bank_dir: Path,
+    items: list[tuple[str, Path, int, str]],
+    output_dir: Path,
+    transform: str,
+    side: int = FIELD_SIDE,
+) -> None:
     assert_fresh_output(output_dir)
     table = output_dir / "tables" / "images.csv"
     if table.is_file():
@@ -87,7 +114,7 @@ def score_items(bank_dir: Path, items: list[tuple[str, Path, int, str]], output_
     image_rows, component_rows, fpr_rows, grids = [], [], [], []
     for index, (condition, path, label, mask_path) in enumerate(items):
         array = _array(path)
-        prenorm = crop_source(array) if transform == "crop" else shrink_field(array)
+        prenorm = crop_source(array, side) if transform == "crop" else shrink_field(array)
         if prenorm.shape != (3, REFERENCE_SIZE, REFERENCE_SIZE):
             raise RuntimeError(f"入力の形が違います: {prenorm.shape}")
         predicted, patch = _score_batch(lightning.model, [prenorm], capture, normalize)
@@ -168,10 +195,14 @@ def main() -> None:
     shrink = [item for item in items if not (item[0] == "SD" and item[2] == 0)]
     if len(crop) != 120:
         raise RuntimeError(f"SD の正常が 120 枚ではありません: {len(crop)}")
+    measured = measured_side(args.data_root)
+    (args.output_dir / "measured.json").write_text(json.dumps(measured, indent=2), encoding="utf-8")
+    LOGGER.info("measured %s", measured)
     for name, bank in ARMS["pcb"]:
         score_items(bank, crop, args.output_dir / "crop" / name, "crop")
         score_items(bank, shrink, args.output_dir / "shrink" / name, "shrink")
-    print(json.dumps({"crop": len(crop), "shrink": len(shrink)}))
+        score_items(bank, crop, args.output_dir / "crop_measured" / name, "crop", int(measured["side"]))
+    print(json.dumps({"crop": len(crop), "shrink": len(shrink), "measured": measured}))
 
 
 if __name__ == "__main__":
