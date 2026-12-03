@@ -86,19 +86,19 @@ def _angles_ok() -> None:
         raise RuntimeError(f"41 px の中央512に fill が入ります: {failed}")
 
 
-def _warp_image(rgb: torch.Tensor, angles: tuple[float, ...]) -> torch.Tensor:
+def _warp_image(rgb: torch.Tensor, angles: tuple[float, ...], margin_px: int = MARGIN_PX) -> torch.Tensor:
     if not angles:
         return rgb
-    return extend_and_warp(rgb, angles, nearest=False, margin=MARGIN_PX)[0]
+    return extend_and_warp(rgb, angles, nearest=False, margin=margin_px)[0]
 
 
-def _warp_mask(mask: np.ndarray | None, angles: tuple[float, ...]) -> np.ndarray | None:
+def _warp_mask(mask: np.ndarray | None, angles: tuple[float, ...], margin_px: int = MARGIN_PX) -> np.ndarray | None:
     if mask is None:
         return None
     tensor = torch.from_numpy(np.ascontiguousarray(mask.astype(np.float32)))
     if not angles:
         return tensor.numpy() > 0
-    return extend_and_warp(tensor, angles, nearest=True, margin=MARGIN_PX, pad_mode="constant")[0].numpy() > 0
+    return extend_and_warp(tensor, angles, nearest=True, margin=margin_px, pad_mode="constant")[0].numpy() > 0
 
 
 def _fit(
@@ -107,6 +107,7 @@ def _fit(
     views: tuple[dict[str, object], ...],
     seed: int,
     coreset_patches: int = BASELINE_CORESET,
+    margin_px: int = MARGIN_PX,
 ) -> dict[str, object]:
     bank_path = output_dir / "bank" / BANK_NAME
     if bank_path.is_file():
@@ -138,7 +139,7 @@ def _fit(
         angles = () if not view["reflect_pad"] else (float(view["angle_degrees"]),)
         for batch_start in range(0, len(loaded), BATCH_SIZE):
             chunk = loaded[batch_start : batch_start + BATCH_SIZE]
-            images = torch.stack([normalize(_warp_image(image, angles)) for image in chunk]).to(device)
+            images = torch.stack([normalize(_warp_image(image, angles, margin_px)) for image in chunk]).to(device)
             with torch.no_grad():
                 from robustad.theme_a.feature_warp import fused_embedding
 
@@ -178,7 +179,7 @@ def _fit(
             "n_fit": len(fit_paths),
             "n_views": n_views,
             "seed": seed,
-            "margin_px": MARGIN_PX,
+            "margin_px": margin_px,
             "views": [dict(view) for view in views],
             "coreset_ratio": ratio,
             "projection_components": components,
@@ -188,7 +189,13 @@ def _fit(
         bank_path,
     )
     seconds = time.perf_counter() - started
-    meta = {"fit_seconds": seconds, "n_candidates": n_candidates, "projection_components": components, "initial_index": selected[0]}
+    meta = {
+        "fit_seconds": seconds,
+        "n_candidates": n_candidates,
+        "projection_components": components,
+        "initial_index": selected[0],
+        "margin_px": margin_px,
+    }
     if coreset_patches != BASELINE_CORESET:
         meta["coreset_patches"] = coreset_patches
     (output_dir / "fit.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")

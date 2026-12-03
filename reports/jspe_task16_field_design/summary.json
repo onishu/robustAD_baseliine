@@ -1,0 +1,24 @@
+{
+  "sentence": "推定した角度範囲を入れても、実撮影 Rotation の正常パッチの過反応は残る",
+  "conflict": false,
+  "task14": "実撮影 Rotation の過反応は、面内回転を戻しても残り、面内回転だけでは説明できない",
+  "design_median": 0.940673828125,
+  "cap3_median": 0.93310546875,
+  "control_median": 0.9417724609375,
+  "angle": 12.3,
+  "margin_px": 49,
+  "sd_original": {
+    "normal_detected": 11,
+    "normal": 120,
+    "anomaly_detected": 64,
+    "anomaly": 75
+  },
+  "reference_normal": [
+    12,
+    120
+  ],
+  "reference_anomaly": [
+    66,
+    75
+  ]
+}
