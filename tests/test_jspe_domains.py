@@ -57,6 +57,28 @@ class SelfnormRuleTests(unittest.TestCase):
         self.assertAlmostEqual(base[1], lifted[1], places=4)
 
 
+class ScaleRuleTests(unittest.TestCase):
+    def test_rules(self) -> None:
+        from robustad.theme_a.jspe_scale import leans_on_scale, reproduces
+
+        self.assertTrue(reproduces(26.43, 26.43))
+        self.assertFalse(reproduces(25.23, 26.43))
+        self.assertTrue(leans_on_scale(0.749))
+        self.assertFalse(leans_on_scale(0.75))
+
+    def test_shrink_mask_keeps_the_reference_size(self) -> None:
+        from robustad.theme_a.run_jspe_task23_scale import shrink_mask
+        from robustad.theme_a.warp import REFERENCE_SIZE
+
+        mask = np.zeros((REFERENCE_SIZE, REFERENCE_SIZE), dtype=bool)
+        mask[256, 256] = True
+        mask[250:262, 250:262] = True
+        small = shrink_mask(mask)
+        self.assertEqual(small.shape, (REFERENCE_SIZE, REFERENCE_SIZE))
+        self.assertTrue(small[256, 256])
+        self.assertFalse(small[:51].any())
+
+
 class RecalibrationRuleTests(unittest.TestCase):
     def test_verdicts(self) -> None:
         self.assertEqual(verdict(0.30, 0.10, 10, 30), VERDICT_NOT_BACK)
