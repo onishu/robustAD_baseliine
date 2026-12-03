@@ -1,0 +1,66 @@
+"""Rules for tasks 20 and 21. No dataset and no model."""
+
+from __future__ import annotations
+
+import unittest
+
+import numpy as np
+
+from robustad.theme_a.decision_locus import LOCAL_LOST, LOCAL_ONLY, OFF_DEFECT, ON_DEFECT
+from robustad.theme_a.jspe_domains import correction_effect, decided_off_defect, overreacts
+from robustad.theme_a.jspe_field_recalibrate import (
+    VERDICT_KEEP,
+    VERDICT_NOT_BACK,
+    VERDICT_TRADE,
+    classify,
+    lost_by_source_class,
+    thresholds,
+    verdict,
+)
+
+
+class DomainRuleTests(unittest.TestCase):
+    def test_overreaction_needs_a_rise_of_half(self) -> None:
+        self.assertTrue(overreacts(0.60, 0.10))
+        self.assertFalse(overreacts(0.59, 0.10))
+
+    def test_off_defect_majority_is_strictly_below_half_on_defect(self) -> None:
+        self.assertTrue(decided_off_defect(2, 5))
+        self.assertFalse(decided_off_defect(3, 6))
+        self.assertIsNone(decided_off_defect(0, 0))
+
+    def test_correction_effect_names_the_trade(self) -> None:
+        self.assertEqual(correction_effect(-3, -2), "誤報が減り、見逃しが増える")
+        self.assertEqual(correction_effect(-3, 0), "誤報が減り、検出は減らない")
+        self.assertEqual(correction_effect(0, -1), "誤報は減らず、見逃しが増える")
+        self.assertEqual(correction_effect(2, 1), "誤報は減らず、検出も減らない")
+
+
+class RecalibrationRuleTests(unittest.TestCase):
+    def test_verdicts(self) -> None:
+        self.assertEqual(verdict(0.30, 0.10, 10, 30), VERDICT_NOT_BACK)
+        self.assertEqual(verdict(0.15, 0.10, 15, 30), VERDICT_TRADE)
+        self.assertEqual(verdict(0.15, 0.10, 16, 30), VERDICT_KEEP)
+        self.assertEqual(verdict(0.10, 0.10, 0, 0), VERDICT_KEEP)
+
+    def test_thresholds_use_the_same_alpha_for_images_and_patches(self) -> None:
+        scores = np.arange(21, dtype=np.float64)
+        patches = np.arange(100, dtype=np.float64).reshape(1, 10, 10)
+        image_cut, patch_cut = thresholds(scores, patches)
+        self.assertAlmostEqual(image_cut, 19.0)
+        self.assertAlmostEqual(patch_cut, 94.05)
+
+    def test_classify_moves_with_the_new_cuts(self) -> None:
+        self.assertEqual(classify(10.0, 8.0, True, 9.0, 7.0), ON_DEFECT)
+        self.assertEqual(classify(10.0, 8.0, False, 9.0, 7.0), OFF_DEFECT)
+        self.assertEqual(classify(8.0, 8.0, True, 9.0, 7.0), LOCAL_ONLY)
+        self.assertEqual(classify(8.0, 6.0, True, 9.0, 7.0), LOCAL_LOST)
+
+    def test_lost_detections_are_counted_by_their_source_class(self) -> None:
+        source = {"labels": {"a": ON_DEFECT, "b": OFF_DEFECT, "c": OFF_DEFECT, "d": LOCAL_ONLY}}
+        field = {"labels": {"a": ON_DEFECT, "b": LOCAL_ONLY, "c": LOCAL_LOST, "d": LOCAL_LOST}}
+        self.assertEqual(lost_by_source_class(source, field), {"on_defect": 0, "off_defect": 2, "without_component": 0})
+
+
+if __name__ == "__main__":
+    unittest.main()
