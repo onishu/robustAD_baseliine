@@ -1,0 +1,448 @@
+{
+  "synthetic": {
+    "metal_parts": {
+      "control": {
+        "sd_original": {
+          "normal": 120,
+          "normal_detected": 26,
+          "anomaly": 51,
+          "anomaly_detected": 40,
+          "on_defect": 31,
+          "off_defect": 9
+        },
+        "series_m5": {
+          "normal": 120,
+          "normal_detected": 37,
+          "anomaly": 51,
+          "anomaly_detected": 42,
+          "on_defect": 34,
+          "off_defect": 8
+        },
+        "series_p5": {
+          "normal": 120,
+          "normal_detected": 38,
+          "anomaly": 51,
+          "anomaly_detected": 39,
+          "on_defect": 33,
+          "off_defect": 6
+        }
+      },
+      "augment": {
+        "sd_original": {
+          "normal": 120,
+          "normal_detected": 33,
+          "anomaly": 51,
+          "anomaly_detected": 41,
+          "on_defect": 33,
+          "off_defect": 8
+        },
+        "series_m5": {
+          "normal": 120,
+          "normal_detected": 33,
+          "anomaly": 51,
+          "anomaly_detected": 41,
+          "on_defect": 32,
+          "off_defect": 9
+        },
+        "series_p5": {
+          "normal": 120,
+          "normal_detected": 39,
+          "anomaly": 51,
+          "anomaly_detected": 42,
+          "on_defect": 33,
+          "off_defect": 8
+        }
+      },
+      "parts": {
+        "a": false,
+        "a_m5": true,
+        "a_p5": false,
+        "b": true
+      },
+      "verdict": "not_a"
+    },
+    "pcb": {
+      "control": {
+        "sd_original": {
+          "normal": 120,
+          "normal_detected": 12,
+          "anomaly": 75,
+          "anomaly_detected": 66,
+          "on_defect": 21,
+          "off_defect": 45
+        },
+        "series_m5": {
+          "normal": 120,
+          "normal_detected": 81,
+          "anomaly": 75,
+          "anomaly_detected": 75,
+          "on_defect": 18,
+          "off_defect": 57
+        },
+        "series_p5": {
+          "normal": 120,
+          "normal_detected": 81,
+          "anomaly": 75,
+          "anomaly_detected": 75,
+          "on_defect": 13,
+          "off_defect": 62
+        }
+      },
+      "augment": {
+        "sd_original": {
+          "normal": 120,
+          "normal_detected": 7,
+          "anomaly": 75,
+          "anomaly_detected": 54,
+          "on_defect": 19,
+          "off_defect": 35
+        },
+        "series_m5": {
+          "normal": 120,
+          "normal_detected": 4,
+          "anomaly": 75,
+          "anomaly_detected": 50,
+          "on_defect": 15,
+          "off_defect": 35
+        },
+        "series_p5": {
+          "normal": 120,
+          "normal_detected": 4,
+          "anomaly": 75,
+          "anomaly_detected": 64,
+          "on_defect": 15,
+          "off_defect": 49
+        }
+      },
+      "parts": {
+        "a": true,
+        "a_m5": true,
+        "a_p5": true,
+        "b": false
+      },
+      "verdict": "trade"
+    }
+  },
+  "real": [
+    {
+      "arm": "control",
+      "condition": "BG1",
+      "task20": {
+        "condition": "BG1",
+        "normal": 60,
+        "normal_detected": 60,
+        "anomaly": 40,
+        "anomaly_detected": 40,
+        "on_defect": 26,
+        "off_defect": 14,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "patch_fpr_median": 0.5445556640625,
+        "auroc": 0.8083333333333333,
+        "arm": "control",
+        "overreacts": true,
+        "off_defect_majority": false,
+        "normal_vs_sd": "agrees",
+        "anomaly_vs_sd": "opposes",
+        "effect": "",
+        "auroc_vs_control": NaN
+      },
+      "task21": {
+        "condition": "BG1",
+        "n_adapt_normal": 30,
+        "n_adapt_anomaly": 20,
+        "source_image_cut": 44.321288108825684,
+        "field_image_cut": 59.1560115814209,
+        "mixed_image_cut": 63.23798828125,
+        "source_patch_cut": 32.84388542175293,
+        "field_patch_cut": 43.25,
+        "source": {
+          "normal": 30,
+          "normal_detected": 30,
+          "anomaly": 20,
+          "anomaly_detected": 20,
+          "on_defect": 12,
+          "off_defect": 8,
+          "without_component": 0,
+          "local_only": 0,
+          "local_lost": 0,
+          "nonfinite": 0
+        },
+        "field": {
+          "normal": 30,
+          "normal_detected": 1,
+          "anomaly": 20,
+          "anomaly_detected": 10,
+          "on_defect": 10,
+          "off_defect": 0,
+          "without_component": 0,
+          "local_only": 9,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "mixed": {
+          "normal": 30,
+          "normal_detected": 0,
+          "anomaly": 20,
+          "anomaly_detected": 2,
+          "on_defect": 2,
+          "off_defect": 0,
+          "without_component": 0,
+          "local_only": 17,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "lost": {
+          "on_defect": 2,
+          "off_defect": 8,
+          "without_component": 0
+        },
+        "verdict": "しきい値で誤報は戻るが、検出の半分以上を失う",
+        "arm": "control",
+        "source_rate": 0.21666666666666667
+      }
+    },
+    {
+      "arm": "control",
+      "condition": "BG2",
+      "task20": {
+        "condition": "BG2",
+        "normal": 60,
+        "normal_detected": 60,
+        "anomaly": 40,
+        "anomaly_detected": 40,
+        "on_defect": 20,
+        "off_defect": 20,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "patch_fpr_median": 0.720703125,
+        "auroc": 0.8704166666666666,
+        "arm": "control",
+        "overreacts": true,
+        "off_defect_majority": false,
+        "normal_vs_sd": "agrees",
+        "anomaly_vs_sd": "opposes",
+        "effect": "",
+        "auroc_vs_control": NaN
+      },
+      "task21": {
+        "condition": "BG2",
+        "n_adapt_normal": 30,
+        "n_adapt_anomaly": 20,
+        "source_image_cut": 44.321288108825684,
+        "field_image_cut": 58.87734260559082,
+        "mixed_image_cut": 64.09503879547118,
+        "source_patch_cut": 32.84388542175293,
+        "field_patch_cut": 43.03125,
+        "source": {
+          "normal": 30,
+          "normal_detected": 30,
+          "anomaly": 20,
+          "anomaly_detected": 20,
+          "on_defect": 10,
+          "off_defect": 10,
+          "without_component": 0,
+          "local_only": 0,
+          "local_lost": 0,
+          "nonfinite": 0
+        },
+        "field": {
+          "normal": 30,
+          "normal_detected": 2,
+          "anomaly": 20,
+          "anomaly_detected": 8,
+          "on_defect": 6,
+          "off_defect": 2,
+          "without_component": 0,
+          "local_only": 11,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "mixed": {
+          "normal": 30,
+          "normal_detected": 0,
+          "anomaly": 20,
+          "anomaly_detected": 1,
+          "on_defect": 1,
+          "off_defect": 0,
+          "without_component": 0,
+          "local_only": 18,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "lost": {
+          "on_defect": 4,
+          "off_defect": 8,
+          "without_component": 0
+        },
+        "verdict": "しきい値で誤報は戻るが、検出の半分以上を失う",
+        "arm": "control",
+        "source_rate": 0.21666666666666667
+      }
+    },
+    {
+      "arm": "augment",
+      "condition": "BG1",
+      "task20": {
+        "condition": "BG1",
+        "normal": 60,
+        "normal_detected": 60,
+        "anomaly": 40,
+        "anomaly_detected": 40,
+        "on_defect": 25,
+        "off_defect": 15,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "patch_fpr_median": 0.564208984375,
+        "auroc": 0.7525,
+        "arm": "augment",
+        "overreacts": true,
+        "off_defect_majority": false,
+        "normal_vs_sd": "agrees",
+        "anomaly_vs_sd": "opposes",
+        "effect": "誤報は減らず、検出も減らない",
+        "auroc_vs_control": -0.0558333333333334
+      },
+      "task21": {
+        "condition": "BG1",
+        "n_adapt_normal": 30,
+        "n_adapt_anomaly": 20,
+        "source_image_cut": 43.64569091796875,
+        "field_image_cut": 59.49070301055908,
+        "mixed_image_cut": 61.31673526763916,
+        "source_patch_cut": 33.516767501831055,
+        "field_patch_cut": 44.03125,
+        "source": {
+          "normal": 30,
+          "normal_detected": 30,
+          "anomaly": 20,
+          "anomaly_detected": 20,
+          "on_defect": 12,
+          "off_defect": 8,
+          "without_component": 0,
+          "local_only": 0,
+          "local_lost": 0,
+          "nonfinite": 0
+        },
+        "field": {
+          "normal": 30,
+          "normal_detected": 1,
+          "anomaly": 20,
+          "anomaly_detected": 7,
+          "on_defect": 7,
+          "off_defect": 0,
+          "without_component": 0,
+          "local_only": 12,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "mixed": {
+          "normal": 30,
+          "normal_detected": 0,
+          "anomaly": 20,
+          "anomaly_detected": 2,
+          "on_defect": 2,
+          "off_defect": 0,
+          "without_component": 0,
+          "local_only": 17,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "lost": {
+          "on_defect": 5,
+          "off_defect": 8,
+          "without_component": 0
+        },
+        "verdict": "しきい値で誤報は戻るが、検出の半分以上を失う",
+        "arm": "augment",
+        "source_rate": 0.2833333333333333
+      }
+    },
+    {
+      "arm": "augment",
+      "condition": "BG2",
+      "task20": {
+        "condition": "BG2",
+        "normal": 60,
+        "normal_detected": 60,
+        "anomaly": 40,
+        "anomaly_detected": 40,
+        "on_defect": 14,
+        "off_defect": 26,
+        "without_component": 0,
+        "local_only": 0,
+        "local_lost": 0,
+        "nonfinite": 0,
+        "patch_fpr_median": 0.7418212890625,
+        "auroc": 0.8191666666666666,
+        "arm": "augment",
+        "overreacts": true,
+        "off_defect_majority": true,
+        "normal_vs_sd": "agrees",
+        "anomaly_vs_sd": "opposes",
+        "effect": "誤報は減らず、検出も減らない",
+        "auroc_vs_control": -0.05125000000000002
+      },
+      "task21": {
+        "condition": "BG2",
+        "n_adapt_normal": 30,
+        "n_adapt_anomaly": 20,
+        "source_image_cut": 43.64569091796875,
+        "field_image_cut": 59.724362754821776,
+        "mixed_image_cut": 62.810086441040035,
+        "source_patch_cut": 33.516767501831055,
+        "field_patch_cut": 43.875,
+        "source": {
+          "normal": 30,
+          "normal_detected": 30,
+          "anomaly": 20,
+          "anomaly_detected": 20,
+          "on_defect": 5,
+          "off_defect": 15,
+          "without_component": 0,
+          "local_only": 0,
+          "local_lost": 0,
+          "nonfinite": 0
+        },
+        "field": {
+          "normal": 30,
+          "normal_detected": 1,
+          "anomaly": 20,
+          "anomaly_detected": 5,
+          "on_defect": 3,
+          "off_defect": 2,
+          "without_component": 0,
+          "local_only": 14,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "mixed": {
+          "normal": 30,
+          "normal_detected": 0,
+          "anomaly": 20,
+          "anomaly_detected": 1,
+          "on_defect": 1,
+          "off_defect": 0,
+          "without_component": 0,
+          "local_only": 18,
+          "local_lost": 1,
+          "nonfinite": 0
+        },
+        "lost": {
+          "on_defect": 2,
+          "off_defect": 13,
+          "without_component": 0
+        },
+        "verdict": "しきい値で誤報は戻るが、検出の半分以上を失う",
+        "arm": "augment",
+        "source_rate": 0.2833333333333333
+      }
+    }
+  ]
+}
