@@ -36,6 +36,27 @@ class DomainRuleTests(unittest.TestCase):
         self.assertEqual(correction_effect(2, 1), "誤報は減らず、検出も減らない")
 
 
+class SelfnormRuleTests(unittest.TestCase):
+    def test_verdicts(self) -> None:
+        from robustad.theme_a.jspe_selfnorm import VERDICT_BOTH, VERDICT_NOT_BACK, VERDICT_TRADE, selfnorm_verdict
+
+        self.assertEqual(selfnorm_verdict(0.16, 0.10, 20, 20), VERDICT_NOT_BACK)
+        self.assertEqual(selfnorm_verdict(0.15, 0.10, 20, 20), VERDICT_BOTH)
+        self.assertEqual(selfnorm_verdict(0.01, 0.10, 19, 20), VERDICT_TRADE)
+
+    def test_a_constant_lift_does_not_move_the_selfnorm_thresholds(self) -> None:
+        from robustad.theme_a.jspe_selfnorm import selfnorm_thresholds
+
+        rng = np.random.default_rng(0)
+        grids = rng.normal(size=(20, 8, 8)).astype(np.float32)
+        scores = grids.reshape(20, -1).max(axis=1) + 0.5
+        lift = np.arange(20, dtype=np.float32)[:, None, None]
+        base = selfnorm_thresholds(scores, grids)
+        lifted = selfnorm_thresholds(scores + lift[:, 0, 0], grids + lift)
+        self.assertAlmostEqual(base[0], lifted[0], places=4)
+        self.assertAlmostEqual(base[1], lifted[1], places=4)
+
+
 class RecalibrationRuleTests(unittest.TestCase):
     def test_verdicts(self) -> None:
         self.assertEqual(verdict(0.30, 0.10, 10, 30), VERDICT_NOT_BACK)
