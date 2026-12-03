@@ -1,0 +1,50 @@
+{
+  "paragraph": "保存パッチ数を向きの数に比例させた3向きのメモリは、±5° の正常誤検出を 0°だけより少なくし、未変換の異常検出を 0°だけ以上に保つ",
+  "seed0_parts": {
+    "a": true,
+    "a_m5": true,
+    "a_p5": true,
+    "b": true
+  },
+  "seed1_parts": {
+    "a": true,
+    "a_m5": true,
+    "a_p5": true,
+    "b": true
+  },
+  "fit_seconds": 4178.051787599994,
+  "seed1_counts": {
+    "sd_original": {
+      "normal_detected": 12,
+      "normal": 120,
+      "anomaly_detected": 68,
+      "anomaly": 75
+    },
+    "series_m5": {
+      "normal_detected": 9,
+      "normal": 120,
+      "anomaly_detected": 64,
+      "anomaly": 75
+    },
+    "series_p5": {
+      "normal_detected": 11,
+      "normal": 120,
+      "anomaly_detected": 72,
+      "anomaly": 75
+    }
+  },
+  "seed1_thresholds": {
+    "control": {
+      "image": 37.238280296325684,
+      "patch": 24.19565439224243
+    },
+    "augment": {
+      "image": 37.09309959411621,
+      "patch": 25.783574104309082
+    },
+    "cap3": {
+      "image": 36.1672248840332,
+      "patch": 24.1023268699646
+    }
+  }
+}

@@ -122,7 +122,11 @@ def evaluate(root: Path) -> list[dict[str, object]]:
     return found
 
 
-def evaluate_capacity(fixed: Path, matched: Path) -> list[dict[str, object]]:
+def evaluate_capacity(
+    fixed: Path,
+    matched: Path,
+    family: str = "176947 − 58982の3向き",
+) -> list[dict[str, object]]:
     left_decisions, left_fprs = _decisions(fixed), _fprs(fixed)
     right_decisions, right_fprs = _decisions(matched), _fprs(matched)
     found = []
@@ -134,7 +138,7 @@ def evaluate_capacity(fixed: Path, matched: Path) -> list[dict[str, object]]:
             ("normal_fpr_median", "0", "median"),
         ):
             metrics[metric] = _pair(left_decisions, right_decisions, left_fprs, right_fprs, condition, condition, label, kind)
-        found.append({"family": "176947 − 58982の3向き", "name": condition, "metrics": metrics})
+        found.append({"family": family, "name": condition, "metrics": metrics})
     return found
 
 

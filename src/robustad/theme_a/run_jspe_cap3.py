@@ -18,6 +18,10 @@ from robustad.theme_a.run_jspe41 import _fit, _items, _score, _split_paths
 
 LOGGER = logging.getLogger("robustad.theme_a.cap3")
 OUTPUT_NAME = "results_jspe41_cap3"
+OUTPUT_BY_SEED = {
+    0: OUTPUT_NAME,
+    1: "results_jspe41_seed1_cap3",
+}
 CANDIDATES = 144 * 3 * 64 * 64
 CORESET_PATCHES = int(CANDIDATES * 0.1)
 RAM_LIMIT_BYTES = 16 * 1024**3
@@ -39,6 +43,21 @@ def resources(output_dir: Path) -> dict[str, float]:
     }
 
 
+def gpu_info() -> dict[str, object]:
+    import torch
+
+    if not torch.cuda.is_available():
+        return {"available": False}
+    free_bytes, total_bytes = torch.cuda.mem_get_info()
+    props = torch.cuda.get_device_properties(0)
+    return {
+        "available": True,
+        "name": props.name,
+        "free_bytes": int(free_bytes),
+        "total_bytes": int(total_bytes),
+    }
+
+
 def blocked(info: dict[str, float]) -> str | None:
     if info["free_ram_bytes"] < RAM_LIMIT_BYTES:
         return f"空きメモリが 16 GB 未満です: {info['free_ram_bytes'] / 1024**3:.2f} GB"
@@ -47,22 +66,28 @@ def blocked(info: dict[str, float]) -> str | None:
     return None
 
 
-def run(data_root: Path, output_dir: Path, manifest_path: Path) -> dict[str, object]:
-    if output_dir.resolve().name != OUTPUT_NAME:
-        raise RuntimeError(f"容量対照の出力先は {OUTPUT_NAME} だけです: {output_dir}")
+def run(data_root: Path, output_dir: Path, manifest_path: Path, seed: int = 0) -> dict[str, object]:
+    if seed not in OUTPUT_BY_SEED:
+        raise RuntimeError(f"seed は 0 か 1 です: {seed}")
+    expected = OUTPUT_BY_SEED[seed]
+    if output_dir.resolve().name != expected:
+        if seed == 0:
+            raise RuntimeError(f"容量対照の出力先は {OUTPUT_NAME} だけです: {output_dir}")
+        raise RuntimeError(f"seed {seed} の出力先は {expected} だけです: {output_dir}")
     if CORESET_PATCHES != 176947 or CANDIDATES != 1769472:
         raise RuntimeError(f"固定した保存パッチ数ではありません: {CORESET_PATCHES} / {CANDIDATES}")
     info = resources(output_dir)
+    info["gpu"] = gpu_info()
     reason = blocked(info)
     (output_dir / "estimate.json").write_text(
-        json.dumps({**info, "coreset_patches": CORESET_PATCHES, "blocked": reason}, indent=2),
+        json.dumps({**info, "coreset_patches": CORESET_PATCHES, "seed": seed, "blocked": reason}, indent=2),
         encoding="utf-8",
     )
     if reason:
         raise RuntimeError(reason)
     fit_paths, calibration_paths = _split_paths(data_root, manifest_path, "pcb")
     items = _items(data_root, "pcb")
-    _fit(output_dir, fit_paths, FIT_VIEWS_AUGMENT, 0, coreset_patches=CORESET_PATCHES)
+    _fit(output_dir, fit_paths, FIT_VIEWS_AUGMENT, seed, coreset_patches=CORESET_PATCHES)
     _score(output_dir, items, calibration_paths, include_corrections=False)
     return info
 
@@ -75,8 +100,9 @@ def main() -> None:
     parser.add_argument("--data-root", type=Path, default=Path(r"K:\RobustAD"))
     parser.add_argument("--output-dir", type=Path, default=Path(OUTPUT_NAME))
     parser.add_argument("--manifest", type=Path, default=Path("results_p0/research_split_manifest.json"))
+    parser.add_argument("--seed", type=int, default=0)
     args = parser.parse_args()
-    info = run(args.data_root, args.output_dir, args.manifest)
+    info = run(args.data_root, args.output_dir, args.manifest, seed=args.seed)
     print(json.dumps({"free_ram_gb": info["free_ram_bytes"] / 1024**3}, ensure_ascii=False))
 
 
