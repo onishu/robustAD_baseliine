@@ -1,0 +1,50 @@
+{
+  "flow": null,
+  "synthetic": {
+    "image": "Test_PCB_resized_None_None_Normal_Set2_181.jpg"
+  },
+  "locus": {
+    "on": "Live_Chipping_&_Porosity_Background_Background_1_10",
+    "off": "Live_Chipping_Background_Background_1_11"
+  },
+  "recalibration": {
+    "BG1": {
+      "source": 44.321288108825684,
+      "field": 59.1560115814209,
+      "on_above": 10,
+      "on": 12,
+      "off_above": 0,
+      "off": 8
+    },
+    "BG2": {
+      "source": 44.321288108825684,
+      "field": 58.87734260559082,
+      "on_above": 6,
+      "on": 10,
+      "off_above": 2,
+      "off": 10
+    }
+  },
+  "selfnorm": {
+    "SD": {
+      "image": "Live_Normal_None_None_1.jpg",
+      "median": 28.40625,
+      "score": 44.500938415527344
+    },
+    "BG1": {
+      "image": "Live_Normal_Background_Background_1_1.jpg",
+      "median": 34.6875,
+      "score": 58.86112594604492
+    },
+    "thresholds": {
+      "raw": [
+        44.321288108825684,
+        32.84388542175293
+      ],
+      "selfnorm": [
+        16.682854652404785,
+        5.81019926071167
+      ]
+    }
+  }
+}
