@@ -1,0 +1,1637 @@
+{
+  "field": {
+    "pcb": [
+      {
+        "arm": "control",
+        "alpha": 0.01,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 100,
+        "on_after": 45,
+        "delta": -55.0,
+        "delta_low": -68.0,
+        "delta_high": -42.0,
+        "normal": 480,
+        "fp_source": 376,
+        "fp_field": 14,
+        "fp_source_ci": [
+          0.7443057537004659,
+          0.8178616994494906
+        ],
+        "fp_field_ci": [
+          0.017451898420490063,
+          0.04835806913914102
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.05,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 100,
+        "on_after": 58,
+        "delta": -42.0,
+        "delta_low": -53.0,
+        "delta_high": -31.0,
+        "normal": 480,
+        "fp_source": 476,
+        "fp_field": 35,
+        "fp_source_ci": [
+          0.9787711280476984,
+          0.9967547465360497
+        ],
+        "fp_field_ci": [
+          0.05289337280876613,
+          0.0997218632519612
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.05,
+        "width": 1,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 107,
+        "on_after": 61,
+        "delta": -46.0,
+        "delta_low": -58.0,
+        "delta_high": -34.0,
+        "normal": 480,
+        "fp_source": 476,
+        "fp_field": 35,
+        "fp_source_ci": [
+          0.9787711280476984,
+          0.9967547465360497
+        ],
+        "fp_field_ci": [
+          0.05289337280876613,
+          0.0997218632519612
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.05,
+        "width": 2,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 110,
+        "on_after": 62,
+        "delta": -48.0,
+        "delta_low": -60.0,
+        "delta_high": -36.0,
+        "normal": 480,
+        "fp_source": 476,
+        "fp_field": 35,
+        "fp_source_ci": [
+          0.9787711280476984,
+          0.9967547465360497
+        ],
+        "fp_field_ci": [
+          0.05289337280876613,
+          0.0997218632519612
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.1,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 100,
+        "on_after": 68,
+        "delta": -32.0,
+        "delta_low": -43.0,
+        "delta_high": -22.0,
+        "normal": 480,
+        "fp_source": 477,
+        "fp_field": 49,
+        "fp_source_ci": [
+          0.9817872141154224,
+          0.9978722446826637
+        ],
+        "fp_field_ci": [
+          0.07808094883097157,
+          0.13240446623048654
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.01,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 94,
+        "on_after": 49,
+        "delta": -45.0,
+        "delta_low": -57.0,
+        "delta_high": -33.0,
+        "normal": 480,
+        "fp_source": 298,
+        "fp_field": 13,
+        "fp_source_ci": [
+          0.5766311261148624,
+          0.6631167583167368
+        ],
+        "fp_field_ci": [
+          0.015894597351338923,
+          0.045781785993954244
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.05,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 97,
+        "on_after": 63,
+        "delta": -34.0,
+        "delta_low": -45.0,
+        "delta_high": -24.0,
+        "normal": 480,
+        "fp_source": 414,
+        "fp_field": 37,
+        "fp_source_ci": [
+          0.8288014895101333,
+          0.8904421637846641
+        ],
+        "fp_field_ci": [
+          0.05643862537780005,
+          0.10444377911160309
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.05,
+        "width": 1,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 102,
+        "on_after": 65,
+        "delta": -37.0,
+        "delta_low": -48.0,
+        "delta_high": -26.0,
+        "normal": 480,
+        "fp_source": 414,
+        "fp_field": 37,
+        "fp_source_ci": [
+          0.8288014895101333,
+          0.8904421637846641
+        ],
+        "fp_field_ci": [
+          0.05643862537780005,
+          0.10444377911160309
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.05,
+        "width": 2,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 104,
+        "on_after": 67,
+        "delta": -37.0,
+        "delta_low": -48.0,
+        "delta_high": -26.0,
+        "normal": 480,
+        "fp_source": 414,
+        "fp_field": 37,
+        "fp_source_ci": [
+          0.8288014895101333,
+          0.8904421637846641
+        ],
+        "fp_field_ci": [
+          0.05643862537780005,
+          0.10444377911160309
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.1,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 99,
+        "on_after": 71,
+        "delta": -28.0,
+        "delta_low": -38.0,
+        "delta_high": -19.0,
+        "normal": 480,
+        "fp_source": 454,
+        "fp_field": 51,
+        "fp_source_ci": [
+          0.921816532086925,
+          0.9627704897813888
+        ],
+        "fp_field_ci": [
+          0.08174038276453556,
+          0.13701220072559842
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "cap3",
+        "alpha": 0.01,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 92,
+        "on_after": 42,
+        "delta": -50.0,
+        "delta_low": -63.0,
+        "delta_high": -37.975000000000136,
+        "normal": 480,
+        "fp_source": 349,
+        "fp_field": 12,
+        "fp_source_ci": [
+          0.6855466245596488,
+          0.765014054803184
+        ],
+        "fp_field_ci": [
+          0.014357663033763207,
+          0.04318513609719205
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "cap3",
+        "alpha": 0.05,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 100,
+        "on_after": 58,
+        "delta": -42.0,
+        "delta_low": -53.0,
+        "delta_high": -31.0,
+        "normal": 480,
+        "fp_source": 477,
+        "fp_field": 33,
+        "fp_source_ci": [
+          0.9817872141154224,
+          0.9978722446826637
+        ],
+        "fp_field_ci": [
+          0.0493692850970143,
+          0.09497878253503719
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "cap3",
+        "alpha": 0.05,
+        "width": 1,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 106,
+        "on_after": 62,
+        "delta": -44.0,
+        "delta_low": -56.0,
+        "delta_high": -32.0,
+        "normal": 480,
+        "fp_source": 477,
+        "fp_field": 33,
+        "fp_source_ci": [
+          0.9817872141154224,
+          0.9978722446826637
+        ],
+        "fp_field_ci": [
+          0.0493692850970143,
+          0.09497878253503719
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "cap3",
+        "alpha": 0.05,
+        "width": 2,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 110,
+        "on_after": 63,
+        "delta": -47.0,
+        "delta_low": -59.0,
+        "delta_high": -35.0,
+        "normal": 480,
+        "fp_source": 477,
+        "fp_field": 33,
+        "fp_source_ci": [
+          0.9817872141154224,
+          0.9978722446826637
+        ],
+        "fp_field_ci": [
+          0.0493692850970143,
+          0.09497878253503719
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "cap3",
+        "alpha": 0.1,
+        "width": 0,
+        "conditions": [
+          "Lighting",
+          "AWB",
+          "Rotation",
+          "Position",
+          "Shadows"
+        ],
+        "on_before": 100,
+        "on_after": 67,
+        "delta": -33.0,
+        "delta_low": -43.0,
+        "delta_high": -23.0,
+        "normal": 480,
+        "fp_source": 477,
+        "fp_field": 51,
+        "fp_source_ci": [
+          0.9817872141154224,
+          0.9978722446826637
+        ],
+        "fp_field_ci": [
+          0.08174038276453556,
+          0.13701220072559842
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値を合わせ直しても誤報は戻らない",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      }
+    ],
+    "metal_parts": [
+      {
+        "arm": "control",
+        "alpha": 0.01,
+        "width": 0,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 46,
+        "on_after": 23,
+        "delta": -23.0,
+        "delta_low": -31.0,
+        "delta_high": -16.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 4,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.013037340166920576,
+          0.0825815794852803
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.05,
+        "width": 0,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 46,
+        "on_after": 36,
+        "delta": -10.0,
+        "delta_low": -16.0,
+        "delta_high": -5.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 9,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.039956662006448734,
+          0.13641056839109136
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.05,
+        "width": 1,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 50,
+        "on_after": 38,
+        "delta": -12.0,
+        "delta_low": -18.0,
+        "delta_high": -6.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 9,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.039956662006448734,
+          0.13641056839109136
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.05,
+        "width": 2,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 53,
+        "on_after": 39,
+        "delta": -14.0,
+        "delta_low": -21.0,
+        "delta_high": -8.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 9,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.039956662006448734,
+          0.13641056839109136
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "control",
+        "alpha": 0.1,
+        "width": 0,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 46,
+        "on_after": 40,
+        "delta": -6.0,
+        "delta_low": -11.0,
+        "delta_high": -2.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 13,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.0644107989410726,
+          0.1765550800527389
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻り、検出の半分以上が残る"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.01,
+        "width": 0,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 39,
+        "on_after": 22,
+        "delta": -17.0,
+        "delta_low": -24.0,
+        "delta_high": -10.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 4,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.013037340166920576,
+          0.0825815794852803
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻るが、検出の半分以上を失う"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.05,
+        "width": 0,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 39,
+        "on_after": 27,
+        "delta": -12.0,
+        "delta_low": -18.0,
+        "delta_high": -6.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 10,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.045893154816730314,
+          0.14662373772987763
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.05,
+        "width": 1,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 41,
+        "on_after": 28,
+        "delta": -13.0,
+        "delta_low": -20.0,
+        "delta_high": -7.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 10,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.045893154816730314,
+          0.14662373772987763
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.05,
+        "width": 2,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 44,
+        "on_after": 30,
+        "delta": -14.0,
+        "delta_low": -21.0,
+        "delta_high": -8.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 10,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.045893154816730314,
+          0.14662373772987763
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る"
+        ],
+        "falls": true
+      },
+      {
+        "arm": "augment",
+        "alpha": 0.1,
+        "width": 0,
+        "conditions": [
+          "BG1",
+          "BG2"
+        ],
+        "on_before": 39,
+        "on_after": 30,
+        "delta": -9.0,
+        "delta_low": -15.0,
+        "delta_high": -4.0,
+        "normal": 120,
+        "fp_source": 120,
+        "fp_field": 16,
+        "fp_source_ci": [
+          0.9689797289440706,
+          1.0
+        ],
+        "fp_field_ci": [
+          0.0837653717755315,
+          0.20564949366548352
+        ],
+        "verdicts": [
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る",
+          "しきい値で誤報は戻るが、検出の半分以上を失う",
+          "しきい値で誤報は戻り、検出の半分以上が残る"
+        ],
+        "falls": true
+      }
+    ]
+  },
+  "synthetic": {
+    "pcb": [
+      {
+        "alpha": 0.01,
+        "counts": {
+          "control": {
+            "series_m5_0": [
+              30,
+              120
+            ],
+            "series_p5_0": [
+              35,
+              120
+            ],
+            "sd_original_1": [
+              41,
+              75
+            ],
+            "sd_original_0": [
+              5,
+              120
+            ]
+          },
+          "augment": {
+            "series_m5_0": [
+              3,
+              120
+            ],
+            "series_p5_0": [
+              1,
+              120
+            ],
+            "sd_original_1": [
+              36,
+              75
+            ],
+            "sd_original_0": [
+              2,
+              120
+            ]
+          },
+          "cap3": {
+            "series_m5_0": [
+              4,
+              120
+            ],
+            "series_p5_0": [
+              2,
+              120
+            ],
+            "sd_original_1": [
+              44,
+              75
+            ],
+            "sd_original_0": [
+              5,
+              120
+            ]
+          }
+        },
+        "rules": {
+          "augment": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": false
+          },
+          "cap3": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": true
+          }
+        }
+      },
+      {
+        "alpha": 0.05,
+        "counts": {
+          "control": {
+            "series_m5_0": [
+              81,
+              120
+            ],
+            "series_p5_0": [
+              81,
+              120
+            ],
+            "sd_original_1": [
+              66,
+              75
+            ],
+            "sd_original_0": [
+              12,
+              120
+            ]
+          },
+          "augment": {
+            "series_m5_0": [
+              4,
+              120
+            ],
+            "series_p5_0": [
+              4,
+              120
+            ],
+            "sd_original_1": [
+              54,
+              75
+            ],
+            "sd_original_0": [
+              7,
+              120
+            ]
+          },
+          "cap3": {
+            "series_m5_0": [
+              9,
+              120
+            ],
+            "series_p5_0": [
+              12,
+              120
+            ],
+            "sd_original_1": [
+              69,
+              75
+            ],
+            "sd_original_0": [
+              12,
+              120
+            ]
+          }
+        },
+        "rules": {
+          "augment": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": false
+          },
+          "cap3": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": true
+          }
+        }
+      },
+      {
+        "alpha": 0.1,
+        "counts": {
+          "control": {
+            "series_m5_0": [
+              87,
+              120
+            ],
+            "series_p5_0": [
+              86,
+              120
+            ],
+            "sd_original_1": [
+              68,
+              75
+            ],
+            "sd_original_0": [
+              12,
+              120
+            ]
+          },
+          "augment": {
+            "series_m5_0": [
+              5,
+              120
+            ],
+            "series_p5_0": [
+              8,
+              120
+            ],
+            "sd_original_1": [
+              67,
+              75
+            ],
+            "sd_original_0": [
+              10,
+              120
+            ]
+          },
+          "cap3": {
+            "series_m5_0": [
+              9,
+              120
+            ],
+            "series_p5_0": [
+              13,
+              120
+            ],
+            "sd_original_1": [
+              69,
+              75
+            ],
+            "sd_original_0": [
+              12,
+              120
+            ]
+          }
+        },
+        "rules": {
+          "augment": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": false
+          },
+          "cap3": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": true
+          }
+        }
+      }
+    ],
+    "metal_parts": [
+      {
+        "alpha": 0.01,
+        "counts": {
+          "control": {
+            "series_m5_0": [
+              21,
+              120
+            ],
+            "series_p5_0": [
+              24,
+              120
+            ],
+            "sd_original_1": [
+              36,
+              51
+            ],
+            "sd_original_0": [
+              14,
+              120
+            ]
+          },
+          "augment": {
+            "series_m5_0": [
+              16,
+              120
+            ],
+            "series_p5_0": [
+              20,
+              120
+            ],
+            "sd_original_1": [
+              36,
+              51
+            ],
+            "sd_original_0": [
+              19,
+              120
+            ]
+          }
+        },
+        "rules": {
+          "augment": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": true
+          }
+        }
+      },
+      {
+        "alpha": 0.05,
+        "counts": {
+          "control": {
+            "series_m5_0": [
+              37,
+              120
+            ],
+            "series_p5_0": [
+              38,
+              120
+            ],
+            "sd_original_1": [
+              40,
+              51
+            ],
+            "sd_original_0": [
+              26,
+              120
+            ]
+          },
+          "augment": {
+            "series_m5_0": [
+              33,
+              120
+            ],
+            "series_p5_0": [
+              39,
+              120
+            ],
+            "sd_original_1": [
+              41,
+              51
+            ],
+            "sd_original_0": [
+              33,
+              120
+            ]
+          }
+        },
+        "rules": {
+          "augment": {
+            "a": false,
+            "a_m5": true,
+            "a_p5": false,
+            "b": true
+          }
+        }
+      },
+      {
+        "alpha": 0.1,
+        "counts": {
+          "control": {
+            "series_m5_0": [
+              54,
+              120
+            ],
+            "series_p5_0": [
+              49,
+              120
+            ],
+            "sd_original_1": [
+              43,
+              51
+            ],
+            "sd_original_0": [
+              38,
+              120
+            ]
+          },
+          "augment": {
+            "series_m5_0": [
+              35,
+              120
+            ],
+            "series_p5_0": [
+              43,
+              120
+            ],
+            "sd_original_1": [
+              43,
+              51
+            ],
+            "sd_original_0": [
+              39,
+              120
+            ]
+          }
+        },
+        "rules": {
+          "augment": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": true
+          }
+        }
+      }
+    ]
+  },
+  "jpeg": [
+    {
+      "dataset": "pcb",
+      "set": "train normal",
+      "n": 180,
+      "formats": {
+        "JPEG 2560×2560": 180
+      },
+      "luma_mean": 5.765625,
+      "chroma_mean": 8.71875,
+      "kb_median": 1355.427734375
+    },
+    {
+      "dataset": "pcb",
+      "set": "SD normal",
+      "n": 120,
+      "formats": {
+        "JPEG 2560×2560": 120
+      },
+      "luma_mean": 5.765625,
+      "chroma_mean": 8.71875,
+      "kb_median": 1345.96435546875
+    },
+    {
+      "dataset": "pcb",
+      "set": "SD anomaly",
+      "n": 75,
+      "formats": {
+        "JPEG 2048×2048": 23,
+        "PNG 2048×2048": 52
+      },
+      "luma_mean": 15.012228260869565,
+      "chroma_mean": 14.952445652173912,
+      "kb_median": 5261.826171875
+    },
+    {
+      "dataset": "pcb",
+      "set": "Lighting normal",
+      "n": 120,
+      "formats": {
+        "JPEG 2048×2048": 37,
+        "PNG 2048×2048": 83
+      },
+      "luma_mean": 15.171875,
+      "chroma_mean": 14.84375,
+      "kb_median": 8589.0048828125
+    },
+    {
+      "dataset": "pcb",
+      "set": "Lighting anomaly",
+      "n": 90,
+      "formats": {
+        "JPEG 2048×2048": 29,
+        "PNG 2048×2048": 61
+      },
+      "luma_mean": 15.171875,
+      "chroma_mean": 14.84375,
+      "kb_median": 6553.4560546875
+    },
+    {
+      "dataset": "pcb",
+      "set": "AWB normal",
+      "n": 120,
+      "formats": {
+        "PNG 2048×2048": 120
+      },
+      "luma_mean": NaN,
+      "chroma_mean": NaN,
+      "kb_median": 8183.49755859375
+    },
+    {
+      "dataset": "pcb",
+      "set": "AWB anomaly",
+      "n": 60,
+      "formats": {
+        "JPEG 2048×2048": 30,
+        "PNG 2048×2048": 30
+      },
+      "luma_mean": 14.85625,
+      "chroma_mean": 14.71875,
+      "kb_median": 3443.77294921875
+    },
+    {
+      "dataset": "pcb",
+      "set": "Rotation normal",
+      "n": 80,
+      "formats": {
+        "PNG 2048×2048": 80
+      },
+      "luma_mean": NaN,
+      "chroma_mean": NaN,
+      "kb_median": 8527.775390625
+    },
+    {
+      "dataset": "pcb",
+      "set": "Rotation anomaly",
+      "n": 60,
+      "formats": {
+        "JPEG 2048×2048": 20,
+        "PNG 2048×2048": 40
+      },
+      "luma_mean": 15.171875,
+      "chroma_mean": 14.84375,
+      "kb_median": 5938.15771484375
+    },
+    {
+      "dataset": "pcb",
+      "set": "Position normal",
+      "n": 80,
+      "formats": {
+        "PNG 2048×2048": 80
+      },
+      "luma_mean": NaN,
+      "chroma_mean": NaN,
+      "kb_median": 8718.95947265625
+    },
+    {
+      "dataset": "pcb",
+      "set": "Position anomaly",
+      "n": 60,
+      "formats": {
+        "JPEG 2048×2048": 20,
+        "PNG 2048×2048": 40
+      },
+      "luma_mean": 15.171875,
+      "chroma_mean": 14.84375,
+      "kb_median": 5940.45654296875
+    },
+    {
+      "dataset": "pcb",
+      "set": "Shadows normal",
+      "n": 80,
+      "formats": {
+        "PNG 2048×2048": 80
+      },
+      "luma_mean": NaN,
+      "chroma_mean": NaN,
+      "kb_median": 5415.29833984375
+    },
+    {
+      "dataset": "pcb",
+      "set": "Shadows anomaly",
+      "n": 60,
+      "formats": {
+        "JPEG 2048×2048": 10,
+        "PNG 2048×2048": 50
+      },
+      "luma_mean": 15.171875,
+      "chroma_mean": 14.84375,
+      "kb_median": 5573.73974609375
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "train normal",
+      "n": 180,
+      "formats": {
+        "JPEG 2681×1500": 180
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 326.47802734375
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "SD normal",
+      "n": 120,
+      "formats": {
+        "JPEG 2681×1500": 120
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 308.48681640625
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "SD anomaly",
+      "n": 51,
+      "formats": {
+        "JPEG 2681×1500": 51
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 327.138671875
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Lighting normal",
+      "n": 120,
+      "formats": {
+        "JPEG 2681×1500": 120
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 313.13037109375
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Lighting anomaly",
+      "n": 80,
+      "formats": {
+        "JPEG 2681×1500": 79,
+        "PNG 2681×1500": 1
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 319.28125
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Position normal",
+      "n": 120,
+      "formats": {
+        "JPEG 2681×1500": 120
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 312.521484375
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Position anomaly",
+      "n": 80,
+      "formats": {
+        "JPEG 2681×1500": 79,
+        "PNG 2681×1500": 1
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 319.828125
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Rotation normal",
+      "n": 120,
+      "formats": {
+        "JPEG 2681×1500": 120
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 310.2939453125
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Rotation anomaly",
+      "n": 80,
+      "formats": {
+        "JPEG 2681×1500": 79,
+        "PNG 2681×1500": 1
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 318.13037109375
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Scale normal",
+      "n": 120,
+      "formats": {
+        "JPEG 2681×1500": 63,
+        "PNG 2681×1500": 57
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 434.140625
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "Scale anomaly",
+      "n": 80,
+      "formats": {
+        "JPEG 2681×1500": 43,
+        "PNG 2681×1500": 37
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 436.66455078125
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "BG1 normal",
+      "n": 60,
+      "formats": {
+        "JPEG 2681×1500": 60
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 311.61376953125
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "BG1 anomaly",
+      "n": 40,
+      "formats": {
+        "JPEG 2681×1500": 40
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 321.9970703125
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "BG2 normal",
+      "n": 60,
+      "formats": {
+        "JPEG 2681×1500": 60
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 323.81591796875
+    },
+    {
+      "dataset": "metal_parts",
+      "set": "BG2 anomaly",
+      "n": 40,
+      "formats": {
+        "JPEG 2681×1500": 40
+      },
+      "luma_mean": 23.078125,
+      "chroma_mean": 34.703125,
+      "kb_median": 326.81201171875
+    }
+  ]
+}

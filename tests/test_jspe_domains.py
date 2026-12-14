@@ -17,6 +17,7 @@ from robustad.theme_a.jspe_field_recalibrate import (
     thresholds,
     verdict,
 )
+from robustad.theme_a.jspe_robustness import cuts, stratified_interval, wilson
 
 
 class DomainRuleTests(unittest.TestCase):
@@ -112,6 +113,29 @@ class RecalibrationRuleTests(unittest.TestCase):
         source = {"labels": {"a": ON_DEFECT, "b": OFF_DEFECT, "c": OFF_DEFECT, "d": LOCAL_ONLY}}
         field = {"labels": {"a": ON_DEFECT, "b": LOCAL_ONLY, "c": LOCAL_LOST, "d": LOCAL_LOST}}
         self.assertEqual(lost_by_source_class(source, field), {"on_defect": 0, "off_defect": 2, "without_component": 0})
+
+
+class RobustnessRuleTests(unittest.TestCase):
+    def test_cuts_agree_with_the_task21_quantile(self) -> None:
+        scores = np.arange(20, dtype=np.float64)
+        grids = np.arange(20 * 4, dtype=np.float64).reshape(20, 2, 2)
+        self.assertEqual(cuts(scores, grids, 0.05), thresholds(scores, grids))
+
+    def test_wilson_stays_inside_zero_and_one(self) -> None:
+        low, high = wilson(0, 120)
+        self.assertAlmostEqual(low, 0.0)
+        self.assertLess(high, 0.04)
+        low, high = wilson(120, 120)
+        self.assertGreater(low, 0.96)
+        self.assertAlmostEqual(high, 1.0)
+
+    def test_interval_brackets_the_total_and_collapses_for_constant_groups(self) -> None:
+        total, low, high = stratified_interval([np.full(10, -1.0), np.zeros(5)])
+        self.assertEqual((total, low, high), (-10.0, -10.0, -10.0))
+        total, low, high = stratified_interval([np.array([-1.0, 0.0, 0.0, -1.0, 1.0])])
+        self.assertEqual(total, -1.0)
+        self.assertLessEqual(low, total)
+        self.assertGreaterEqual(high, total)
 
 
 if __name__ == "__main__":

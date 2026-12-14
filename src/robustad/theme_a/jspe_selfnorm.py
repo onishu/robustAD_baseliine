@@ -142,9 +142,11 @@ def _finding(rows: list[dict[str, object]]) -> list[str]:
         shifted = [row for row in mine if row["condition"] != "SD"]
         counts = Counter(row["verdict"] for row in shifted)
         both = [str(row["condition"]) for row in shifted if row["verdict"] == VERDICT_BOTH]
-        parts = "、".join(f"「{name}」{counts[name]}" for name in (VERDICT_BOTH, VERDICT_TRADE, VERDICT_NOT_BACK))
-        tail = f"({'、'.join(both)})" if both else ""
-        lines.append(f"- {ARM_TITLE[arm]}: SD 以外の {len(shifted)} 条件のうち {parts}{tail}。")
+        named = {VERDICT_BOTH: f"({'、'.join(both)})" if both else ""}
+        parts = "、".join(
+            f"「{name}」{counts[name]}{named.get(name, '')}" for name in (VERDICT_BOTH, VERDICT_TRADE, VERDICT_NOT_BACK)
+        )
+        lines.append(f"- {ARM_TITLE[arm]}: SD 以外の {len(shifted)} 条件のうち {parts}。")
         lines.append(
             f"  - SD では、正常の誤報 {_f(sd['raw'], 'normal_detected', 'normal')} → {_f(sd['norm'], 'normal_detected', 'normal')}、"
             f"異常の検出 {_f(sd['raw'], 'anomaly_detected', 'anomaly')} → {_f(sd['norm'], 'anomaly_detected', 'anomaly')}、"
