@@ -1201,10 +1201,34 @@
               19,
               120
             ]
+          },
+          "cap3": {
+            "series_m5_0": [
+              17,
+              120
+            ],
+            "series_p5_0": [
+              20,
+              120
+            ],
+            "sd_original_1": [
+              36,
+              51
+            ],
+            "sd_original_0": [
+              17,
+              120
+            ]
           }
         },
         "rules": {
           "augment": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": true
+          },
+          "cap3": {
             "a": true,
             "a_m5": true,
             "a_p5": true,
@@ -1250,6 +1274,24 @@
               33,
               120
             ]
+          },
+          "cap3": {
+            "series_m5_0": [
+              28,
+              120
+            ],
+            "series_p5_0": [
+              35,
+              120
+            ],
+            "sd_original_1": [
+              41,
+              51
+            ],
+            "sd_original_0": [
+              31,
+              120
+            ]
           }
         },
         "rules": {
@@ -1257,6 +1299,12 @@
             "a": false,
             "a_m5": true,
             "a_p5": false,
+            "b": true
+          },
+          "cap3": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
             "b": true
           }
         }
@@ -1299,6 +1347,24 @@
               39,
               120
             ]
+          },
+          "cap3": {
+            "series_m5_0": [
+              37,
+              120
+            ],
+            "series_p5_0": [
+              42,
+              120
+            ],
+            "sd_original_1": [
+              42,
+              51
+            ],
+            "sd_original_0": [
+              39,
+              120
+            ]
           }
         },
         "rules": {
@@ -1307,6 +1373,12 @@
             "a_m5": true,
             "a_p5": true,
             "b": true
+          },
+          "cap3": {
+            "a": true,
+            "a_m5": true,
+            "a_p5": true,
+            "b": false
           }
         }
       }

@@ -8,7 +8,7 @@
 
 ## Abstract
 
-Image anomaly detectors for visual inspection, such as PatchCore, flag many normal products as defective when the imaging conditions differ from those used in training. Correcting this, for example by adding rotated views to the memory bank or by recalibrating the decision threshold with normal images from the new site, may in turn cause real defects to be missed. Benchmarks such as RobustAD report this robustness with the image-level AUROC, a ranking measure that does not show how an operating threshold moves. We evaluate the trade-off at a fixed threshold calibrated on 36 untransformed normal images, and we decompose every detection into an on-defect decision, where the highest-scoring cell touches the defect mask, and an off-defect decision. On synthetic ±5° rotations of the PCB set of RobustAD, adding rotated views with a fixed coreset size reduced the false alarms from 81/120 to 4/120 but reduced the detections of untransformed anomalies from 66/75 to 54/75, while the AUROC difference stayed below 0.01; ten of the twelve lost detections had been decided off the defect. On real background changes of the Metal Parts set (BG1 and BG2), where all folders share the same image size and JPEG quantisation, all 120 normal images were false alarms, and the rotation-augmented memory did not reduce them. Recalibrating the threshold with site normals brought the false alarms down to 9/120 but reduced the on-defect detections from 46 to 36 of 80 anomalies (difference −10, 95% bootstrap interval −16 to −5). The decrease held for α = 0.01, 0.05 and 0.10 and when the defect mask was dilated by up to two cells. Subtracting the per-image patch median did not bring the background false alarms down. We recommend reporting fixed-threshold counts with the on-defect decomposition, and we give a capacity rule for augmented memories that held for two seeds on the synthetic PCB rotations.
+Image anomaly detectors for visual inspection, such as PatchCore, flag many normal products as defective when the imaging conditions differ from those used in training. Correcting this, for example by adding rotated views to the memory bank or by recalibrating the decision threshold with normal images from the new site, may in turn cause real defects to be missed. Benchmarks such as RobustAD report this robustness with the image-level AUROC, a ranking measure that does not show how an operating threshold moves. We evaluate the trade-off at a fixed threshold calibrated on 36 untransformed normal images, and we decompose every detection into an on-defect decision, where the highest-scoring cell touches the defect mask, and an off-defect decision. On synthetic ±5° rotations of the PCB set of RobustAD, adding rotated views with a fixed coreset size reduced the false alarms from 81/120 to 4/120 but reduced the detections of untransformed anomalies from 66/75 to 54/75, while the AUROC difference stayed below 0.01; ten of the twelve lost detections had been decided off the defect. On real background changes of the Metal Parts set (BG1 and BG2), where all folders share the same image size and JPEG quantisation, all 120 normal images were false alarms, and the rotation-augmented memory did not reduce them. Recalibrating the threshold with site normals brought the false alarms down to 9/120 but reduced the on-defect detections from 46 to 36 of 80 anomalies (difference −10, 95% bootstrap interval −16 to −5). The decrease held for α = 0.01, 0.05 and 0.10 and when the defect mask was dilated by up to two cells. Subtracting the per-image patch median did not bring the background false alarms down. We recommend reporting fixed-threshold counts with the on-defect decomposition, and we give a capacity rule for augmented memories, storing patches in proportion to the number of views, which held for two seeds on the synthetic PCB rotations and at the pre-specified α = 0.05 on the synthetic Metal Parts rotations.
 
 **Key words**: visual inspection, anomaly detection, domain shift, PatchCore, operating point, false alarm, missed defect
 
@@ -168,23 +168,37 @@ Metal Parts の合成 ±5° では、±5°追加のメモリでも +5° の誤�
 
 ### 5.3 保存パッチ数の規則
 
-(Metal Parts の合成 ±5° で保存 3 倍のメモリを作り、5.1 節の (a)(b) を α=0.01、0.05、0.10 で判定した結果をここに入れる。)
+保存パッチ数を向きの数に比例させる規則が PCB 以外でも成り立つかを、Metal Parts の合成 ±5° で確かめた(seed 0、保存 176,947 パッチ)。判定は 5.1 節と同じ (a)(b) で、集計の前に決めた。表 6 に示す。事前に決めた α=0.05 では、保存 3 倍のメモリは (a) ±5° の正常の誤報が 28/120 と 35/120 で、0°のみの 37/120 と 38/120 より少なく、(b) 未変換の異常の検出が 41/51 で、0°のみの 40/51 以上であり、両方が成り立った。保存パッチ数を固定した ±5°追加では +5° の誤報が 39/120 で、(a) が成り立たなかった。α=0.01 では両方が成り立ち、α=0.10 では未変換の異常の検出が 42/51 で、0°のみの 43/51 を 1 枚下回り、(b) が成り立たなかった。Metal Parts の合成回転では誤報の差が数枚から 9 枚と小さく、区間を付けた判定はしていない。この規則は合成回転についてのもので、実撮影の背景変化の過反応には当てはまらない(5.2 節で ±5°追加は BG1・BG2 の誤報を減らさなかった)。
+
+**表 6 Metal Parts 合成 ±5°での保存パッチ数の規則(seed 0、41 画素の反射パディング)**
+
+| α | メモリ | −5° 正常の誤報 | +5° 正常の誤報 | 未変換 異常の検出 | (a) | (b) |
+|---|---|---|---|---|---|---|
+| 0.01 | 0°のみ | 21/120 | 24/120 | 36/51 | | |
+| 0.01 | ±5°追加 | 16/120 | 20/120 | 36/51 | 成り立つ | 成り立つ |
+| 0.01 | 保存 3 倍 | 17/120 | 20/120 | 36/51 | 成り立つ | 成り立つ |
+| 0.05 | 0°のみ | 37/120 | 38/120 | 40/51 | | |
+| 0.05 | ±5°追加 | 33/120 | 39/120 | 41/51 | 成り立たない | 成り立つ |
+| 0.05 | 保存 3 倍 | 28/120 | 35/120 | 41/51 | 成り立つ | 成り立つ |
+| 0.10 | 0°のみ | 54/120 | 49/120 | 43/51 | | |
+| 0.10 | ±5°追加 | 35/120 | 43/120 | 43/51 | 成り立つ | 成り立つ |
+| 0.10 | 保存 3 倍 | 37/120 | 42/120 | 42/51 | 成り立つ | 成り立たない |
 
 ## 6. 考察
 
 **交換の所在.** 実撮影の背景変化では、正常品の異常度の水準が画像全体で上がる。しきい値を合わせ直すことはこの水準に合わせて判定の境界を上げることであり、欠陥上の応答がその上がった水準を超えない異常品は見逃される。Metal Parts の BG1・BG2 で合わせ直し後の画像しきい値が 44.3 から約 59 に上がったことと、欠陥上の検出が α によらず減ったことは、この見方と整合する。PCB で合わせ直しにより失った検出 121 件(一方向)のうち 102 件が元のしきい値で欠陥外で決まっていたことは、PCB の検出の多くが欠陥そのものではなく画像全体の水準で決まっていたことを示しており、4.2 節の保存経路の偏りとあわせて、PCB の件数を解釈する際の注意点である。
 
-**解決の方向.** 中央値の差し引きは、画像全体の水準を引くことで欠陥上の局所応答だけを残すことを意図した操作であるが、Metal Parts の背景変化では誤報が戻らず、PCB では欠陥上の検出も減った。背景変化の過反応は画像全体に一様な水準の上昇ではなく、背景の領域に偏った応答であると考えられる。誤報を戻しつつ欠陥上の検出を保つには、欠陥上の局所応答と背景に由来する応答を空間的に分けて扱う必要がある。具体的には、検査対象の領域の推定と組み合わせたしきい値や、現場の正常品から背景の応答だけを推定して差し引く操作が候補であり、その評価には本研究の固定しきい値と欠陥上・欠陥外の分解がそのまま使える。合成回転では、保存パッチ数を向きの数に比例させれば交換が現れなかったことから、補正の代償の一部はメモリ容量の不足に起因する。
+**解決の方向.** 中央値の差し引きは、画像全体の水準を引くことで欠陥上の局所応答だけを残すことを意図した操作であるが、Metal Parts の背景変化では誤報が戻らず、PCB では欠陥上の検出も減った。背景変化の過反応は画像全体に一様な水準の上昇ではなく、背景の領域に偏った応答であると考えられる。誤報を戻しつつ欠陥上の検出を保つには、欠陥上の局所応答と背景に由来する応答を空間的に分けて扱う必要がある。具体的には、検査対象の領域の推定と組み合わせたしきい値や、現場の正常品から背景の応答だけを推定して差し引く操作が候補であり、その評価には本研究の固定しきい値と欠陥上・欠陥外の分解がそのまま使える。合成回転では、保存パッチ数を向きの数に比例させると PCB の 2 つの seed と Metal Parts の α=0.05 で交換が現れなかった。補正の代償の一部がメモリ容量の不足と結びついていることを示唆するが、原因を切り分けた実験ではない。
 
 **報告形式.** 画像 AUROC は、実撮影の大きな過反応(PCB の Rotation で 0.694 など)は順位にも表すが、合成の ±5° のような小さな変化で生じた見逃しは 0.01 未満の差にしか表さない。また固定しきい値の件数だけでは、減った検出が欠陥を見ていたかは分からない。撮影環境の変化への頑健性を報告する際は、(i)評価画像を見ずに決めた固定しきい値での正常の誤報件数と異常の検出件数、(ii)その検出の欠陥上・欠陥外の内訳、(iii)補正の前後を同じ動作点で並べた交換の図(図 1)を、AUROC と併記することを提案する。
 
-**限界.** 第一に、検出器は PatchCore に限った。PaDiM は再現と合成の一部で確認したのみで、EfficientAD など学習を伴う検出器では確かめていない。第二に、PCB には 4.2 節の保存経路の偏りがあり、PCB の実撮影の誤報の原因は特定していない。第三に、Metal Parts の過反応条件の評価用異常は各条件 40 枚(両方向の合計)で、区間は広い。第四に、適応用の正常品は条件あたり 30〜60 枚で、α=0.01 の分位点は上位の数枚で決まる。第五に、合成回転の保存パッチ数の規則は PCB の 2 つの seed で確かめたもので、実撮影の過反応には当てはまらない。
+**限界.** 第一に、検出器は PatchCore に限った。PaDiM は再現と合成の一部で確認したのみで、EfficientAD など学習を伴う検出器では確かめていない。第二に、PCB には 4.2 節の保存経路の偏りがあり、PCB の実撮影の誤報の原因は特定していない。第三に、Metal Parts の過反応条件の評価用異常は各条件 40 枚(両方向の合計)で、区間は広い。第四に、適応用の正常品は条件あたり 30〜60 枚で、α=0.01 の分位点は上位の数枚で決まる。第五に、合成回転の保存パッチ数の規則は PCB の 2 つの seed と Metal Parts の seed 0 で確かめたもので、Metal Parts では α=0.10 で (b) が 1 枚の差で成り立たず、実撮影の過反応には当てはまらない。
 
 ## 7. 結言
 
 撮影環境が変化したときに正常品を異常と誤り、それを補正しようとして異常を見逃す交換を、固定しきい値の上で、欠陥上・欠陥外に分けて数えた。
 
-1. PCB の合成 ±5° では、回転をメモリに加えると誤報は 81/120 から 4/120 に減るが、保存パッチ数を固定したままでは未変換の異常の検出が 66/75 から 54/75 に減り、その差は画像 AUROC の差 0.01 未満に隠れた。減った 12 件のうち 10 件は欠陥外で決まっていた。保存パッチ数を向きの数に比例させると、2 つの seed で誤報は減り、検出は減らなかった(seed 0 では 3 つの α のすべてで同じ)。
+1. PCB の合成 ±5° では、回転をメモリに加えると誤報は 81/120 から 4/120 に減るが、保存パッチ数を固定したままでは未変換の異常の検出が 66/75 から 54/75 に減り、その差は画像 AUROC の差 0.01 未満に隠れた。減った 12 件のうち 10 件は欠陥外で決まっていた。保存パッチ数を向きの数に比例させると、2 つの seed で誤報は減り、検出は減らなかった(seed 0 では 3 つの α のすべてで同じ)。Metal Parts の合成 ±5° でも、事前に決めた α=0.05 で同じ二つが成り立った。
 2. Metal Parts の実撮影の背景変化では、正常 120 枚がすべて誤報となり、回転をメモリに加えても減らなかった。現場の正常品でしきい値を合わせ直すと誤報は 9/120 に戻るが、欠陥上の検出は 80 枚中 46 から 36 に減った(−10、95% 区間 −16 〜 −5)。この減少は α=0.01〜0.10、欠陥上の定義の膨張 0〜2 セルのいずれでも区間の上限が 0 未満であった。PCB の 5 条件でも同じ向きであった。
 3. 撮影環境の変化への頑健性は、AUROC に加えて、固定しきい値の件数、欠陥上・欠陥外の内訳、補正前後の交換の図で報告すべきである。
 
