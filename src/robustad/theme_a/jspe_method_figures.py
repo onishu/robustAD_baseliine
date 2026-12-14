@@ -102,8 +102,8 @@ def figure_flow(path: Path) -> None:
     _box(axis, (0.64, 0.20), "補正(重みは更新しない)\n・しきい値を現場の正常品で合わせ直す\n・画像ごとのパッチ中央値を引く",
          "#e2efda", 0.27, 0.17)
     _arrow(axis, (0.49, 0.20), (0.50, 0.20))
-    _box(axis, (0.90, 0.62), "正常品\n誤報 / 正しく合格", "#fff2cc", 0.17, 0.12)
-    _box(axis, (0.90, 0.36), "異常品\n欠陥上の検出\n欠陥外の検出\n見逃し", "#fff2cc", 0.17, 0.2)
+    _box(axis, (0.90, 0.62), "正常品\nFP(異常と判定)\nTN(正常と判定)", "#fff2cc", 0.17, 0.14)
+    _box(axis, (0.90, 0.36), "異常品\nTP(欠陥上 / 欠陥外)\nFN(正常と判定)", "#fff2cc", 0.17, 0.16)
     _arrow(axis, (0.75, 0.52), (0.81, 0.60))
     _arrow(axis, (0.75, 0.48), (0.81, 0.40))
     _arrow(axis, (0.78, 0.22), (0.83, 0.28))
@@ -167,7 +167,7 @@ def figure_locus(path: Path) -> dict[str, object]:
     )
     on = next(row for row in detected if row["on_defect"])
     off = next(row for row in detected if not row["on_defect"])
-    picked = [(on, "欠陥上の検出"), (off, "欠陥外の検出")]
+    picked = [(on, "欠陥上の TP"), (off, "欠陥外の TP")]
     low = float(min(grids[row["grid_index"]].min() for row, _ in picked))
     high = float(max(grids[row["grid_index"]].max() for row, _ in picked))
     figure, axes = plt.subplots(2, 3, figsize=(11, 7.4))
@@ -206,7 +206,7 @@ def figure_locus(path: Path) -> dict[str, object]:
         for axis in line:
             _bare(axis)
     figure.colorbar(shown, ax=axes[:, 1], shrink=0.6, label="パッチ異常度")
-    figure.text(0.5, 0.01, "例は BG1 の検出された異常品を、ファイル名順に並べて各分類の最初の1枚とした(スコアで選んでいない)。0°のみのメモリ。",
+    figure.text(0.5, 0.01, "例は BG1 で TP となった異常品を、ファイル名順に並べて各分類の最初の1枚とした(スコアで選んでいない)。0°のみのメモリ。",
                 ha="center", fontsize=8)
     figure.savefig(path, dpi=200, bbox_inches="tight")
     plt.close(figure)
@@ -237,7 +237,8 @@ def figure_recalibration(path: Path) -> dict[str, object]:
         on = [row["score"] for row in evaluate_anomaly if row["on_defect"]]
         off = [row["score"] for row in evaluate_anomaly if not row["on_defect"]]
         axis.hist([on, off], bins=bins, stacked=True, color=["#c00000", "#f4b183"],
-                  label=[f"評価用異常品: 最大セルが欠陥上({len(on)} 枚)", f"評価用異常品: 最大セルが欠陥外({len(off)} 枚)"])
+                  label=[f"評価用異常品: 元のしきい値で欠陥上の TP({len(on)} 枚)",
+                         f"評価用異常品: 元のしきい値で欠陥外の TP({len(off)} 枚)"])
         axis.axvline(source_cut, color="black", lw=1.2, ls="--")
         axis.axvline(field_cut, color="#2e75b6", lw=1.5)
         axis.text(source_cut, axis.get_ylim()[1] * 0.95, f" 元のしきい値 {source_cut:.1f}", fontsize=7.5, va="top")
@@ -278,14 +279,14 @@ def figure_selfnorm(path: Path) -> dict[str, object]:
         line[0].set_title(f"{row['condition']} の正常品\n{image_path.name}", fontsize=8)
         raw = line[1].imshow(_upsample(grid), cmap="jet", vmin=15, vmax=60)
         line[1].contour(_upsample(grid >= raw_patch), levels=[0.5], colors="white", linewidths=0.8)
-        verdict = "誤報" if row["score"] >= raw_cut else "合格"
+        verdict = "FP" if row["score"] >= raw_cut else "TN"
         line[1].set_title(f"元の異常度(白線=パッチしきい値 {raw_patch:.1f} 以上)\n画像 {row['score']:.1f} / しきい値 {raw_cut:.1f} → {verdict}",
                           fontsize=8)
         figure.colorbar(raw, ax=line[1], shrink=0.7)
         shifted = grid - centre
         norm = line[2].imshow(_upsample(shifted), cmap="jet", vmin=-10, vmax=25)
         line[2].contour(_upsample(shifted >= norm_patch), levels=[0.5], colors="white", linewidths=0.8)
-        verdict = "誤報" if row["score"] - centre >= norm_cut else "合格"
+        verdict = "FP" if row["score"] - centre >= norm_cut else "TN"
         line[2].set_title(f"中央値 {centre:.1f} を引いた異常度(白線={norm_patch:.1f} 以上)\n画像 {row['score'] - centre:.1f} / しきい値 {norm_cut:.1f} → {verdict}",
                           fontsize=8)
         figure.colorbar(norm, ax=line[2], shrink=0.7)
